@@ -6,7 +6,7 @@
 
 Project Part 2
 
-*[Use Cases](https://github.com/CMPUT301F18T13/HealthTracker/wiki/Use-Cases)
+*[Requirements Specification](https://github.com/CMPUT301F18T13/HealthTracker/wiki/Use-Cases)
 
 *[User Interface Mockup and Storyboard](https://github.com/CMPUT301F18T13/HealthTracker/wiki/User-Interface-Mockup-and-Storyboard)
 
