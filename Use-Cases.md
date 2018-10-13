@@ -2,6 +2,7 @@
 
 
 #Use Case 1
+
 | Type          | Description   | 
 | ------------- |:-------------:|
 | ID            | something     |
