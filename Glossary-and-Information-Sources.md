@@ -2,6 +2,8 @@
 
 **Terms**
 
+**Wow Factor**
+
 **Medical Resources**
 * [WebMD](https://www.webmd.com/)
 * [Symptom Checker](https://symptomchecker.isabelhealthcare.com/suggest_diagnoses_advanced/landing_page)
