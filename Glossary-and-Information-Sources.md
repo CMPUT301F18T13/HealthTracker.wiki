@@ -1,10 +1,11 @@
 ### The HealthTracker app helps users document their various medical conditions such as skin blemishes or areas of physical discomfort.
+***
 
-**Terms**
-* User
-* Body Map
-> testing testing
-* 
+### **Terms**
+* **User**
+
+* **Body Map**
+...Testing
 
 
 **Wow Factor**
