@@ -1,1 +1,1 @@
-###The HealthTracker app helps users document their various medical conditions such as skin blemishes or areas of physical discomfort.
+### The HealthTracker app helps users document their various medical conditions such as skin blemishes or areas of physical discomfort.
