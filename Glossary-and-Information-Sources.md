@@ -6,18 +6,22 @@
 An individual who uses the HealthTracker app and has a user account.
 
 * **Problem**
-A problem is a skin or medical issue that the user is experiencing. Each problem will initially have:
+A problem is a skin or medical issue that the user is experiencing. Each problem will initially have a:
 1. Title: Entered by the user when they document a new medical issue.
 2. Date Started: Automatically created upon user's creation of a new note.
 3. Description: Entered by the user. Intended to contain the description of the medical issue the user is experiencing.
 
 * **Record**
-A record may is intended to be added to a documented problem. It can consist of a:
+A record may be added to a documented problem. It can consist of a:
 --Photo
---Location
+--Geographic Location
+--Body Location
 --Comment
 --Title
 --Timestamp
+* **Slide Show**
+A slide show displays the users photographic records for a problem in chronological order via the user clicking
+on the screen. This will allow the user to view progressive changes to their medical issues.
 
 * **Notification**
 A notification reminds the user to document their skin condition by taking a photographic record on a routinely basis.
@@ -28,14 +32,23 @@ A photo is taken by the user when they would like to document a skin issue they 
 * **Body Map**
 A visual display of a simple human body diagram with user health entries mapped to specific bodily locations
 
-### **Actions**
+
+
+### **User Actions**
 * Add Problem
 * View Problems
 * Edit Problem Details
 * Delete Problem
-* Add Record
-* View Records
+* Add Record to Problem
+* View Problem Records
+* Notify??
 * 
+
+### **Care Provider Actions**
+* View Problem Records
+* Add New Comment
+
+
 
 
 ### **Wow Factor**
