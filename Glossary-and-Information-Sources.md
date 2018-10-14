@@ -21,8 +21,7 @@
 
   A patient may add a record, consisting of several pieces of information, to a documented problem. A patient record 
   can consist of a:
-   * Photo - Taken by the patient, an image of a skin issue. Records are limited to having a max of 10 photos and each  
-             photo must be under 65536 bytes in size.
+   * Photo - Taken by the patient, an image of a skin issue. Records are limited to having a max of 10 photos and each photo must be under 65536 bytes in size.
    * Geographic Location - Entered by the patient as a geographic location denoted in address form.
    * Body Location - Selected by the patient from a drop down list of possible body locations.
    * Comment - A description for the record entered by the patient.
@@ -77,33 +76,35 @@
     * Patient Login View: The UI and fields visible to the patient when in the app's login screen
     * Patient Account View: The UI and fields visible when creating a new account or editing the accounts contact info.
     * Patient Home View: The UI shown in the home screen with several clickable buttons visible which launch activities.
-    * Patient Add Problem View: The UI and fields shown the user upon creating a new problem.
+    * Patient Add Problem View: The UI and fields shown the patient upon creating a new problem.
     * Patient Problem List View: A listview of the patient's documented problems.
     * Patient Edit Problem View: The UI and fields visible to the patient when editing a problems details.
     * Patient Problem View: The view showing a problems details.
+    * Patient Add Record View: The UI and fields shown the patient upon creating a new record.
+    * Patient Record View: The Ui fields shown the patient when viewing a problem's records.
     * Patient Slideshow View: A view showing a record's photos in a clickable slideshow format.
+    * Patient Body Map View: A view of a clickable body diagram for adding body location records.
+    * Patient Notification View: The UI shown when adding or editing a problem's notification settings.
     * User Contact Info List View: A listview showing user ID's and their contact info.
     * User Photo View: A view showing a user choosen photo attached to a record.
-    * Patient Notification View: The UI shown when adding or editing a problem's notification settings.
     * User Search View: The UI and fields shown when adding keywords to search
     * User Search List View: The listview of search results from keywords specified in the Patient Search View
-    * Patient Body Map View: A view of a clickable body diagram for adding body location records.
     * User Geo Location View: A map view where the user can either see a single geo-location of a record or view a map
                               with all of the patient's record's documented geo-locations
     * User Profile Info View: A view showing a patient's contact information.
 
    **Patient Actions**
-    * Create Account: The action item(button click) in the login screen to bring the patient to a create account screen where they can create a new account. 
-    * Login: The action item in the login screen to bring the patient to the home screen.
-    * Add Problem: The action item in the home screen to bring the patient to the add problem screen where they can add a new problem.
-    * View Problems: The action item in the home screen to bring the user a listview containing documented problems.
-    * Edit Problem Details: The action item in the alert dialog that appears on click of any problem in the list problems view.
-    * Delete Problem: The action item in the alert dialog that appears on click of any problem in the list problems view.
-    * Add Record to Problem: The action item in the problem view to add a record to a problem.
-    * View Problem Records: Action item in the problem view to view a problems records.
-    * Add Notification: Action item in problem view to add notification alerts to a problem.
-    * View Geo Location: Action item in the problem view to
-    * Search: Action item in the Home view that brings user to a search screen where they can enter keywords to search and choose the search category.
+    * Create Account: The action item(button click) in the "Patient Login View" to bring the patient to a "Patient Account View" where they can create a new account. 
+    * Login: The action item in the "Patient Login View" to bring the patient to the "Patient Home View".
+    * Add Problem: The action item in the "Patient Home view" to bring the patient to the "Patient Add Problem View" where they can add a new problem.
+    * View Problems: The action item in the "Patient Home view" to bring the patient to the "Patient Problem List View" containing the patients documented problems in a list view format.
+    * Edit Problem Details: The action item in the alert dialog that appears on click of any problem in the "Patient Problem List View"
+    * Delete Problem: The action item in the alert dialog that appears on click of any problem in the "Patient Problem List View"
+    * Add Record to Problem: The action item in the "Patient Problem View" to add a record to a problem.
+    * View Problem Records: Action item in the "Patient Problem View" to view a problems records in "Patient Record View".
+    * Add Notification: Action item in "Patient Problem View" that brings patients to the "Patient Notification View" so they can set notification alerts to a problem.
+    * View Geo Location: Action item in the "Patient Problem View" that shows the patient the "User Geo Location View"
+    * Search: Action item in the "Patient Home view" that brings user to "User Search View" where they can enter keywords to search and choose the search category. Upon completing their query users are shown the "User Search List View".
 
   * **Care Provider View**: The app actions and UI associated with the Care Provider user state.
 
