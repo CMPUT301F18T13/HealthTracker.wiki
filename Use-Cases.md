@@ -9,6 +9,6 @@
 
 | Type          | Description   | 
 | ------------- |:-------------:|
-| ID            | something     |
-| Name          | centered      |
+| ID | 01.01.01 |
+| Name | Record Problem |
 | Participating Actors | are neat      | 
