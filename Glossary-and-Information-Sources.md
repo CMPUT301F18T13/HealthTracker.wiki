@@ -9,7 +9,7 @@
   view their own problems while a care provider is only able to view all their patient's problems, but not add new 
   problems. When a patient adds a new problem it will initially have a:
    1. Title: Entered by the user when they document a new medical issue.
-   2. Date Started: Entered by the user upon user's creation of a new note.
+   2. Date Started: Entered by the user upon user to document the date when the issue started
    3. Description: Entered by the user. Intended to contain the description of the medical issue the user is experiencing.
   
   Each of these 3 components is visible to both the patient and the care provider.
