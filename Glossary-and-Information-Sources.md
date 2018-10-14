@@ -5,9 +5,9 @@
 
 **Problem:**
 
-  A problem is a skin or medical issue that the patient is experiencing. Patients are able to record and 
-  view their problems while a care provider is only able to view their patient's problems. Each problem will initially 
-  have a:
+  A problem is a skin or medical issue that the patient is experiencing. Patients are able to add and 
+  view their own problems while a care provider is only able to view all their patient's problems, but not add new 
+  problems. When a patient adds a new problem it will initially have a:
    1. Title: Entered by the user when they document a new medical issue.
    2. Date Started: Entered by the user upon user's creation of a new note.
    3. Description: Entered by the user. Intended to contain the description of the medical issue the user is experiencing.
@@ -19,9 +19,10 @@
 
 **Record:**
 
-  A patient may add a record, consisting of several pieces of information, to their documented problems. A patient record 
+  A patient may add a record, consisting of several pieces of information, to a documented problem. A patient record 
   can consist of a:
-   * Photo - Taken by the patient as an image of a skin issue.
+   * Photo - Taken by the patient, an image of a skin issue. Records are limited to having a max of 10 photos and each  
+             photo must be under 65536 bytes in size.
    * Geographic Location - Entered by the patient as a geographic location denoted in address form.
    * Body Location - Selected by the patient from a drop down list of possible body locations.
    * Comment - A description for the record entered by the patient.
@@ -37,21 +38,28 @@
 **Slide Show:**
 
  A slide show displays the users photographic records for a problem in chronological order via the user clicking
- on the screen. This will allow the user to view progressive changes to their medical issues.
+ on the screen. This will allow the user to view progressive changes to their medical issues. Patient's can access the
+ slide show by clicking a button in the p.
 
 **Notification:**
 
- A notification reminds the user to document their skin condition by taking a photographic record on a routinely basis.
+ A notification reminds the patient to document their skin condition by taking a photographic record on a routinely basis.
+ The patient can add notifications to a problem when they are in the problem view. 
 
 **Body Map:**
 
- A visual display of a simple human body diagram with Patient health entries mapped to specific bodily locations. Users can view the body map 
+ A visual display of a simple human body diagram with Patient health entries mapped to specific bodily locations. 
+ Patient's can view the map of their body as well as click on certain body sections to record that body locations. Care 
+ providers may only view a patients body map.
 
 **Geographic Map:**
 
  A map showing Patient documented geo-locations where a medical issue has been recorded. The geo-map has two modes:
    * Record Location - Allows user to see the view any geo location for a record, on a map.
    * Global Record Map - Allows user to see a map of all records, which have a location, for a patient.
+ 
+ Patient's may add geo-locations locations and view these geo-locations in both modes. Care providers may only view a 
+ patient's record's geo-locations in both modes.
 
 **User:**
 
@@ -70,15 +78,18 @@
     * Patient Account View: The UI visible when creating a new account or editing their accounts contact details.
     * Patient Home View: The UI shown containing 
     * Patient Add Problem View: The UI 
-    * Patient Problem List View
-    * Patient Edit Problem View
+    * Patient Problem List View:
+    * Patient Edit Problem View:
+    * Patient Problem View:
     * Patient Notification View: The UI shown 
-    * Patient Search List View
+    * Patient Search List View:
     * Patient Body Map View: A view of a body diagram 
     * user Geo Location View: A map view where the user can either see a single geo-location of a record or 
     * User Profile Info View: A view showing a patient's contact information.
 
    **Patient Actions**
+    * Create Account
+    * Login
     * Add Problem
     * View Problems
     * Edit Problem Details
@@ -88,9 +99,7 @@
     * Manage Notifications
     * View Geo Location
     * Get User Contact Information
-    * Search Problems
-    * Search Geo-location
-    * Search Body-location
+    * Search
 
   * Care Provider View: The app actions and UI associated with the Care Provider user state.
   
