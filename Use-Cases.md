@@ -11,4 +11,11 @@
 | ------------- |:-------------:|
 | ID | 01.01.01 |
 | Name | Record Problem |
-| Participating Actors | are neat      | 
+| Participating Actors | Patient |
+| Goa | Add a problem which must include title, starting date, and description. |
+| Trigger | Patient presses “Add Problem” button. |
+| Precondition | Logged in as a patient. Patient has a new medical problem to record. |
+| Postcondition | A new problem appears in problem list. |
+| Basic flow |  1. User selects “add problem” button |
+|| 2. User enters title of max 30 characters, starting date, and description of max |
+|| 3. User selects save button |
