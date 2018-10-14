@@ -5,20 +5,34 @@
 
 **Problem:**
 
-  A problem is a skin or medical issue that the user is experiencing. Each problem will initially have a:
+  A problem is a skin or medical issue that the patient is experiencing. Patients are able to record and 
+  view their problems while a care provider is only able to view their patient's problems. Each problem will initially 
+  have a:
    1. Title: Entered by the user when they document a new medical issue.
    2. Date Started: Entered by the user upon user's creation of a new note.
    3. Description: Entered by the user. Intended to contain the description of the medical issue the user is experiencing.
+  
+  Each of these 3 components is visible to both the patient and the care provider.
+
+  Patient's can add many forms of records to their problem's. Care provider's can only add comment record's to a patient's 
+  problem.
 
 **Record:**
 
-  A record may be added to a documented problem. It can consist of a:
-   --Photo
-   --Geographic Location
-   --Body Location
-   --Comment
-   --Title
-   --Timestamp
+  A patient may add a record, consisting of several pieces of information, to their documented problems. A patient record 
+  can consist of a:
+   * Photo - Taken by the patient as an image of a skin issue.
+   * Geographic Location - Entered by the patient as a geographic location denoted in address form.
+   * Body Location - Selected by the patient from a drop down list of possible body locations.
+   * Comment - A description for the record entered by the patient.
+   * Title - Entered by the user to provide record with a title.
+   * Timestamp - Entered by the user denoting the time the record may have been recorded or issue first noticed.
+
+  A care provider may add only a comment record to their patient's problems. A Care Provider record can consist of a:
+   * Comment - A comment entered by the Care Provider to be associated with a patient's particular problem.
+
+  A patient may view all of their own problems records and their components. A care provider may view all of his patient's
+  problem's records and all of the components of these records.
 
 **Slide Show:**
 
