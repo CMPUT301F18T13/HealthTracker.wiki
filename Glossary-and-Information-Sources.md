@@ -74,17 +74,21 @@
  * **Patient View**: The app actions and UI associated with the Patient user state.
 
    **UI Views**
-    * Patient Login View: The UI visible to the patient when logging into their account.
-    * Patient Account View: The UI visible when creating a new account or editing their accounts contact details.
-    * Patient Home View: The UI shown containing 
-    * Patient Add Problem View: The UI 
-    * Patient Problem List View:
-    * Patient Edit Problem View:
-    * Patient Problem View:
-    * Patient Notification View: The UI shown 
-    * Patient Search List View:
-    * Patient Body Map View: A view of a body diagram 
-    * user Geo Location View: A map view where the user can either see a single geo-location of a record or 
+    * Patient Login View: The UI and fields visible to the patient when in the app's login screen
+    * Patient Account View: The UI and fields visible when creating a new account or editing the accounts contact info.
+    * Patient Home View: The UI shown in the home screen with several clickable buttons visible which launch activities.
+    * Patient Add Problem View: The UI and fields shown the user upon creating a new problem.
+    * Patient Problem List View: A listview of the patient's documented problems.
+    * Patient Edit Problem View: The UI and fields visible to the patient when editing a problems details.
+    * Patient Problem View: The view showing a problems details.
+    * Patient Slideshow View: A view showing a record's photos in a clickable slideshow format.
+    * User Contact Info List View: A listview showing user ID's and their contact info.
+    * User Photo View: A view showing a user choosen photo attached to a record.
+    * Patient Notification View: The UI shown when adding or editing a problem's notification settings.
+    * User Search View: The UI and fields shown when adding keywords to search
+    * User Search List View: The listview of search results from keywords specified in the Patient Search View
+    * Patient Body Map View: A view of a clickable body diagram for adding body location records.
+    * User Geo Location View: A map view where the user can either see a single geo-location of a record or 
     * User Profile Info View: A view showing a patient's contact information.
 
    **Patient Actions**
@@ -102,6 +106,22 @@
     * Search
 
   * Care Provider View: The app actions and UI associated with the Care Provider user state.
+
+**UI Views**
+    * Care Provider Home View: The UI shown in the home screen with several clickable buttons visible which launch 
+                               activities.
+    * Care Provider Problem List View: A listview of the Care Provider's patient's documented problems to browse.
+    * Care Provider Problem View: The view showing a patient's problem's details.
+    * Care Provider Patients View: Shows a list view of the patient's the care provider is assigned to
+    * Care Provider Comment View: The UI and fields visible to the care provider when adding a comment record to a 
+                                  patient's problem.
+    * User Photo View: A view showing a user choosen photo attached to a record.
+    * User Contact Info List View: Shows a listview showing user ID's and their contact info.
+    * User Search View: The UI and fields shown when adding keywords to search
+    * User Search List View: The listview of search results from keywords specified in the Patient Search View
+    * User Geo Location View: A map view where the user can either see a single geo-location of a record or 
+    * User Profile Info View: A view showing a patient's contact information.
+
   
 
    **Care Provider Actions**
