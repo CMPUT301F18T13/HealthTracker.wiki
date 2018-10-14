@@ -49,7 +49,8 @@ the user can also manage their current patients.
 
 The user must either be in a Patient or Care Provider view when using the app. -------------. The actions and UI for each user type is listed below.
 
-* Patient View: The app actions and UI associated with the Patient user state.
+* **Patient View**: The app actions and UI associated with the Patient user state.
+
   **Patient Actions**
    * Add Problem
    * View Problems
