@@ -10,5 +10,5 @@
 | Type          | Description   | 
 | ------------- |:-------------:|
 | ID            | something     |
-| col 2 is      | centered      |
-| zebra stripes | are neat      | 
+| Name          | centered      |
+| Participating Actors | are neat      | 
