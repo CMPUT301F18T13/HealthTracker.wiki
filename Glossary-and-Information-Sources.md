@@ -88,22 +88,22 @@
     * User Search View: The UI and fields shown when adding keywords to search
     * User Search List View: The listview of search results from keywords specified in the Patient Search View
     * Patient Body Map View: A view of a clickable body diagram for adding body location records.
-    * User Geo Location View: A map view where the user can either see a single geo-location of a record or 
+    * User Geo Location View: A map view where the user can either see a single geo-location of a record or view a map
+                              with all of the patient's record's documented geo-locations
     * User Profile Info View: A view showing a patient's contact information.
 
    **Patient Actions**
-    * Create Account
-    * Login
-    * Add Problem
-    * View Problems
-    * Edit Problem Details
-    * Delete Problem
-    * Add Record to Problem
-    * View Problem Records
-    * Manage Notifications
-    * View Geo Location
-    * Get User Contact Information
-    * Search
+    * Create Account: The action item(button click) in the login screen to bring the patient to a create account screen where they can create a new account. 
+    * Login: The action item in the login screen to bring the patient to the home screen.
+    * Add Problem: The action item in the home screen to bring the patient to the add problem screen where they can add a new problem.
+    * View Problems: The action item in the home screen to bring the user a listview containing documented problems.
+    * Edit Problem Details: The action item in the alert dialog that appears on click of any problem in the list problems view.
+    * Delete Problem: The action item in the alert dialog that appears on click of any problem in the list problems view.
+    * Add Record to Problem: The action item in the problem view to add a record to a problem.
+    * View Problem Records: Action item in the problem view to view a problems records.
+    * Add Notification: Action item in problem view to add notification alerts to a problem.
+    * View Geo Location: Action item in the problem view to
+    * Search: Action item in the Home view that brings user to a search screen where they can enter keywords to search and choose the search category.
 
   * **Care Provider View**: The app actions and UI associated with the Care Provider user state.
 
