@@ -49,35 +49,34 @@ the user can also manage their current patients.
 
 The user must either be in a Patient or Care Provider view when using the app. -------------. The actions and UI for each user type is listed below.
 
-### * Patient View: The app actions and UI associated with the Patient user state.
-### **Patient Actions**
-* Add Problem
-* View Problems
-* Edit Problem Details
-* Delete Problem
-* Add Record to Problem
-* View Problem Records
-* Notify??
-* View Geo Location
-* Get User Contact Information
-* Search Problems
-* Search Geo-location
-* Search Body-location
+* Patient View: The app actions and UI associated with the Patient user state.
+  **Patient Actions**
+   * Add Problem
+   * View Problems
+   * Edit Problem Details
+   * Delete Problem
+   * Add Record to Problem
+   * View Problem Records
+   * Notify??
+   * View Geo Location
+   * Get User Contact Information
+   * Search Problems
+   * Search Geo-location
+   * Search Body-location
 
-### * Care Provider View: The app actions and UI associated with the Care Provider user state.
-
-### **Care Provider Actions**
-* View Problem Records
-* Add New Comment
-* Get User Contact Information
-* Search Problems
-* Search Geo-location
-* Search Body-location
-* View Patients
-* Add Patient
-* Browse Patients Problems
-* View Photograph
-* View Geo Location
+* Care Provider View: The app actions and UI associated with the Care Provider user state.
+  **Care Provider Actions**
+   * View Problem Records
+   * Add New Comment
+   * Get User Contact Information
+   * Search Problems
+   * Search Geo-location
+   * Search Body-location
+   * View Patients
+   * Add Patient
+   * Browse Patients Problems
+   * View Photograph
+   * View Geo Location
 
 ### **System Admin Actions**
 * Restrict Photo Size
