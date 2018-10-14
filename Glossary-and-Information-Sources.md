@@ -54,9 +54,14 @@
  * **Patient View**: The app actions and UI associated with the Patient user state.
 
    **UI Views**
-    *
-    *
-    *
+    * Patient Home View
+    * Patient Add Problem View
+    * Patient Problem List View
+    * Patient Edit Problem View
+    * Patient Search List View
+    * Patient Body Map View
+    * Patient Geo Location View
+    * Patient Profile View
 
    **Patient Actions**
     * Add Problem
@@ -89,11 +94,7 @@
 ### **System Admin Actions**
 * Restrict Photo Size
 
-
-
-
 ### **Wow Factor**
-
 
 ### **Medical Resources**
 * [WebMD](https://www.webmd.com/)
