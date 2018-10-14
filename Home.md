@@ -10,13 +10,13 @@
 
 Project Part 2
 
-*[Requirements Specification](https://github.com/CMPUT301F18T13/HealthTracker/wiki/Use-Cases)
+* [Requirements Specification](https://github.com/CMPUT301F18T13/HealthTracker/wiki/Use-Cases)
 
-*[User Interface Mockup and Storyboard](https://github.com/CMPUT301F18T13/HealthTracker/wiki/User-Interface-Mockup-and-Storyboard)
+* [User Interface Mockup and Storyboard](https://github.com/CMPUT301F18T13/HealthTracker/wiki/User-Interface-Mockup-and-Storyboard)
 
-*[Release Planning](https://github.com/CMPUT301F18T13/HealthTracker/wiki/Release-Planning)
+* [Release Planning](https://github.com/CMPUT301F18T13/HealthTracker/wiki/Release-Planning)
 
-*[Glossary and Information Sources](https://github.com/CMPUT301F18T13/HealthTracker/wiki/Glossary-and-Information-Sources)
+* [Glossary and Information Sources](https://github.com/CMPUT301F18T13/HealthTracker/wiki/Glossary-and-Information-Sources)
 
 ***
 
