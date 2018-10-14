@@ -29,17 +29,15 @@
 
  A notification reminds the user to document their skin condition by taking a photographic record on a routinely basis.
 
-**Photo:**
-
- A photo is taken by the user when they would like to document a skin issue they may are experiencing.
-
 **Body Map:**
 
- A visual display of a simple human body diagram with user health entries mapped to specific bodily locations
+ A visual display of a simple human body diagram with Patient health entries mapped to specific bodily locations. Users can view the body map 
 
 **Geographic Map:**
 
- A map showing documented geographic locations where a problem has been recorded.
+ A map showing Patient documented geo-locations where a medical issue has been recorded. The geo-map has two modes:
+   * Record Location - Allows user to see the view any geo location for a record, on a map.
+   * Global Record Map - Allows user to see a map of all records, which have a location, for a patient.
 
 **User:**
 
@@ -54,14 +52,17 @@
  * **Patient View**: The app actions and UI associated with the Patient user state.
 
    **UI Views**
-    * Patient Home View
-    * Patient Add Problem View
+    * Patient Login View: The UI visible to the patient when logging into their account.
+    * Patient Account View: The UI visible when creating a new account or editing their accounts contact details.
+    * Patient Home View: The UI shown containing 
+    * Patient Add Problem View: The UI 
     * Patient Problem List View
     * Patient Edit Problem View
+    * Patient Notification View: The UI shown 
     * Patient Search List View
-    * Patient Body Map View
-    * Patient Geo Location View
-    * Patient Profile View
+    * Patient Body Map View: A view of a body diagram 
+    * user Geo Location View: A map view where the user can either see a single geo-location of a record or 
+    * User Profile Info View: A view showing a patient's contact information.
 
    **Patient Actions**
     * Add Problem
@@ -70,7 +71,7 @@
     * Delete Problem
     * Add Record to Problem
     * View Problem Records
-    * Notify??
+    * Manage Notifications
     * View Geo Location
     * Get User Contact Information
     * Search Problems
@@ -78,6 +79,8 @@
     * Search Body-location
 
   * Care Provider View: The app actions and UI associated with the Care Provider user state.
+  
+
    **Care Provider Actions**
     * View Problem Records
     * Add New Comment
