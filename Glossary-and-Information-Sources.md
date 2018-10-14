@@ -81,7 +81,7 @@
     * Patient Edit Problem View: The UI and fields visible to the patient when editing a problems details.
     * Patient Problem View: The view showing a problems details.
     * Patient Add Record View: The UI and fields shown the patient upon creating a new record.
-    * Patient Record View: The Ui fields shown the patient when viewing a problem's records.
+    * Patient Record View: The UI and fields shown to the patient when viewing a problem's records.
     * Patient Slideshow View: A view showing a record's photos in a clickable slideshow format.
     * Patient Body Map View: A view of a clickable body diagram for adding body location records.
     * Patient Notification View: The UI shown when adding or editing a problem's notification settings.
@@ -116,6 +116,7 @@
     * Care Provider Patients View: Shows a list view of the patient's the care provider is assigned to
     * Care Provider Comment View: The UI and fields visible to the care provider when adding a comment record to a 
                                   patient's problem.
+    * Care Provider Record View: The UI and fields shown to the Care Provider when viewing a problem's records.
     * User Photo View: A view showing a user choosen photo attached to a record.
     * User Contact Info List View: Shows a listview showing user ID's and their contact info.
     * User Search View: The UI and fields shown when adding keywords to search
@@ -124,22 +125,18 @@
     * User Profile Info View: A view showing a patient's contact information.
 
   
-
    **Care Provider Actions**
-    * View Problem Records
-    * Add New Comment
-    * Get User Contact Information
-    * Search Problems
-    * Search Geo-location
-    * Search Body-location
-    * View Patients
-    * Add Patient
-    * Browse Patients Problems
-    * View Photograph
-    * View Geo Location
+
+    * View Problem Records: Action item in the "Care Provider Problem View" that shows a problems records in the "Care Provider Record View".
+    * Add New Comment: Action item in the "Care Provider Problem View" that allows a care provider to add a comment record to a patient's problem.
+    * Search: Action item in the "Care Provider Home view" that brings user to "User Search View" where they can enter keywords to search and choose the search category. Upon completing their query users are shown the "User Search List View".
+    * View Patients: Action item in the "Care Provider Home view" that shows the Care giver a list view of their assigned patients in "Care Provider Patients View".
+    * Add Patient: Action item in the "Care Provider Home view" that adds a patient to the Care giver's assigned patients.
+    * View Patients Problems: Action item in the "Care Provider Home view" that shows the "Care Provider Problem List View" containing the all the patient's, assigned to the Care Provider, documented problems in a list view format.
+    * View Geo Location: Action item in the "Care Provider Problem View" that shows the patient the "User Geo Location View"
 
 ### **System Admin Actions**
-* Restrict Photo Size
+* Restricts Photo Size to less than 65536 bytes
 
 ### **Wow Factor**
 
