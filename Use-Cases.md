@@ -17,6 +17,6 @@
 | Precondition | Logged in as a patient. Patient has a new medical problem to record. |
 | Postcondition | A new problem appears in problem list. |
 | Basic flow |  1. User selects “add problem” button  
-2. User enters title of max 30 characters, starting date, and description of max  
-3. User selects save button |
+||2. User enters title of max 30 characters, starting date, and description of max  |
+||3. User selects save button |
 
