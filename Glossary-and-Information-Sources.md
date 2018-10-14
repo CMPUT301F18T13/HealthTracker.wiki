@@ -124,9 +124,8 @@
     * User Geo Location View: A map view where the user can either see a single geo-location of a record or 
     * User Profile Info View: A view showing a patient's contact information.
 
-  
-   **Care Provider Actions**
-
+ 
+    **Care Provider Actions**
     * View Problem Records: Action item in the "Care Provider Problem View" that shows a problems records in the "Care Provider Record View".
     * Add New Comment: Action item in the "Care Provider Problem View" that allows a care provider to add a comment record to a patient's problem.
     * Search: Action item in the "Care Provider Home view" that brings user to "User Search View" where they can enter keywords to search and choose the search category. Upon completing their query users are shown the "User Search List View".
