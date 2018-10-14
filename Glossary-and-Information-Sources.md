@@ -2,8 +2,6 @@
 ***
 
 ### **Terms**
-* **User**
-An individual who uses the HealthTracker app and has a user account.
 
 * **Problem**
 A problem is a skin or medical issue that the user is experiencing. Each problem will initially have a:
@@ -42,14 +40,16 @@ A visual display of a simple human body diagram with user health entries mapped 
 
 A map showing documented geographic locations where a problem has been recorded.
 
-
 * **User**
 
-An individual who uses the HealthTracker app and has a an account. A user is either a:
+An individual who uses the HealthTracker app and has an account. A user is either a:
 * Patient - A state where the user can create new problems and add records to these problems. 
 * Care Provider - A state where the user can view, comment on, and search their patient's problems. In this state
 the user can also manage their current patients.
 
+The user must either be in a Patient or Care Provider view when using the app. -------------. The actions and UI for each user type is listed below.
+
+### * Patient View: The app actions and UI associated with the Patient user state.
 ### **Patient Actions**
 * Add Problem
 * View Problems
@@ -63,6 +63,8 @@ the user can also manage their current patients.
 * Search Problems
 * Search Geo-location
 * Search Body-location
+
+### * Care Provider View: The app actions and UI associated with the Care Provider user state.
 
 ### **Care Provider Actions**
 * View Problem Records
