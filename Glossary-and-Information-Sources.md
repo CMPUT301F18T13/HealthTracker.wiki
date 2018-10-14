@@ -105,9 +105,9 @@
     * Get User Contact Information
     * Search
 
-  * Care Provider View: The app actions and UI associated with the Care Provider user state.
+  * **Care Provider View**: The app actions and UI associated with the Care Provider user state.
 
-**UI Views**
+    **UI Views**
     * Care Provider Home View: The UI shown in the home screen with several clickable buttons visible which launch 
                                activities.
     * Care Provider Problem List View: A listview of the Care Provider's patient's documented problems to browse.
