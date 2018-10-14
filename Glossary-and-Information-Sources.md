@@ -53,6 +53,11 @@
 
  * **Patient View**: The app actions and UI associated with the Patient user state.
 
+   **UI Views**
+    *
+    *
+    *
+
    **Patient Actions**
     * Add Problem
     * View Problems
