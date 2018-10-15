@@ -1,5 +1,5 @@
-[Use Case 1: US 01.01.01](#use-case-1) Record Problem
-[Use Case 2: US 01.01.02](#use-case-2) Max Problem Title Length
+[Use Case 1: US 01.01.01](#use-case-1) Record Problem  
+[Use Case 2: US 01.01.02](#use-case-2) Max Problem Title Length  
 [Use Case 3: US 01.01.03](#use-case-3) Max Problem Description Length
 
 
