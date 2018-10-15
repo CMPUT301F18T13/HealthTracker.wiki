@@ -1,11 +1,11 @@
-[Use Case 1: US 01.01.01](#01.01.01): Record a problem with a title, date started, and description
+[Use Case 1: US 01.01.01](# 01.01.01): Record a problem with a title, date started, and description
 
 
 
 
 
 
-| # Type          | Description   | 
+| Type          | Description   | 
 | ------------- |:-------------:|
 | ID | 01.01.01 |
 | Name | Record Problem |
