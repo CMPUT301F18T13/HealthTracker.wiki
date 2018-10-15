@@ -1,4 +1,4 @@
-[Use Case 1: US 01.01.01](#id): Record a problem with a title, date started, and description
+[Use Case 1: US 01.01.01](#01.01.01): Record a problem with a title, date started, and description
 
 
 
@@ -9,7 +9,7 @@
 
 | Type          | Description   | 
 | ------------- |:-------------:|
-| (#ID) | 01.01.01 |
+| ID | # 01.01.01 |
 | Name | Record Problem |
 | Participating Actors | Patient |
 | Goal | Add a problem which must include title, starting date, and description. |
