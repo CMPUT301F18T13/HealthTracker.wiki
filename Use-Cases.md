@@ -7,7 +7,7 @@
 
 | Type          | Description   | 
 | ------------- |:-------------:|
-| ID | # 01.01.01 |
+| ID | #01.01.01 |
 | Name | Record Problem |
 | Participating Actors | Patient |
 | Goal | Add a problem which must include title, starting date, and description. |
