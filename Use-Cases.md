@@ -26,7 +26,7 @@
 | Basic flow |  1. User selects “add problem” button <br /> 2. User enters title of max 30 characters, starting date, and description of max 300 characters <br /> 3. User selects “save” button |
 | Alternative flow | 2.1 User selects “home” button or android back button without selecting “save”  <br /> 2.2 Dialog box asks patient “Save changes to this problem?” and gives the options “Yes” and “No” <br /> 2.3 App returns to home screen, without saving the problem if the patient selected “No” or saves the problem then returns to home screen if the patient selected “Yes”|
 | Exception Flow | 2.3.1 User selects “Yes” when any of the title, date, or description fields are empty or invalid <br /> 2.3.2 Display error  message <br /> 2.3.3 Return to step 2 <br /> 3.1 Any of the title, date, or description fields are empty or invalid <br /> 3.2 Display error  message <br /> 3.3 Return to step 2|
-| Related | Use case 2, Use case 3 |
+| Related | [Use Case 2](#use-case-2), [Use Case 3](#use-case-3) |
  
  
 <h4 id="use-case-2">
