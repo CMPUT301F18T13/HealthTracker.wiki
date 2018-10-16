@@ -1,13 +1,13 @@
 [Use Case 1: US 01.01.01](#use-case-1) Record Problem  
 [Use Case 2: US 01.01.02](#use-case-2) Max Problem Title Length  
 [Use Case 3: US 01.01.03](#use-case-3) Max Problem Description Length  
-[Use Case 4: US 01.02.01](#use-case-4)  
-[Use Case 5: US 01.03.01](#use-case-5)  
-[Use Case 6: US 01.04.01](#use-case-6)  
-[Use Case 7: US 01.05.01 and US 2.02.01](#use-case-7)  
-[Use Case 8: US 02.01.01](#use-case-8)  
-[Use Case 9: US 02.03.01](#use-case-9)  
-[Use Case 10: US 02.04.01](#use-case-10)  
+[Use Case 4: US 01.02.01](#use-case-4) Patient Views Problems  
+[Use Case 5: US 01.03.01](#use-case-5) Edit Problem  
+[Use Case 6: US 01.04.01](#use-case-6) Delete Problem  
+[Use Case 7: US 01.05.01 and US 2.02.01](#use-case-7) Add Record  
+[Use Case 8: US 02.01.01](#use-case-8) View Records  
+[Use Case 9: US 02.03.01](#use-case-9) Add a Geo-location to a Record  
+[Use Case 10: US 02.04.01](#use-case-10) Add a Body Location to a Record  
 
  
  
