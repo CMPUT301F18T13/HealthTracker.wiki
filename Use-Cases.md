@@ -1,12 +1,21 @@
 [Use Case 1: US 01.01.01](#use-case-1) Record Problem  
 [Use Case 2: US 01.01.02](#use-case-2) Max Problem Title Length  
 [Use Case 3: US 01.01.03](#use-case-3) Max Problem Description Length
+[Use Case 4: US 01.02.01](#use-case-4)
+[Use Case 5: US 01.03.01](#use-case-5)
+[Use Case 6: US 01.04.01](#use-case-6)
+[Use Case 7: US 01.05.01 and US 2.02.01](#use-case-7)
+[Use Case 8: US 02.01.01](#use-case-8)
+[Use Case 9: US 02.03.01](#use-case-9)
+[Use Case 10: US 02.04.01](#use-case-10)
 
  
  
  
 <h4 id="use-case-1">
  
+| Type          | Description   | 
+| ------------- |-------------|
 | ID | 01.01.01 |
 | Name | Record Problem |
 | Participating Actors | Patient |
@@ -16,7 +25,7 @@
 | Postcondition | A new problem appears in problem list. |
 | Basic flow |  1. User selects “add problem” button <br /> 2. User enters title of max 30 characters, starting date, and description of max 300 characters <br /> 3. User selects “save” button |
 | Alternative flow | 2.1 User selects “home” button or android back button without selecting “save”  <br /> 2.2 Dialog box asks patient “Save changes to this problem?” and gives the options “Yes” and “No” <br /> 2.3 App returns to home screen, without saving the problem if the patient selected “No” or saves the problem then returns to home screen if the patient selected “Yes”|
-| Exception Flow | 2.3.1 User selects “Yes” when any of the title, date, or description fields are empty or invalid <br /> 2.3.2 Display error  message <br /> 2.3.3 Return to step 2 <br /> 3.1 Any of the title, date, or description fields are empty or invalid <br /> 3.2 Display error  message <br /> 3.3 Return to step 2 |
+| Exception Flow | 2.3.1 User selects “Yes” when any of the title, date, or description fields are empty or invalid <br /> 2.3.2 Display error  message <br /> 2.3.3 Return to step 2 <br /> 3.1 Any of the title, date, or description fields are empty or invalid <br /> 3.2 Display error  message <br /> 3.3 Return to step 2|
 | Related | Use case 2, Use case 3 |
  
  
@@ -138,11 +147,7 @@
 | Exception Flow ||
 | Related | [Use Case 4](#use-case-4),  [Use Case 5](#use-case-5)|
  
- 
- 
-US 02.03.01
-As a patient, records can have a geo-location.
-Patients will be able to add in a geo-location in the record view
+
  
 <h4 id="use-case-9">
  
@@ -161,10 +166,6 @@ Patients will be able to add in a geo-location in the record view
 | Related | [Use Case 7](#use-case-7),  [Use Case 8](#use-case-8)|
  
  
- 
-US 02.04.01
-As a patient, records can have a body location.
-Patients will be able to add in a bodky location via drop down menu
  
 <h4 id="use-case-10">
  
