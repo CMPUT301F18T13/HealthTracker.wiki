@@ -2,12 +2,11 @@
 [Use Case 2: US 01.01.02](#use-case-2) Max Problem Title Length  
 [Use Case 3: US 01.01.03](#use-case-3) Max Problem Description Length
 
-
-
+ 
+ 
+ 
 <h4 id="use-case-1">
-
-| Type          | Description   | 
-| ------------- |-------------|
+ 
 | ID | 01.01.01 |
 | Name | Record Problem |
 | Participating Actors | Patient |
@@ -15,11 +14,12 @@
 | Trigger | Patient presses “Add Problem” button. |
 | Precondition | Logged in as a patient. Patient has a new medical problem to record. |
 | Postcondition | A new problem appears in problem list. |
-| Basic flow |  1. User selects “add problem” button <br /> 2. User enters title of max 30 characters, starting date, and description of max 300 characters <br /> 3. User selects save button |
-| Alternative flow | |
-| Exception Flow | 3.1 Any of the title, date, or description fields are empty <br /> 3.2 Display error  message <br /> 3.3 Return to step 2 |
-| Related | [Use Case 2](#use-case-2), [Use Case 3](#use-case-3) |
-
+| Basic flow |  1. User selects “add problem” button <br /> 2. User enters title of max 30 characters, starting date, and description of max 300 characters <br /> 3. User selects “save” button |
+| Alternative flow | 2.1 User selects “home” button or android back button without selecting “save”  <br /> 2.2 Dialog box asks patient “Save changes to this problem?” and gives the options “Yes” and “No” <br /> 2.3 App returns to home screen, without saving the problem if the patient selected “No” or saves the problem then returns to home screen if the patient selected “Yes”|
+| Exception Flow | 2.3.1 User selects “Yes” when any of the title, date, or description fields are empty or invalid <br /> 2.3.2 Display error  message <br /> 2.3.3 Return to step 2 <br /> 3.1 Any of the title, date, or description fields are empty or invalid <br /> 3.2 Display error  message <br /> 3.3 Return to step 2 |
+| Related | Use case 2, Use case 3 |
+ 
+ 
 <h4 id="use-case-2">
  
 | Type          | Description   | 
@@ -35,7 +35,8 @@
 | Alternative flow | |
 | Exception Flow | |
 | Related | [Use Case 1](#use-case-1)|
-
+ 
+ 
 <h4 id="use-case-3">
  
 | Type          | Description   | 
@@ -51,3 +52,133 @@
 | Alternative flow | |
 | Exception Flow | |
 | Related | [Use Case 1](#use-case-1)|
+ 
+ 
+<h4 id="use-case-4">
+ 
+| Type          | Description   | 
+| ------------- |-------------|
+| ID | 01.02.01 |
+| Name |Patient Views Problems |
+| Participating Actors | Patient |
+| Goal | Patient can view a list of all of the problems they have added. |
+| Trigger |Patient selects “View” button. |
+| Precondition | Logged in as a patient. Patient has added at least one problem. |
+| Postcondition | A scrollable list of all of the problems that the patient has added appears on the screen. |
+| Basic flow |  1. Patient adds any number of problems <br /> 2. Patient selects “View” button <br /> 3. Patient is taken to a new activity which shows a scrollable list of their problems. The title, date, and number of records for each problem are displayed in the list|
+| Alternative flow | |
+| Exception Flow | 2.1 User selects “View” button when no problems are stored <br /> 2.2 A toast message tells patient “No problems to view” and the app stays on the current activity with no change on the screen|
+| Related | [Use Case 1](#use-case-1)|
+ 
+ 
+<h4 id="use-case-5">
+ 
+| Type          | Description   | 
+| ------------- |-------------|
+| ID | 01.03.01 |
+| Name |Edit Problem |
+| Participating Actors | Patient |
+| Goal | Patient can edit the details of any of their problems. |
+| Trigger |Patient selects a problem in the problem listview then selects the “edit” option. |
+| Precondition | Logged in as a patient. At least one problem is stored. |
+| Postcondition | Any number of details (i.e. title, date or records) of a problem have been changed. |
+| Basic flow |  1. Patient adds any number of problems <br /> 2. Patient selects “View” button <br /> 3. Patient selects any problem from the problem list <br /> 4. A dialog box appears and asks patient “What would you like to do?”. Patient is given the options “edit”, “delete”, and “cancel” <br /> 5. Patient selects “edit” option <br /> 6. Patient makes changes to details in new activity <br /> 7. Patient selects “save” button <br /> 8. The problem is updated with any changes made and the app returns to problem list screen  |
+| Alternative flow | 4.1 Patient selects “cancel” option <br /> 4.2 Dialog box disappears and nothing changes <br /> 6.1. Patient selects “Problem List” button or android back button without selecting “save” <br /> 6.2 Dialog box asks patient “Save changes to this problem?” and gives the options “Yes” and “No” <br /> 6.3 App returns to problem list, with the problem unchanged if the patient selected “No” or with the updated problem if the patient selected “Yes”|
+| Exception Flow |6.3.1 User selects “Yes” when any of the title, date, or description fields are empty or invalid <br /> 6.3.2 Display error  message <br /> 6.3.3 Return to step 6 <br /> 7.1 Any of the title, date, or description fields are empty or invalid <br /> 7.2 Display error  message <br /> 7.3 Return to step 6|
+| Related | [Use Case 1](#use-case-1),  [Use Case 4](#use-case-4)|
+ 
+ 
+<h4 id="use-case-6">
+ 
+| Type          | Description   | 
+| ------------- |-------------|
+| ID | 01.04.01 |
+| Name |Delete Problem |
+| Participating Actors | Patient |
+| Goal | Patient can delete any of their problems. |
+| Trigger |Patient selects a problem in the problem listview then selects the “delete” option. |
+| Precondition | Logged in as a patient. At least one problem is stored. |
+| Postcondition | A selected problem has been permanently deleted. The problem no longer appears in the problem listview. |
+| Basic flow |  1. Patient adds any number of problems <br /> 2. Patient selects “View” button <br /> 3. Patient selects any problem from the problem list <br /> 4. A dialog box appears and asks patient “What would you like to do?”. Patient is given the options “edit”, “delete”, and “cancel” <br /> 5. Patient selects “delete” option <br /> 6. Problem is permanently deleted and disappears from listview|
+| Alternative flow | 4.1 Patient selects “cancel” option <br /> 4.2 Dialog box disappears and nothing changes <br />|
+| Exception Flow ||
+| Related | [Use Case 1](#use-case-1),  [Use Case 4](#use-case-4)|
+ 
+ 
+<h4 id="use-case-7">
+ 
+| Type          | Description   | 
+| ------------- |-------------|
+| ID | 01.05.01 and 2.02.01 |
+| Name | Add Record |
+| Participating Actors | Patient |
+| Goal | Patient can add records (geo-location, body location, notes, photos ) to problems. |
+| Trigger | When editing or adding a problem the patient selects the “add record” button. |
+| Precondition | Logged in as a patient. At least one problem is stored. Patient is editing or adding a problem.|
+| Postcondition | The selected or newly added problem has a new record. |
+| Basic flow | 1. Patient selects “add record” button <br /> 2. Patient adds 1 or more details to the record <br /> 3. Patient selects “save” button <br /> 4. The new record is added to the problem. The number of records shown for the problem in the problem listview will update. The new record will appear in the edit problem screen for the problem that is being added or edited.|
+| Alternative flow | 2.1. Patient selects “back to problem” button or android back button without selecting “save” <br /> 2.2 Dialog box asks patient “Save this record?” and gives the options “Yes” and “No” <br /> 2.3 App returns to the related problem, with no changes present if the patient selected “No” or with the the updated record present if the patient selected “Yes” <br />|
+| Exception Flow |1.1 Patient selects “save” without adding at least 1 detail to the record <br /> 1.2 A toast message will inform the patient that they must add at least 1 detail before saving the record. No change appears on screen <br /> 2.3.1 Patient selects “Yes” without having added at least 1 detail to the record <br /> 2.3.2 A toast message will inform the patient that they must add at least 1 detail before saving the record. Dialog box disappears. No further change appears on screen|
+| Related | [Use Case 1](#use-case-1),  [Use Case 5](#use-case-5)|
+ 
+ 
+<h4 id="use-case-8">
+ 
+| Type          | Description   | 
+| ------------- |-------------|
+| ID | 02.01.01 |
+| Name | View Records |
+| Participating Actors | Patient, Care provider |
+| Goal | Patient and care provider can view all of the details of every record associated with a particular problem. |
+| Trigger | Patient or care provider navigates selects a problem from the problems list then when prompted selects “edit”. |
+| Precondition |The patient or care provider is viewing the list of problems.|
+| Postcondition |The patient or care provider can view all of the record details associated with a particular problem. |
+| Basic flow | 1. User selects a problem from their problems list <br /> 2. User selects “edit” in dialog box <br /> 3. In the edit screen a list of records associated with that problem is shown, with each record having its own drop down arrow <br /> 4. The user selects the drop down arrow next to any record to see all of the details of that record|
+| Alternative flow | |
+| Exception Flow ||
+| Related | [Use Case 4](#use-case-4),  [Use Case 5](#use-case-5)|
+ 
+ 
+ 
+US 02.03.01
+As a patient, records can have a geo-location.
+Patients will be able to add in a geo-location in the record view
+ 
+<h4 id="use-case-9">
+ 
+| Type          | Description   | 
+| ------------- |-------------|
+| ID | 2.03.01 |
+| Name | Add geo-location to record |
+| Participating Actors | Patient |
+| Goal | Patient can add a geo-location to a record. |
+| Trigger | When editing or adding a record the patient selects the “geo-location” button. |
+| Precondition | At least one problem exists. Patient is adding or editing a particular record. The record does not already have a geo-location.|
+| Postcondition | The selected or newly added record has a new geo-location. |
+| Basic flow | 1. Patient selects “geo-location” button from record screen <br /> 2. Patient drags a pin onto a gps map to indicate geo-location or enters an address into address field <br /> 3. Patient selects “save” button <br /> 4. The new geo-location is added to the record. A map showing the chosen geo-location will appear on the record screen|
+| Alternative flow | 3.1. Patient selects “back to record” button or android back button without selecting “save” <br /> 3.2 Dialog box asks patient “Save this geo-location?” and gives the options “Yes” and “No” <br /> 3.3 App returns to the related record, with no changes present if the patient selected “No” or with the the updated geo-location present if the patient selected “Yes” <br />|
+| Exception Flow |1.1 Patient selects “save” button without choosing a geo-location <br /> 1.2 A toast message informs the patient that they must choose a geo-location before saving. No further changes on screen <br /> 3.3.1 Patient selects “Yes” without having chosen a geo-location <br /> 3.3.2 A toast message informs the patient that they must choose a geo-location before saving. Dialog box disappears. No further changes on screen |
+| Related | [Use Case 7](#use-case-7),  [Use Case 8](#use-case-8)|
+ 
+ 
+ 
+US 02.04.01
+As a patient, records can have a body location.
+Patients will be able to add in a bodky location via drop down menu
+ 
+<h4 id="use-case-10">
+ 
+| Type          | Description   | 
+| ------------- |-------------|
+| ID | 2.04.01 |
+| Name | Add a body location to a record |
+| Participating Actors | Patient |
+| Goal | Patient can add a body location to a record. |
+| Trigger | When editing or adding a record the patient selects the “body location” button. |
+| Precondition | At least one problem exists. Patient is adding or editing a particular record. The record does not already have a body location. The patient has uploaded a front and back body picture.|
+| Postcondition | The selected or newly added record has a new body location. |
+| Basic flow | 1. Patient selects “body location” button from record screen <br /> 2. Patient selects a body part on either the front body or back body picture of themself <br /> 3. Patient selects “save” button <br /> 4. The new body location is added to the record.The front or back body picture with an arrow indicating the body location point will appear on the record screen.|
+| Alternative flow | 2.1. Patient selects “back to record” button or android back button without selecting “save” <br /> 2.2 Dialog box asks patient “Save this body location?” and gives the options “Yes” and “No” <br /> 2.3 App returns to the related record, with no changes present if the patient selected “No” or with the the updated body location present if the patient selected “Yes” <br />|
+| Exception Flow |1.1-1 Patient selects “body location” button without having uploaded a front and back body picture of themself. 1.2-1 A toast message informs the patient that they must upload a front and back body picture before choosing a body location. App remains on record screen. No changes <br /> 1.1-2 Patient selects “save” button without choosing a body location <br /> 1.2-2 A toast message informs the patient that they must choose a body location before saving. No further changes on screen <br /> 2.3.1 Patient selects “Yes” without having chosen a body location <br /> 2.3.2 A toast message informs the patient that they must choose a body location before saving. Dialog box disappears. No further changes on screen |
+| Related | [Use Case 7](#use-case-7),  [Use Case 8](#use-case-8)|
+
