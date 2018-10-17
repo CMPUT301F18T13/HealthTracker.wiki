@@ -16,7 +16,7 @@
 [Use Case 25: US 06.01.01](#use-case-25) View the list of patients  
 [Use Case 26: US 07.01.01](#use-case-26) Add  patients  
 [Use Case 27: US 07.01.01](#use-case-27) Browse patients problems  
-[Use Case 28: US 07.01.01](#use-case-28) Add Comment
+[Use Case 28: US 07.01.01](#use-case-28) Add Comment  
 [Use Case 29: US 08.01.01](#use-case-29) Offline working  
 [Use Case 30: US 09.01.01](#use-case-30) Optionally attach photographs to a record  
 [Use Case 31: US 09.01.02](#use-case-31) Maximum number of photographs attached to a record  
