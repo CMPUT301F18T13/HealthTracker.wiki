@@ -362,6 +362,15 @@
 
 
 
+<h4 id="use-case-29">
+
+| Type          | Description   | 
+| ------------- |-------------|
+| ID | 08.01.01 |
+| Name | Offline  |
+
+
+
 <h4 id="use-case-30">
  
 | Type          | Description   | 
