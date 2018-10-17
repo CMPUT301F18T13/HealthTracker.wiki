@@ -283,7 +283,7 @@
 |  Postcondition  |  A new patient is added every time |	
 |  Basic Flow |  1. User presses the “Add Patients” button in the Home page<br /> 2. System prompts user for a patientID. <br /> 3. User inputs the new patient’s patientID<br /> 3. User presses the “Add” button in Add page and system back to the Home page.  |
 |  Alternative Flow  |    |
-|  Exception Flow  |  3.1 The entered patientID does not exist <br /> 3.2 System displays "Patient not exist" message. <br /> 3.3 System returns to Stept 2.  |
+|  Exception Flow  |  3.1 The entered patientID does not exist <br /> 3.2 System displays "Patient not exist" message. <br /> 3.3 System returns to Step 2.  |
 |  Includes  |   |
  
  
