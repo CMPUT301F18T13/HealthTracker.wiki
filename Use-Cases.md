@@ -8,15 +8,16 @@
 [Use Case 8: US 02.01.01](#use-case-8) View Records  
 [Use Case 9: US 02.03.01](#use-case-9) Add a Geo-location to a Record  
 [Use Case 10: US 02.04.01](#use-case-10) Add a Body Location to a Record  
-[Use Case 21: US 03.02.01](#use-case-21) Edit the contact information  
-[Use Case 22: US 03.03.01](#use-case-22) Retrieve and view contact information  
-[Use Case 23: US 04.01.01](#use-case-23) Search by Keywords and Show Results  
-[Use Case 24: US 04.02.01](#use-case-24) Search by Geo-location and Show Results  
-[Use Case 25: US 04.02.01](#use-case-25) Search by Body-location and Show Results  
-[Use Case 26: US 06.01.01](#use-case-26) View the list of patients  
-[Use Case 27: US 07.01.01](#use-case-27) Add  patients  
-[Use Case 28: US 07.01.01](#use-case-28) Browse patients problems  
-[Use Case 29: US 07.01.01](#use-case-29) Add Comment  
+[Use Case 20: US 03.02.01](#use-case-20) Edit the contact information  
+[Use Case 21: US 03.03.01](#use-case-21) Retrieve and view contact information  
+[Use Case 22: US 04.01.01](#use-case-22) Search by Keywords and Show Results  
+[Use Case 23: US 04.02.01](#use-case-23) Search by Geo-location and Show Results  
+[Use Case 24: US 04.02.01](#use-case-24) Search by Body-location and Show Results  
+[Use Case 25: US 06.01.01](#use-case-25) View the list of patients  
+[Use Case 26: US 07.01.01](#use-case-26) Add  patients  
+[Use Case 27: US 07.01.01](#use-case-27) Browse patients problems  
+[Use Case 28: US 07.01.01](#use-case-28) Add Comment
+[Use Case 29: US 08.01.01](#use-case-29) Offline working  
 [Use Case 30: US 09.01.01](#use-case-30) Optionally attach photographs to a record  
 [Use Case 31: US 09.01.02](#use-case-31) Maximum number of photographs attached to a record  
 [Use Case 32: US 09.02.01](#use-case-32) View attached photograph for a record  
@@ -199,7 +200,7 @@
 
 
 
-<h4 id="use-case-21">
+<h4 id="use-case-20">
 
 |   Type    |  Description   |
 | -------- | -------- |
@@ -210,14 +211,14 @@
 |  Trigger  |  Patient presses “User Setting” button.  |
 |  Precondition  |  Logged in as patient and profile is stored  |
 |  Postcondition  |  Any change in profile page will be saved.  |	
-|  Basic Flow |  1. Patient presses “User Setting” button<br /> 2. Patient enters new email, and new phone number<br /> 3. Patient presses  “Save” button<br /> 4.The profile is updated with any changes made and the app returns to patient’s Home page |
+|  Basic Flow |  1. Patient presses “User Setting” button<br /> 2. Patient enters new email, and new phone number<br /> 3. Patient presses  “Save” button<br /> 4.The profile is updated with any changes made and the app returns to the patient’s Home page |
 |  Alternative Flow  |    |
 |  Exception Flow  |  2.1 Patient enters illegal-format email or phone number<br /> 2.2 profile fields are empty when presses “Save” button |
 |  Includes  |  TODO  |
 
 
 
-<h4 id="use-case-22">
+<h4 id="use-case-21">
 
 |   Type   |   Description   |
 | -------- | -------- |
@@ -235,7 +236,7 @@
 
 
 
-<h4 id="use-case-23">
+<h4 id="use-case-22">
 
 |   Type    |  Description   |
 | -------- | -------- |
@@ -246,14 +247,14 @@
 |  Trigger  |  User presses the “Search” Button  |
 |  Precondition  |  Some keywords are typed in the search box and search type is selected “Keyword”  |
 |  Postcondition  |  All problems or records that contain the keywords situated in the search box will be shown to the user in a list.  |	
-|  Basic Flow |  1. User presses the “Search” button in the Home page<br /> 2. Some keywords are typed in the search box and search type is selected “Keyword”<br /> 3. User presses the “Search” button in the search page<br /> 4. All problems or records that contain the keywords situated in the search box will be shown to the user in a list.<br />5. User presses “Back” button and start a new search |
+|  Basic Flow |  1. User presses the “Search” button in the Home page<br /> 2. Some keywords are typed in the search box and search type is selected “Keyword”<br /> 3. User presses the “Search” button in the search page<br /> 4. All problems or records that contain the keywords situated in the search box will be shown to the user in a list.<br />5. User presses “Back” button and starts a new search |
 |  Alternative Flow  |    |
 |  Exception Flow  |    |
 |  Includes  |  TODO  |
 
 
 
-<h4 id="use-case-24">
+<h4 id="use-case-23">
 
 |   Type    |  Description   |
 | -------- | -------- |
@@ -264,14 +265,14 @@
 |  Trigger  |  User presses the “Search” Button  |
 |  Precondition  |  Some keywords are typed in the search box and search type is selected “Geo-Loc”  |
 |  Postcondition  |  All problems or records that contain the keywords situated in the search box will be shown to the user in a list.  |	
-|  Basic Flow |  1. User presses the “Search” button in the Home page<br /> 2. Some keywords are typed in the search box and search type is selected “Geo-Loc”<br /> 3. User presses the “Search” button in the search page<br /> 4. All problems or records that contain the keywords situated in the search box will be shown to the user in a list.<br />5. User presses “Back” button and start a new search |
+|  Basic Flow |  1. User presses the “Search” button in the Home page<br /> 2. Some keywords are typed in the search box and search type is selected “Geo-Loc”<br /> 3. User presses the “Search” button in the search page<br /> 4. All problems or records that contain the keywords situated in the search box will be shown to the user in a list.<br />5. User presses “Back” button and starts a new search |
 |  Alternative Flow  |    |
-|  Exception Flow  |  2.1 User enters a set of keywords that doesn’t include a geo-location and then select “Geo-Loc”  |
+|  Exception Flow  |  2.1 User enters a set of keywords that don’t include a geo-location and then select “Geo-Loc”  |
 |  Includes  |  TODO  |
 
 
 
-<h4 id="use-case-25">
+<h4 id="use-case-24">
 
 |   Type    |  Description   |
 | -------- | -------- |
@@ -282,14 +283,14 @@
 |  Trigger  |  User presses the “Search” Button  |
 |  Precondition  |  Some keywords are typed in the search box and search type is selected “Body-Loc”  |
 |  Postcondition  |  All problems or records that contain the keywords situated in the search box will be shown to the user in a list.  |	
-|  Basic Flow |  1. User presses the “Search” button in the Home page<br /> 2. Some keywords are typed in the search box and search type is selected “Body-Loc”<br /> 3. User presses the “Search” button in the search page<br /> 4. All problems or records that contain the keywords situated in the search box will be shown to the user in a list.<br />5. User presses “Back” button and start a new search |
+|  Basic Flow |  1. User presses the “Search” button in the Home page<br /> 2. Some keywords are typed in the search box and search type is selected “Body-Loc”<br /> 3. User presses the “Search” button in the search page<br /> 4. All problems or records that contain the keywords situated in the search box will be shown to the user in a list.<br />5. User presses “Back” button and starts a new search |
 |  Alternative Flow  |    |
-|  Exception Flow  |  2.1 User enters a set of keywords that doesn’t include a geo-location and then select “Body-Loc”  |
+|  Exception Flow  |  2.1 User enters a set of keywords that don’t include a geo-location and then select “Body-Loc”  |
 |  Includes  |  TODO  |
 
 
 
-<h4 id="use-case-26">
+<h4 id="use-case-25">
 
 |   Type    |  Description   |
 | -------- | -------- |
@@ -298,7 +299,7 @@
 |  Participation Actors| Care provider  |
 |  Goal  |  Care provider can view a list of patients he is assigned to. |
 |  Trigger  |  User presses the “View Patients” button  |
-|  Precondition  |  User logged in as care provider.  |
+|  Precondition  |  User logged in as a care provider.  |
 |  Postcondition  |  A list of patients will be shown.  |	
 |  Basic Flow |  1. User presses the “View Patients” button in Home page<br /> 2. A list of patients will be shown.  |
 |  Alternative Flow  |  d  |
@@ -307,25 +308,25 @@
 
 
 
-<h4 id="use-case-27">
+<h4 id="use-case-26">
 
 |   Type    |  Description   |
 | -------- | -------- |
 |  ID  |  US 07.01.01  |
-|  Name  |  Add  patients  |
+|  Name  | Add patients |
 |  Participation Actors| Care provider  |
 |  Goal  |  Care provider can add more patients. |
 |  Trigger  |  User presses the “Add Patients” button  |
-|  Precondition  |  User logged in as care provider.  |
-|  Postcondition  |  A new patients is added every time |	
-|  Basic Flow |  1. User presses the “Add Patients” button in Home page<br /> 2. User enters the new patient’s patientID<br /> 3. User presses the “Add” button in Add page  |
+|  Precondition  |  User logged in as a care provider.  |
+|  Postcondition  |  A new patient is added every time |	
+|  Basic Flow |  1. User presses the “Add Patients” button in the Home page<br /> 2. User enters the new patient’s patientID<br /> 3. User presses the “Add” button in Add page  |
 |  Alternative Flow  |    |
 |  Exception Flow  |  2.1 The entered patientID does not exist |
 |  Includes  |  TODO  |
 
 
 
-<h4 id="use-case-28">
+<h4 id="use-case-27">
 
 |   Type    |  Description   |
 | -------- | -------- |
@@ -336,13 +337,28 @@
 |  Trigger  |  User selects a curtain patient from patients list |
 |  Precondition  |  Care provider enters the list of patients.  |
 |  Postcondition  |  A list of the selected patient’s problems will be shown.  |	
-|  Basic Flow |  1. User selects a curtain patients in patients list page<br /> 2. A list of he selected patient’s problems will be shown..  |
+|  Basic Flow |  1. User selects a certain patients in patients list page<br /> 2. A list of the selected patient’s problems will be shown.  |
 |  Alternative Flow  |    |
 |  Exception Flow  |  2.1 The selected patient has no problem uploaded. |
 |  Includes  |  US 06.01.01  |
 
 
-<h4 id="use-case-30">
+
+<h4 id="use-case-28">
+ 
+|   Type    |  Description   |
+| -------- | -------- |
+|  ID  |  US 07.01.01  |
+| Name |  Add Comment  |
+| Participating Actors |  Care Provider  |
+| Goal |  Add comment records to patients' problems.  |
+| Trigger |  Care Provider presses “Add comment” button.  |
+| Precondition |  1. Logged in as a Care Provider. <br /> 2. Patient has a medical problem already.  |
+| Postcondition |  New comment is added by Care Provider.  |
+| Basic flow |  1. User presses “Add comment” button. <br /> 2. System prompts user for title and comment. <br /> 3. User enters title of max 30 characters and a comment. <br /> 4. User presses “+” button to add more comments. <br /> 5. User presses “Save” button and system back to the problem details page.  |
+|  Alternative Flow  |     |
+|  Exception Flow  |  4.1 User presses “+” button to add new one without save current edition. <br /> 5.1 Any of the title or comment fields are empty.  |
+|  Includes  |  Use case 2, Use case 3  |
 
 
 
