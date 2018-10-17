@@ -9,10 +9,10 @@
 [Use Case 9: US 02.03.01](#use-case-9) Add a Geo-location to a Record  
 [Use Case 10: US 02.04.01](#use-case-10) Add a Body Location to a Record  
 [Use Case 30: US 09.01.01](#use-case-30) Optionally attach photographs to a record  
-[Use Case 31: US 09.01.02](#use-case-31) Maximum number of photographs attached to a record 
-[Use Case 32: US 09.02.01](#use-case-32) View attached photograph for a record 
-[Use Case 33: US 09.03.01](#use-case-33) Maximum size of photograph 
-[Use Case 34: US 10.01.01](#use-case-34) Specify a geo location 
+[Use Case 31: US 09.01.02](#use-case-31) Maximum number of photographs attached to a record  
+[Use Case 32: US 09.02.01](#use-case-32) View attached photograph for a record  
+[Use Case 33: US 09.03.01](#use-case-33) Maximum size of photograph  
+[Use Case 34: US 10.01.01](#use-case-34) Specify a geo location  
 
  
  
@@ -245,7 +245,7 @@
 
 
 <h4 id="use-case-33">
-//need upload photo function
+
 | Type          | Description   | 
 | ------------- |-------------|
 | ID | 09.03.01 |
