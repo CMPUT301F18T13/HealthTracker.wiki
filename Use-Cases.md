@@ -363,11 +363,20 @@
 
 
 <h4 id="use-case-29">
-
-| Type          | Description   | 
-| ------------- |-------------|
-| ID | 08.01.01 |
-| Name | Offline  |
+ 
+|   Type    |  Description   |
+| -------- | -------- |
+|  ID  |  US 08.01.01  |
+|  Name  |  Offline work  |
+|  Participation Actors|  Patient  |
+|  Goal  | User can add or edit problems and records while off the network, and have these changes synchronized once I regain connectivity.  |
+|  Trigger  |  TODO  |
+|  Precondition  |  1. User already logged in as a patient. <br /> 2. The network is offline state.  |
+|  Postcondition  |  All edition on problems and records which are saved locally will be upload to the database once the network is online state.  |	
+|  Basic Flow |  1. System prompts user that the network is offline. <br /> 2. User adds or edits problems and records offline. 3. System saves new data locally. <br /> 4. Once connected to the Intenet, system updates database.  |
+|  Alternative Flow  |  TODO  |
+|  Exception Flow  |  2.1 User logged out as a patient when offline.  |
+|  Includes  |  Use Case 1, Use Case 5, Use Case 7, Use Case 9, Use Case 10, US 02.05.01, US 02.06.01, US 02.07.01, US 02.08.01  |
 
 
 
