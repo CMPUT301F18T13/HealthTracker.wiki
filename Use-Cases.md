@@ -8,6 +8,11 @@
 [Use Case 8: US 02.01.01](#use-case-8) View Records  
 [Use Case 9: US 02.03.01](#use-case-9) Add a Geo-location to a Record  
 [Use Case 10: US 02.04.01](#use-case-10) Add a Body Location to a Record  
+[Use Case 30: US 09.01.01](#use-case-30) Optionally attach photographs to a record  
+[Use Case 31: US 09.01.02](#use-case-31) Maximum number of photographs attached to a record 
+[Use Case 32: US 09.02.01](#use-case-32) View attached photograph for a record 
+[Use Case 33: US 09.03.01](#use-case-33) Maximum size of photograph 
+[Use Case 34: US 10.01.01](#use-case-34) Specify a geo location 
 
  
  
@@ -183,3 +188,92 @@
 | Exception Flow |1.1-1 Patient selects “body location” button without having uploaded a front and back body picture of themself. 1.2-1 A toast message informs the patient that they must upload a front and back body picture before choosing a body location. App remains on record screen. No changes <br /> 1.1-2 Patient selects “save” button without choosing a body location <br /> 1.2-2 A toast message informs the patient that they must choose a body location before saving. No further changes on screen <br /> 2.3.1 Patient selects “Yes” without having chosen a body location <br /> 2.3.2 A toast message informs the patient that they must choose a body location before saving. Dialog box disappears. No further changes on screen |
 | Related | [Use Case 7](#use-case-7),  [Use Case 8](#use-case-8)|
 
+
+
+<h4 id="use-case-30">
+ 
+| Type          | Description   | 
+| ------------- |-------------|
+| ID | 09.01.01 |
+| Name | Optionally attach photographs to a record|
+| Participating Actors | Patient |
+| Goal | A record can be no longer attach more than 10 photographs|
+| Trigger | When editing or adding a record the patient selects the “plus photograph” button. |
+| Precondition | At least one problem exists. Patient is adding or editing a particular record. Patient is available to take a picture.|
+| Postcondition | One photographs attach to a record. |
+| Basic flow | 1. Patient selects “plus photograph” button from record screen <br /> 2. Patient selects circle in the center of the screen to take a photograph, then save button appear <br /> 3. Patient selects “save” button <br /> 4. The new photograph is added to the record.|
+| Alternative flow | 2.1. Patient selects “back to record” button or android back button without selecting “save” <br /> 2.2 Dialog box asks patient “Save this picture?” and gives the options “Yes” and “No” <br /> 2.3 App returns to the related record, with no changes present if the patient selected “No” or add a new photo attach to the related record if the patient selected “Yes” <br />|
+| Exception Flow |1.1 Patient select “back button” or android back button without taking a picture <br /> |
+| Related | [Use Case 7](#use-case-7)|
+
+
+
+<h4 id="use-case-31">
+ 
+| Type          | Description   | 
+| ------------- |-------------|
+| ID | 09.01.02 |
+| Name | Maximum number of photographs attached to a record|
+| Participating Actors | Patient |
+| Goal | Patient can optionally attach one or more photographs as further viewable details to a record.|
+| Trigger | Patient tries to attach one more photograph to the record by selecting the “plus photograph” button. |
+| Precondition | At least one record exists. Patient is adding one more photograph to the record.There are 10 photographes attached already |
+| Postcondition | Number of photograph attached no more than 10  |
+| Basic flow | 1. Patient selects “plus photograph” button from record screen <br /> 2. Toast message will inform the patient that the maximum number of photographs is 10|
+| Alternative flow | |
+| Exception Flow | |
+| Related | [Use Case 7](#use-case-7), [Use Case 30](#use-case-30)|
+
+
+
+<h4 id="use-case-32">
+ 
+| Type          | Description  | 
+| ------------- |-------------|
+| ID | 09.02.01 |
+| Name | View attached photograph for a record|
+| Participating Actors | Patient or care provider|
+| Goal | Patient or care provider can view photograph for a record|
+| Trigger | When editing or adding a record the patient selects the “view photograph” button. |
+| Precondition | At least one problem exists. Patient is adding or editing a particular record. There is at least one photograph attached|
+| Postcondition | Every photograph attached to the record can be viewed |
+| Basic flow | 1. Patient or care provider selects “view photograph” button from record screen <br /> 2. photographs attached to the record shown <br /> 3. Patient or care provider can scroll to see previous and following photograph |
+| Alternative flow | |
+| Exception Flow | |
+| Related | [Use Case 7](#use-case-7)|
+
+
+
+<h4 id="use-case-33">
+//need upload photo function
+| Type          | Description   | 
+| ------------- |-------------|
+| ID | 09.03.01 |
+| Name | Maximum size of photograph|
+| Participating Actors | Sys admin |
+| Goal | A photograph can be no longer bigger than 65536 bytes in size|
+| Trigger | After a patient taking a photograph and select save button. |
+| Precondition | At least one problem exists. Patient is adding or editing a particular record. Patient is already took a picture.|
+| Postcondition | Oversized new photograph is not attached to the record |
+| Basic flow | 1. Patient selects “plus photograph” button from record screen <br /> 2. Patient selects circle in the center of the screen to take a photograph, then save button appear <br /> 3. Patient selects “save” button <br /> 4. A toast shown, tell the patient that the photograph is oversized and let patient retake the photo.|
+| Alternative flow | |
+| Exception Flow | |
+| Related | [Use Case 7](#use-case-7), [Use Case 30](#use-case-30)|
+
+
+
+<h4 id="use-case-34">
+ 
+| Type          | Description   | 
+| ------------- |-------------|
+| ID | 10.01.01 |
+| Name | Specify a geo location|
+| Participating Actors | Patient |
+| Goal | Patient can specify a geo location on a map of a record|
+| Trigger | When editing or adding a record the patient select the “geo location” button. |
+| Precondition | At least one problem exists. Patient is adding or editing a particular record.|
+| Postcondition | A geo location has been specified. |
+| Basic flow | 1. Patient selects “geo location” button from record screen <br /> 2. Patient selects a geo location from the map <br /> 3. Patient selects “save” button <br /> 4. The new geo location is added to the record.|
+| Alternative flow | |
+| Exception Flow |2.1 Patient select “back button” or android back button without selecting a location <br /> 3.1 Patient select “save” button without selecting a location, then the default location has been saved|
+| Related | |
