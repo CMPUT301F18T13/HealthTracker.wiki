@@ -20,7 +20,13 @@
 [Use Case 31: US 09.01.02](#use-case-31) Maximum number of photographs attached to a record  
 [Use Case 32: US 09.02.01](#use-case-32) View attached photograph for a record  
 [Use Case 33: US 09.03.01](#use-case-33) Maximum size of photograph  
-[Use Case 34: US 10.01.01](#use-case-34) Specify a geo location  
+[Use Case 34: US 10.01.01](#use-case-34) Specify a geolocation  
+[Use Case 35: US 10.02.01](#use-case-35) View geolocation  
+[Use Case 36: US 10.03.01](#use-case-36) Geolocations map  
+[Use Case 37: US 11.01.01](#use-case-37) Upload front and back body location photos  
+[Use Case 38: US 11.02.01](#use-case-38) TODO   
+[Use Case 39: US 11.03.01](#use-case-39) More body location pictures   
+[Use Case 40: US 11.04.01](#use-case-40) Body location indicator points   
 
  
  
@@ -419,13 +425,132 @@
 | Type          | Description   | 
 | ------------- |-------------|
 | ID | 10.01.01 |
-| Name | Specify a geo location|
+| Name | Specify a geolocation|
 | Participating Actors | Patient |
-| Goal | Patient can specify a geo location on a map of a record|
-| Trigger | When editing or adding a record the patient select the “geo location” button. |
+| Goal | Patient can specify a geolocation on a map of a record|
+| Trigger | When editing or adding a record the patient select the “geolocation” button. |
 | Precondition | At least one problem exists. Patient is adding or editing a particular record.|
-| Postcondition | A geo location has been specified. |
-| Basic flow | 1. Patient selects “geo location” button from record screen <br /> 2. Patient selects a geo location from the map <br /> 3. Patient selects “save” button <br /> 4. The new geo location is added to the record.|
+| Postcondition | A geolocation has been specified. |
+| Basic flow | 1. Patient selects “geolocation” button from record screen <br /> 2. Patient selects a geolocation from the map <br /> 3. Patient selects “save” button <br /> 4. The new geolocation is added to the record.|
 | Alternative flow | |
 | Exception Flow |2.1 Patient select “back button” or android back button without selecting a location <br /> 3.1 Patient select “save” button without selecting a location, then the default location has been saved|
 | Related | |
+
+
+
+<h4 id="use-case-35">
+ 
+| Type          | Description   | 
+| ------------- |-------------|
+| ID | 10.02.01 |
+| Name | View geolocation |
+| Participating Actors | Patient or care provider |
+| Goal | Patient and care provider can view a geo location on a map of a record|
+| Trigger | When editing a record the patient select the “geolocation” button. When care provider view a record from a patient select the “view geolocation” button. |
+| Precondition | At least one problem exists. Patient is adding or editing a particular record. Care provider is viewing a record from a patient. |
+| Postcondition | A geolocation has been showed. |
+| Basic flow | 1.1 Patient selects “geolocation” button from record screen <br /> 1.2 System shows a geo location saved before for the record and allow patient to edit it. <br /> 1.3 Patient selects “back” button <br /> 2.1 The care provider selects “view geolocation” button from record screen.<br /> 2.2 System shows a geo location saved before for the record. |
+| Alternative flow | |
+| Exception Flow | |
+| Related | [Use Case 34](#use-case-34) |
+ 
+ 
+
+<h4 id="use-case-36">
+ 
+| Type          | Description   | 
+| ------------- |-------------|
+| ID | 10.03.01 |
+| Name | Geolocations map |
+| Participating Actors | Patient or care provider |
+| Goal | Patient and care provider can see a map of all records for a patient.|
+| Trigger | When patient editing a problem select “show map” button. When care provider viewing a patient’s problem select “show map” button. |
+| Precondition | At least one problem exists. The problem has at least one record with a geolocation specified.  Patient is editing a particular problem. Care provider is viewing a problem from a patient. |
+| Postcondition | A map has all geolocation of all records has been showed. |
+| Basic flow | 1.1 Patient selects “show map” button from problem screen <br /> 1.2 System shows a map has all geolocation saved of all records. <br /> 1.3 Patient selects “back” button <br /> 2.1 The care provider selects “view map” button from problem screen.<br /> 2.2 System shows a a map has all geolocation saved of all records of the patient. |
+| Alternative flow | |
+| Exception Flow | 1.1.1 There is no record bounds to the problem. <br />1.1.2 There is no geolocation specified of any records. <br /> 2.1.1 There is no record bounds to the problem. <br /> 2.1.2 There is no geolocation specified of any records. |
+| Related | [Use Case 34](#use-case-34), [Use Case 1](#use-case-1) |
+
+
+
+
+<h4 id="use-case-37">
+ 
+| Type          | Description   | 
+| ------------- |-------------|
+| ID | 11.01.01 |
+| Name | Upload front and back body location photos |
+| Participating Actors | Patient |
+| Goal | Patient can upload front and back body location photos. |
+| Trigger | When patient adding or editing  a record select “body part” in body location. |
+| Precondition | At least one problem exists. Patient is editing or adding a record. |
+| Postcondition | A photo of front or back body location photo has been added to the record. |
+| Basic flow | 1. Patient selects “add record” button from problem screen <br /> 2. Patient select “body part” in body location.  <br /> 3. The system shows patient a front and back body picture. <br /> 4. Patient choose a body location in the picture. <br /> 5.System asks for a photo or patient can take a photo to upload. <br /> 6. After uploading or photo taking patient selects “upload” button <br /> 7. A body location photo has been uploaded to the record.|
+| Alternative flow | 1.1 Patient select “record” button from problem screen <br /> 1.2 Patient can upload another body location photo by editing a record.|
+| Exception Flow | 4.1 Patient select “back” button after taking a photo. |
+| Related | [Use Case 1](#use-case-1) |
+ 
+ 
+ 
+ 
+ 
+<h4 id="use-case-38">
+ 
+| Type          | Description   | 
+| ------------- |-------------|
+| ID | 11.02.01 |
+| Name | TODO |
+| Participating Actors | Patient |
+| Goal | |
+| Trigger | |
+| Precondition | |
+| Postcondition | |
+| Basic flow | |
+| Exception Flow | |
+| Related | |
+ 
+ 
+ 
+ 
+<h4 id="use-case-39">
+ 
+| Type          | Description   | 
+| ------------- |-------------|
+| ID | 11.03.01 |
+| Name | More body location pictures |
+| Participating Actors | Patient |
+| Goal | Patient can upload more than one body location photos. |
+| Trigger | When patient adding or editing  a record select “body part” in body location. |
+| Precondition | At least one problem exists. Patient is editing or adding a record. |
+| Postcondition | More than one photo of body location photo has been added to the record. |
+| Basic flow | 1. Patient selects “add record” button from problem screen <br /> 2. Patient select “body part” in body location.  <br /> 3. The system shows patient a front and back body picture. <br /> 4. Patient choose a body location in the picture. <br /> 5.System asks for a photo or patient can take a photo to upload. <br /> 6. After uploading or photo taking patient selects “upload” button <br /> 7. A body location photo has been uploaded to the record. <br /> 8. Patient selects “add more photo” button from record screen. <br /> 9. The system shows patient a front and back body picture.  <br /> 10.  Patient choose a body location in the picture. <br /> 11.System asks for a photo or patient can take a photo to upload.  <br /> 12. Patient selects “upload” button <br /> 13. Another photo has been added to the body location.|
+| Alternative flow | 1.1 Patient select “record” button from problem screen <br /> 1.2 Patient can upload another front or back body location photo record by editing a photo record.|
+| Exception Flow | 4.1 Patient select “back” button after taking a photo. |
+| Related | [Use Case 1](#use-case-1), [Use Case 37](#use-case-37) |
+ 
+ 
+ 
+ 
+
+ 
+<h4 id="use-case-40">
+ 
+| Type          | Description   | 
+| ------------- |-------------|
+| ID | 11.04.01 |
+| Name | Body location indicator points |
+| Participating Actors | Patient |
+| Goal | When patient choose a body part in body location, patient can see one or more clear indicator of a point on a body location picture. |
+| Trigger | When patient selecting a “body part” in body location. |
+| Precondition | At least one problem exists. Patient is editing or adding a body part of a record. |
+| Postcondition | One or more point indicator of body part has shown |
+| Basic flow | 1. Patient choose a body part in body location from record screen <br /> 2. The system shows patient a body location picture with a point indicator of chosen body part.|
+| Alternative flow | |
+| Exception Flow | |
+| Related | [Use Case 1](#use-case-1), [Use Case 37](#use-case-37) |
+ 
+ 
+
+
+
