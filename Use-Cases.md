@@ -215,10 +215,10 @@
 |  Trigger  |  User presses “User Setting” button.  |
 |  Precondition  |  User already logged in as patient and profile was stored  |
 |  Postcondition  |  Any change in profile page will be saved.  |	
-|  Basic Flow |  1. User presses “User Setting” button. <br /> 2. System prompts User for email and phone number. <br /> 3. User enters new email, and new phone number<br /> 4. User presses  “Save” button. <br /> 5.System updates database and returns to the patient’s Home page. |
+|  Basic Flow |  1. User presses “User Setting” button. <br /> 2. System takes user to user settings screen <br /> 3. System prompts User for email and phone number. <br /> 4. User enters new email, and new phone number<br /> 5. User presses  “Save” button. <br /> 6.System updates database and returns to the patient’s Home page. |
 |  Alternative Flow  |    |
 |  Exception Flow  |  3.1 User input is illegal. <br /> 3.2 System prompts user for input email and phone number again. <br />  3.3 System returns to Step 2. <br /> 4.1 Any of the email or phone number fields are empty. <br /> 4.2 System prompts user to fill request field. <br /> 4.3 System returns to Step 2. |
-|  Includes  |  TODO  |
+|  Includes  |    |
  
  
  
