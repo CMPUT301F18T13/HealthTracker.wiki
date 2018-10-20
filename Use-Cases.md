@@ -90,12 +90,12 @@
 | Name |Patient Views Problems |
 | Participating Actors | Patient |
 | Goal | Patient can view a list of all of the problems they have added. |
-| Trigger |Patient selects “View” button. |
+| Trigger |Patient selects “View Problems” button. |
 | Precondition | Logged in as a patient. Patient has added at least one problem. |
 | Postcondition | A scrollable list of all of the problems that the patient has added appears on the screen. |
-| Basic flow |  1. Patient adds any number of problems <br /> 2. Patient selects “View” button <br /> 3. Patient is taken to a new activity which shows a scrollable list of their problems. The title, date, and number of records for each problem are displayed in the list|
+| Basic flow |  1. Patient adds any number of problems <br /> 2. Patient selects “View Problems” button <br /> 3. Patient is taken to a new activity which shows a scrollable list of their problems. The title, date, and number of records for each problem are displayed in the list|
 | Alternative flow | |
-| Exception Flow | 2.1 User selects “View” button when no problems are stored <br /> 2.2 A toast message tells patient “No problems to view” and the app stays on the current activity with no change on the screen|
+| Exception Flow | 2.1 Patient selects “View Problems” button when no problems are stored <br /> 2.2 A toast message tells patient “No problems to view” and the app stays on the current activity with no change on the screen|
 | Related | [Use Case 1](#use-case-1)|
  
  
@@ -110,7 +110,7 @@
 | Trigger |Patient selects a problem in the problem listview then selects the “edit” option. |
 | Precondition | Logged in as a patient. At least one problem is stored. |
 | Postcondition | Any number of details (i.e. title, date or records) of a problem have been changed. |
-| Basic flow |  1. Patient adds any number of problems <br /> 2. Patient selects “View” button <br /> 3. Patient selects any problem from the problem list <br /> 4. A dialog box appears and asks patient “What would you like to do?”. Patient is given the options “edit”, “delete”, and “cancel” <br /> 5. Patient selects “edit” option <br /> 6. Patient makes changes to details in new activity <br /> 7. Patient selects “save” button <br /> 8. The problem is updated with any changes made and the app returns to problem list screen  |
+| Basic flow |  1. Patient adds any number of problems <br /> 2. Patient selects “View Problems” button <br /> 3. Patient selects any problem from the problem list <br /> 4. A dialog box appears and asks patient “What would you like to do?”. Patient is given the options “edit”, “delete”, and “cancel” <br /> 5. Patient selects “edit” option <br /> 6. Patient makes changes to details in new activity <br /> 7. Patient selects “save” button <br /> 8. The problem is updated with any changes made and the app returns to problem list screen  |
 | Alternative flow | 4.1 Patient selects “cancel” option <br /> 4.2 Dialog box disappears and nothing changes <br /> 6.1. Patient selects “Problem List” button or android back button without selecting “save” <br /> 6.2 Dialog box asks patient “Save changes to this problem?” and gives the options “Yes” and “No” <br /> 6.3 App returns to problem list, with the problem unchanged if the patient selected “No” or with the updated problem if the patient selected “Yes”|
 | Exception Flow |6.3.1 User selects “Yes” when any of the title, date, or description fields are empty or invalid <br /> 6.3.2 Display error  message <br /> 6.3.3 Return to step 6 <br /> 7.1 Any of the title, date, or description fields are empty or invalid <br /> 7.2 Display error  message <br /> 7.3 Return to step 6|
 | Related | [Use Case 1](#use-case-1),  [Use Case 4](#use-case-4)|
@@ -127,7 +127,7 @@
 | Trigger |Patient selects a problem in the problem listview then selects the “delete” option. |
 | Precondition | Logged in as a patient. At least one problem is stored. |
 | Postcondition | A selected problem has been permanently deleted. The problem no longer appears in the problem listview. |
-| Basic flow |  1. Patient adds any number of problems <br /> 2. Patient selects “View” button <br /> 3. Patient selects any problem from the problem list <br /> 4. A dialog box appears and asks patient “What would you like to do?”. Patient is given the options “edit”, “delete”, and “cancel” <br /> 5. Patient selects “delete” option <br /> 6. Problem is permanently deleted and disappears from listview|
+| Basic flow |  1. Patient adds any number of problems <br /> 2. Patient selects “View Problems” button <br /> 3. Patient selects any problem from the problem list <br /> 4. A dialog box appears and asks patient “What would you like to do?”. Patient is given the options “edit”, “delete”, and “cancel” <br /> 5. Patient selects “delete” option <br /> 6. Problem is permanently deleted and disappears from listview|
 | Alternative flow | 4.1 Patient selects “cancel” option <br /> 4.2 Dialog box disappears and nothing changes <br />|
 | Exception Flow ||
 | Related | [Use Case 1](#use-case-1),  [Use Case 4](#use-case-4)|
