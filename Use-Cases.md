@@ -7,13 +7,13 @@
 [Use Case 7: US 01.05.01 and US 2.02.01](#use-case-7) Add Record  
 [Use Case 8: US 02.01.01](#use-case-8) View Records  
 [Use Case 9: US 02.03.01](#use-case-9) Add a Geo-location to a Record  
-[Use Case 10: US 02.04.01](#use-case-10) Add a Body Location to a Record
-[Use Case 11: US 02.05.01](#use-case-11) Add a Body Location to a Record  
-[Use Case 12: US 02.06.01](#use-case-12) Add a Body Location to a Record  
-[Use Case 13: US 02.07.01](#use-case-13) Add a Body Location to a Record  
-[Use Case 14: US 02.08.01](#use-case-14) Add a Body Location to a Record  
-[Use Case 15: US 02.09.01](#use-case-15) Add a Body Location to a Record  
-[Use Case 16: US 02.010.01](#use-case-16) Add a Body Location to a Record  
+[Use Case 10: US 02.04.01](#use-case-10) Add a title and comment to a record  
+[Use Case 11: US 02.05.01](#use-case-11) Add a photo to a record  
+[Use Case 12: US 02.06.01](#use-case-12) Add comment records to a problem  
+[Use Case 13: US 02.07.01](#use-case-13) Record and edit a timestamp  
+[Use Case 14: US 02.08.01](#use-case-14) Notify user to take consistent photos  
+[Use Case 15: US 02.09.01](#use-case-15) Slide show the photo records of a problem  
+[Use Case 16: US 02.010.01](#use-case-16) Create a profile  
 [Use Case 17: US 03.01.01 & 03.01.02 & 03.01.03](#use-case-17) Add a Body Location to a Record  
 [Use Case 21: US 03.02.01](#use-case-21) Edit the contact information  
 [Use Case 22: US 03.03.01](#use-case-22) Retrieve and view contact information  
