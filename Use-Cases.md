@@ -15,25 +15,25 @@
 [Use Case 15: US 02.09.01](#use-case-15) Slide show the photo records of a problem  
 [Use Case 16: US 02.010.01](#use-case-16) Create a profile  
 [Use Case 17: US 03.01.01 & 03.01.02 & 03.01.03](#use-case-17) Add a Body Location to a Record  
-[Use Case 21: US 03.02.01](#use-case-21) Edit the contact information  
-[Use Case 22: US 03.03.01](#use-case-22) Retrieve and view contact information  
-[Use Case 23: US 04.01.01 and US 04.02.01 and US 04.02.01](#use-case-23) Search by Keywords and Show Results  
-[Use Case 24: US 06.01.01](#use-case-26) View the list of patients  
-[Use Case 25: US 07.01.01](#use-case-27) Add  patients  
-[Use Case 26: US 07.01.01](#use-case-28) Browse patients problems  
-[Use Case 27: US 07.01.01](#use-case-27) Add Comment  
-[Use Case 28: US 08.01.01](#use-case-28) Offline working  
-[Use Case 30: US 09.01.01](#use-case-30) Optionally attach photographs to a record  
-[Use Case 31: US 09.01.02](#use-case-31) Maximum number of photographs attached to a record  
-[Use Case 32: US 09.02.01](#use-case-32) View attached photograph for a record  
-[Use Case 33: US 09.03.01](#use-case-33) Maximum size of photograph  
-[Use Case 34: US 10.01.01](#use-case-34) Specify a geolocation  
-[Use Case 35: US 10.02.01](#use-case-35) View geolocation  
-[Use Case 36: US 10.03.01](#use-case-36) Geolocations map  
-[Use Case 37: US 11.01.01](#use-case-37) Upload front and back body location photos  
-[Use Case 38: US 11.02.01](#use-case-38) TODO   
-[Use Case 39: US 11.03.01](#use-case-39) More body location pictures   
-[Use Case 40: US 11.04.01](#use-case-40) Body location indicator points   
+[Use Case 18: US 03.02.01](#use-case-18) Edit the contact information  
+[Use Case 19: US 03.03.01](#use-case-19) Retrieve and view contact information  
+[Use Case 20: US 04.01.01 and US 04.02.01 and US 04.02.01](#use-case-20) Search by Keywords and Show Results  
+[Use Case 21: US 06.01.01](#use-case-21) View the list of patients  
+[Use Case 22: US 07.01.01](#use-case-22) Add  patients  
+[Use Case 23: US 07.01.01](#use-case-23) Browse patients problems  
+[Use Case 24: US 07.01.01](#use-case-24) Add Comment  
+[Use Case 25: US 08.01.01](#use-case-25) Offline working  
+[Use Case 26: US 09.01.01](#use-case-26) Optionally attach photographs to a record  
+[Use Case 27: US 09.01.02](#use-case-27) Maximum number of photographs attached to a record  
+[Use Case 28: US 09.02.01](#use-case-28) View attached photograph for a record  
+[Use Case 29: US 09.03.01](#use-case-29) Maximum size of photograph  
+[Use Case 30: US 10.01.01](#use-case-30) Specify a geolocation  
+[Use Case 31: US 10.02.01](#use-case-31) View geolocation  
+[Use Case 32: US 10.03.01](#use-case-32) Geolocations map  
+[Use Case 33: US 11.01.01](#use-case-33) Upload front and back body location photos  
+[Use Case 34: US 11.02.01](#use-case-34) TODO   
+[Use Case 35: US 11.03.01](#use-case-35) More body location pictures   
+[Use Case 36: US 11.04.01](#use-case-36) Body location indicator points   
 
  
  
@@ -329,7 +329,7 @@
 
 
 
-<h4 id="use-case-21">
+<h4 id="use-case-18">
  
 |   Type    |  Description   |
 | -------- | -------- |
@@ -347,7 +347,7 @@
  
  
  
-<h4 id="use-case-22">
+<h4 id="use-case-19">
  
 |   Type   |   Description   |
 | -------- | -------- |
@@ -365,7 +365,7 @@
  
  
  
-<h4 id="use-case-23">
+<h4 id="use-case-20">
  
 |   Type    |  Description   |
 | -------- | -------- |
@@ -383,7 +383,7 @@
  
  
  
-<h4 id="use-case-24">
+<h4 id="use-case-21">
  
 |   Type    |  Description   |
 | -------- | -------- |
@@ -401,7 +401,7 @@
  
  
  
-<h4 id="use-case-25">
+<h4 id="use-case-22">
  
 |   Type    |  Description   |
 | -------- | -------- |
@@ -419,7 +419,7 @@
  
  
  
-<h4 id="use-case-26">
+<h4 id="use-case-23">
  
 |   Type    |  Description   |
 | -------- | -------- |
@@ -437,7 +437,7 @@
  
  
  
-<h4 id="use-case-27">
+<h4 id="use-case-24">
  
 |   Type    |  Description   |
 | -------- | -------- |
@@ -455,7 +455,7 @@
  
  
  
-<h4 id="use-case-28">
+<h4 id="use-case-25">
  
 |   Type    |  Description   |
 | -------- | -------- |
@@ -473,7 +473,7 @@
 
 
 
-<h4 id="use-case-30">
+<h4 id="use-case-26">
  
 | Type          | Description   | 
 | ------------- |-------------|
@@ -491,7 +491,7 @@
 
 
 
-<h4 id="use-case-31">
+<h4 id="use-case-27">
  
 | Type          | Description   | 
 | ------------- |-------------|
@@ -509,7 +509,7 @@
 
 
 
-<h4 id="use-case-32">
+<h4 id="use-case-28">
  
 | Type          | Description  | 
 | ------------- |-------------|
@@ -527,7 +527,7 @@
 
 
 
-<h4 id="use-case-33">
+<h4 id="use-case-29">
 
 | Type          | Description   | 
 | ------------- |-------------|
@@ -545,7 +545,7 @@
 
 
 
-<h4 id="use-case-34">
+<h4 id="use-case-30">
  
 | Type          | Description   | 
 | ------------- |-------------|
@@ -563,7 +563,7 @@
 
 
 
-<h4 id="use-case-35">
+<h4 id="use-case-31">
  
 | Type          | Description   | 
 | ------------- |-------------|
@@ -581,7 +581,7 @@
  
  
 
-<h4 id="use-case-36">
+<h4 id="use-case-32">
  
 | Type          | Description   | 
 | ------------- |-------------|
@@ -600,7 +600,7 @@
 
 
 
-<h4 id="use-case-37">
+<h4 id="use-case-33">
  
 | Type          | Description   | 
 | ------------- |-------------|
@@ -620,7 +620,7 @@
  
  
  
-<h4 id="use-case-38">
+<h4 id="use-case-34">
  
 | Type          | Description   | 
 | ------------- |-------------|
@@ -638,7 +638,7 @@
  
  
  
-<h4 id="use-case-39">
+<h4 id="use-case-35">
  
 | Type          | Description   | 
 | ------------- |-------------|
@@ -659,7 +659,7 @@
  
 
  
-<h4 id="use-case-40">
+<h4 id="use-case-36">
  
 | Type          | Description   | 
 | ------------- |-------------|
