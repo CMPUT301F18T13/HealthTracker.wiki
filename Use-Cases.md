@@ -214,8 +214,7 @@
 |  Trigger  |  User selects “Create Account”  |
 |  Precondition  |  User has a user ID and contact information (phone and email) |
 |  Postcondition  |  An account/profile is created for the user |	
-|  Basic Flow |  1. System prompts the user to choose an identity (Patient or Care Taker)  <br /> 2.
-User selects an identity <br /> 3. System provides space for user to fill in - user ID, phone and email <br /> 4. User fills in - user ID, phone and email, and selects the button “ Save” <br /> 5. System notifies the user that the account/profile is created successfully <br /> 6. System directs user to the main menu with the user account already logged in |
+|  Basic Flow |  1. System prompts the user to choose an identity (Patient or Care Taker) <br /> 2. User selects an identity <br /> 3. System provides space for user to fill in - user ID, phone and email <br /> 4. User fills in - user ID, phone and email, and selects the button “ Save” <br /> 5. System notifies the user that the account/profile is created successfully <br /> 6. System directs user to the main menu with the user account already logged in |
 |  Alternative Flow  | User cancels: <br /> 1. System prompts user to choose an identity (Patient or Care Taker)  <br /> 2. User selects an identity <br /> 3. System provides space for user to fill in - username, phone and email <br /> 4. User press “Back” button <br /> 5. System brings the user back to main login page |
 |  Exception Flow  | Invalid Input Exception: <br /> 4. User fills in - username, phone and email and selects the button “ Sign Up” <br /> 4.1 System highlights any essential fields that is blank or in wrong format <br /> 4.2 User goes back to step 4 <br />  |
 
