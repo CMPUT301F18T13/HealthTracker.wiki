@@ -233,7 +233,8 @@
 | Exception | Photo Too Big Exception:<br /> 4. User either takes a photo or selects a photo, and then clicks “upload” button <br /> 4.1 System informs the user that the picture uploaded is too big and is not under 65536 bytes <br /> 4.2 User is allowed to select another picture and goes back to step 1 of the basic flow  |
 
 <h4 id="use-case-13">
- 
+|   Type    |  Description   |
+| -------- | -------- | 
 |  ID  |  US 02.07.01 |
 |  Name  | Add comment records to a problem  |
 |  Participation Actors | Care Provider |
@@ -246,7 +247,9 @@
 | Exception |Invalid Input Exception: <br /> 3. Care provider clicks “Save” button <br /> 3.1 System highlights any essential field that is in wrong format <br /> 3.2 User goes back to step 2  |
 
 <h4 id="use-case-14">
- 
+
+|   Type    |  Description   |
+| -------- | -------- |
 |  ID  |  US 02.08.01 |
 |  Name  | Record and edit a timestamp |
 |  Participation Actors | Patient  |
@@ -259,7 +262,9 @@
 | Exception | |
 
 <h4 id="use-case-15">
- 
+
+|   Type    |  Description  |
+| -------- | -------- | 
 |  ID  |  US 02.09.01 |
 |  Name  | Notify user to take consistent photos |
 |  Participation Actors | Patient |
@@ -275,7 +280,8 @@ User turns off notification: <br /> 1. User turn notifications off for a specifi
  
 <h4 id="use-case-16">
  
- 
+|   Type    |  Description   |
+| -------- | -------- | 
 |  ID  |  US 02.10.01 |
 |  Name  | Slide show the photo records of a problem |
 |  Participation Actors | Patient |
@@ -650,6 +656,5 @@ User turns off notification: <br /> 1. User turn notifications off for a specifi
 | Related | [Use Case 1](#use-case-1), [Use Case 37](#use-case-37) |
  
  
-
 
 
