@@ -145,7 +145,7 @@
 * [Mayo Clinic](https://www.mayoclinic.org/symptom-checker/select-symptom/itt-20009075)
 
 
-**Copyright (c) 2018 Tyler Watson, Chenlin Cao, Fei Yang, Ningbo ----, Michael Boisvert, Jori Romans**
+**Copyright (c) 2018 Tyler Watson, Chenlin Cao, Fei Yang, Ningbo Zhu, Michael Boisvert, Jori Romans**
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
