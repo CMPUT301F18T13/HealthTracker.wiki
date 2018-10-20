@@ -1,3 +1,4 @@
 User Interface Mockup and Storyboard
 
-[[images/Story Board of Screens (2) (1).jpg]]
+[[HealthTracker/images/Story Board of Screens (2) (1).jpg]]
+      
