@@ -264,7 +264,6 @@
 | Exception | |
  
  
- 
 <h4 id="use-case-15">
  
 |  ID  |  US 02.09.01 |
@@ -283,7 +282,6 @@ User turns off notification: <br /> 1. User turn notifications off for a specifi
  
  
 <h4 id="use-case-16">
- 
  
 |  ID  |  US 02.10.01 |
 |  Name  | Slide show the photo records of a problem |
