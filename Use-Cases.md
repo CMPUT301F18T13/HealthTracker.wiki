@@ -42,9 +42,9 @@
 | Trigger | Patient presses “Add Problem” button. |
 | Precondition | Logged in as a patient. Patient has a new medical problem to record. |
 | Postcondition | A new problem appears in problem list. |
-| Basic flow |  1. User selects “add problem” button <br /> 2. User enters title of max 30 characters, starting date, and description of max 300 characters <br /> 3. User selects “save” button |
-| Alternative flow | 2.1 User selects “home” button or android back button without selecting “save”  <br /> 2.2 Dialog box asks patient “Save changes to this problem?” and gives the options “Yes” and “No” <br /> 2.3 App returns to home screen, without saving the problem if the patient selected “No” or saves the problem then returns to home screen if the patient selected “Yes”|
-| Exception Flow | 2.3.1 User selects “Yes” when any of the title, date, or description fields are empty or invalid <br /> 2.3.2 Display error  message <br /> 2.3.3 Return to step 2 <br /> 3.1 Any of the title, date, or description fields are empty or invalid <br /> 3.2 Display error  message <br /> 3.3 Return to step 2|
+| Basic flow |  1. User selects “add problem” button <br /> 2. System shows user the edit/add problem screen <br /> 3. User enters title of max 30 characters, starting date, and description of max 300 characters <br /> 4. System shows user entered information on screen <br /> 5. User selects “save” button <br /> 6. System saves the new problem in a database|
+| Alternative flow | 2.1 User selects “home” button or android back button without selecting “save”  <br /> 2.2 System prompts user with a dialog box which asks patient “Save changes to this problem?” and gives the options “Yes” and “No” <br /> 2.3 User selects "Yes" or "No" 2.4 System returns to home screen, without saving the problem if the patient selected “No” or saves the problem then returns to home screen if the patient selected “Yes”|
+| Exception Flow | 2.3.1 User selects “Yes” when any of the title, date, or description fields are empty or invalid <br /> 2.3.2 System displays error  message <br /> 2.3.3 Return to step 2 <br /> 3.1 Any of the title, date, or description fields are empty or invalid <br /> 3.2 System displays error message <br /> 3.3 Return to step 2|
 | Related | [Use Case 2](#use-case-2), [Use Case 3](#use-case-3) |
  
  
@@ -59,7 +59,7 @@
 | Trigger | Patient attempts to enter any more than 30 characters in the problem title field. |
 | Precondition | Logged in as a patient. Patient is creating or editing a problem. Patient has already entered 30 characters into the problem title field. |
 | Postcondition | The problem title is no more than 30 characters long. |
-| Basic flow |  1. Hint in text box tells patient “Enter Title (Max 30 characters)” <br /> 2. Patient attempts to enter  31st character. <br /> 3. Keyboard input does not change title |
+| Basic flow |  1. System shows hint in text box which tells patient “Enter Title (Max 30 characters)” <br /> 2. Patient attempts to enter  31st character. <br /> 3. System does not register keyboard input |
 | Alternative flow | |
 | Exception Flow | |
 | Related | [Use Case 1](#use-case-1)|
@@ -76,7 +76,7 @@
 | Trigger | Patient attempts to enter any more than 300 characters in the problem description field. |
 | Precondition | Logged in as a patient. Patient is creating or editing a problem. Patient has already entered 300 characters into the problem description field. |
 | Postcondition | The problem description is no more than 300 characters long. |
-| Basic flow |  1. Hint in text box tells patient “Enter Description (Max 300 characters)” <br /> 2. Patient attempts to enter 301st character. <br /> 3. Keyboard input does not change description |
+| Basic flow |  1. System shows hint in text box which tells patient “Enter Description (Max 300 characters)” <br /> 2. Patient attempts to enter 301st character. <br /> 3. System does not register keyboard input |
 | Alternative flow | |
 | Exception Flow | |
 | Related | [Use Case 1](#use-case-1)|
@@ -230,13 +230,13 @@
 |  Name  |  Retrieve and view contact information  |
 |  Participation Actors|  Patient or care provider  |
 |  Goal  |  Patient or care provider can retrieve and see the contact information of given username.   |
-|  Trigger  |  User presses view profiles button.  |
-|  Precondition  |  TODO  |
-|  Postcondition  |  TODO  |	
-|  Basic Flow |  TODO  |
-|  Alternative Flow  |  TODO  |
-|  Exception Flow  |  TODO  |
-|  Includes  |  TODO  |
+|  Trigger  |  User presses view users button.  |
+|  Precondition  |  User is logged in and on the home screen.  |
+|  Postcondition  |  User is shown a list of users in a list view and can select any user to view their contact information.  |	
+|  Basic Flow |  1. User clicks view users button in home screen <br /> 2. User is shown a list of users in the system <br /> 3. User selects any username displayed <br /> 4. Dialog box opens showing users contact information  |
+|  Alternative Flow  |  |
+|  Exception Flow  |  |
+|  Includes  | TODO |
  
  
  
