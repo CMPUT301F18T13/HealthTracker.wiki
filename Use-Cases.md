@@ -224,7 +224,7 @@
 |  Basic Flow | 1. System provides space for the patient to fill in a title and comment. <br /> 2. Patient enters a title in the “title” input box, then enters a comment in the “comment” input box <br /> 3. Patient clicks “ save” button <br /> 4. System notifies the patient that the newly added title and comment is saved  |
 |  Alternative Flow  | |
 | Exception | |
- 
+| Related | |
  
  
 <h4 id="use-case-12">
@@ -241,6 +241,7 @@
 |  Basic Flow | 1. System gives user the option to choose a photo <br /> 2. User has two options, one for taking a photo, the other for choosing a photo from the local file/photo album. <br /> 3. If user chose the first option, system would open the camera. If user chose the second option, system would direct user to the album. <br /> 4.User either takes a photo or selects a photo, and then clicks “Upload” button <br /> 5. System saves the picture and brings user back to the record screen. <br /> |
 |  Alternative Flow  | |
 | Exception | Photo Too Big Exception:<br /> 4. User either takes a photo or selects a photo, and then clicks “upload” button <br /> 4.1 System informs the user that the picture uploaded is too big and is not under 65536 bytes <br /> 4.2 User is allowed to select another picture and goes back to step 1 of the basic flow <br /> Too Many Photos Exception:<br /> 4.1 System informs user the number of photo that can be added to a problem has reached maximum <br /> 4.2 System brings user back to the record screen <br />|
+| Related | |
 
  
 <h4 id="use-case-13">
@@ -257,6 +258,7 @@
 |  Basic Flow |1. System provides space for care provider to enter to a title and comment <br /> 2. Care provider fills in title and comment <br /> 3. Care provider clicks “Save” button <br /> 4. System brings care provider back to the problem screen and displayed the newly added comment record|
 |  Alternative Flow  | |
 | Exception |Invalid Input Exception: <br /> 3. Care provider clicks “Save” button <br /> 3.1 System highlights any essential field that is in wrong format <br /> 3.2 User goes back to step 2  |
+| Related | |
  
  
 <h4 id="use-case-14">
@@ -273,6 +275,7 @@
 |  Basic Flow |1. System pops up a calendar <br /> 2. User selects a date from the calendar and clicks “save” button <br /> 3. System pops up a clock <br /> 4. User selects a time from the clock and clicks “save” button <br /> 5. The timestamp is saved and displayed on the record screen. |
 |  Alternative Flow  | |
 | Exception | |
+| Related | |
  
  
 <h4 id="use-case-15">
@@ -289,6 +292,7 @@
 |  Basic Flow |1. User turn notifications on for a specific problem <br /> 2. System displays a “add notification” button and all other previously added notification time <br /> 3. User clicks “add notification” button <br /> 4. System brings user to a new screen and provides space for user to fill in - start date, time, repeat <br /> 5.User clicks “save” button <br /> 6. System saves the notification preference and displays the timestamp of the next notification <br /> |
 |  Alternative Flow  | User deletes a specific notification time: <br /> 2. System displays a “add notification” button and all other previously added notification time <br />  2.1 User taps a specific notification time <br /> 2.2 System brings user to notification edit screen <br /> 2.3 User clicks the “ Delete” button <br /> 2.4 System brings user back to problem screen and displays the updated notifications <br /> User turns off notification: <br /> 1. User turn notifications off for a specific problem <br /> 2. System hides the “add notification” button and all other previously added notification time|
 | Exception | CANCEL WHEN ADDING A NOTIFICATION TIME |
+| Related | |
  
  
  
@@ -307,6 +311,7 @@
 |  Basic Flow |1. System displays a full-size, high-resolution photo on the screen, shadowing all other information <br /> 2. User can swipe from left to right to view all photo records of the problem <br /> |
 |  Alternative Flow  | |
 | Exception | |
+| Related | |
  
  
 
@@ -325,6 +330,7 @@
 |  Basic Flow |  1. System prompts the user to choose an identity (Patient or Care Taker)  <br /> 2. User selects an identity <br /> 3. System provides space for user to fill in - user ID, phone and email <br /> 4. User fills in - user ID, phone and email, and selects the button “ Save” <br /> 5. System notifies the user that the account/profile is created successfully <br /> 6. System directs user to the main menu with the user account already logged in |
 |  Alternative Flow  | User cancels <br /> 1. System prompts the user to choose an identity (Patient or Care Taker) <br /> 2. User selects an identity <br /> 3. System provides space for user to fill in - username, phone and email <br /> 4. User press “ Back” button <br /> 5. System brings the user back to main login page |
 |  Exception Flow  | Invalid Input Exception: <br /> 4. User fills in - username, phone and email and selects the button “ Sign Up” <br /> 4.1 System highlights any essential fields that is blank or in wrong format <br /> 4.2 User goes back to step 4 <br />  |
+| Related | |
 
 
 
