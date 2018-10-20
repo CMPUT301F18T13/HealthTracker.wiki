@@ -234,6 +234,7 @@
 |  Basic Flow | 1. System gives user the option to choose a photo <br /> 2. User has two options, one for taking a photo, the other for choosing a photo from the local file/photo album. <br /> 3. If user chose the first option, system would open the camera. If user chose the second option, system would direct user to the album. <br /> 4.User either takes a photo or selects a photo, and then clicks “upload” button <br /> 5. System saves the picture and brings user back to the record screen. <br /> |
 |  Alternative Flow  | |
 | Exception | Photo Too Big Exception:<br /> 4. User either takes a photo or selects a photo, and then clicks “upload” button <br /> 4.1 System informs the user that the picture uploaded is too big and is not under 65536 bytes <br /> 4.2 User is allowed to select another picture and goes back to step 1 of the basic flow |
+
  
 <h4 id="use-case-13">
  
@@ -273,9 +274,9 @@
 |  Trigger | User turn notifications on |
 |  Precondition  | At least a problem exists.|
 |  Postcondition  | Notifications are all set for the problem |	
-|  Basic Flow |1. User turn notifications on for a specific problem <br /> 2. System displays a “add notification” button and all other previously added notification time <br /> 3. User clicks “add notification” button <br /> 4. System brings user to a new screen and provides space for user to fill in - start date, time, repeat <br /> 5.User clicks “save” button <br /> 6. System saves the notification preference and displays the timestamp of the next notification <br /> 
+|  Basic Flow |1. User turn notifications on for a specific problem <br /> 2. System displays a “add notification” button and all other previously added notification time <br /> 3. User clicks “add notification” button <br /> 4. System brings user to a new screen and provides space for user to fill in - start date, time, repeat <br /> 5.User clicks “save” button <br /> 6. System saves the notification preference and displays the timestamp of the next notification <br /> |
 |  Alternative Flow  | User deletes a specific notification time: <br /> 2. System displays a “add notification” button and all other previously added notification time <br />  2.1 User taps a specific notification time <br /> 2.2 System brings user to notification edit screen <br /> 2.3 User clicks the “ Delete” button <br /> 2.4 System brings user back to problem screen and displays the updated notifications
-User turns off notification: <br /> 1. User turn notifications off for a specific problem <br /> 2. System hides the “add notification” button and all other previously added notification time <br />
+User turns off notification: <br /> 1. User turn notifications off for a specific problem <br /> 2. System hides the “add notification” button and all other previously added notification time|
 | Exception | CANCEL WHEN ADDING A NOTIFICATION TIME |
  
  
