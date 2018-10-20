@@ -2,4 +2,4 @@ User Interface Mockup and Storyboard
 
 ***
    
-![](Mock_Interface.jpg)
+![](HealthTracker/images/Mock_Interface.jpg)
