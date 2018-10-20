@@ -238,9 +238,9 @@
 |  Trigger  | When adding or editing a record, the patient selects “add a photo” option  |
 |  Precondition  | At least one problem exists. Patient is adding or editing a specific record. |
 |  Postcondition  |  The newly added or selected record has a new title and comment |	
-|  Basic Flow | 1. System gives user the option to choose a photo <br /> 2. User has two options, one for taking a photo, the other for choosing a photo from the local file/photo album. <br /> 3. If user chose the first option, system would open the camera. If user chose the second option, system would direct user to the album. <br /> 4.User either takes a photo or selects a photo, and then clicks “upload” button <br /> 5. System saves the picture and brings user back to the record screen. <br /> |
+|  Basic Flow | 1. System gives user the option to choose a photo <br /> 2. User has two options, one for taking a photo, the other for choosing a photo from the local file/photo album. <br /> 3. If user chose the first option, system would open the camera. If user chose the second option, system would direct user to the album. <br /> 4.User either takes a photo or selects a photo, and then clicks “Upload” button <br /> 5. System saves the picture and brings user back to the record screen. <br /> |
 |  Alternative Flow  | |
-| Exception | Photo Too Big Exception:<br /> 4. User either takes a photo or selects a photo, and then clicks “upload” button <br /> 4.1 System informs the user that the picture uploaded is too big and is not under 65536 bytes <br /> 4.2 User is allowed to select another picture and goes back to step 1 of the basic flow |
+| Exception | Photo Too Big Exception:<br /> 4. User either takes a photo or selects a photo, and then clicks “upload” button <br /> 4.1 System informs the user that the picture uploaded is too big and is not under 65536 bytes <br /> 4.2 User is allowed to select another picture and goes back to step 1 of the basic flow <br /> Too Many Photos Exception:<br /> 4.1 System informs user the number of photo that can be added to a problem has reached maximum <br /> 4.2 System brings user back to the record screen <br />|
 
  
 <h4 id="use-case-13">
@@ -676,6 +676,5 @@
 | Related | [Use Case 1](#use-case-1), [Use Case 37](#use-case-37) |
  
  
-
 
 
