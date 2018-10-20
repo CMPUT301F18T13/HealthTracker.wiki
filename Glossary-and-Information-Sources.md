@@ -138,6 +138,9 @@
 * Restricts Photo Size to less than 65536 bytes
 
 ### **Wow Factor**
+ * Password Protection: Patients and caregivers will have a password associated with their user ID that must be entered to log in. This is necessary to protect patients' confidential medical information.
+
+
 
 ### **Medical Resources**
 * [WebMD](https://www.webmd.com/)
