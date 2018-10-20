@@ -203,6 +203,119 @@
 | Related | [Use Case 7](#use-case-7),  [Use Case 8](#use-case-8)|
 
 
+<h4 id="use-case-11">
+ 
+|   Type    |  Description   |
+| -------- | -------- |
+|  ID  |  US 02.05.01 |
+|  Name  | Add a title and comment to a record |
+|  Participation Actors |  Patient  |
+|  Goal  | Patient can add a title and a comment |
+|  Trigger  | When adding or editing a record, the patient selects the “title” and “comment” input box  |
+|  Precondition  | At least one problem exists. Patient is adding or editing a specific record. |
+|  Postcondition  |  The newly added or selected record has a new title and comment |	
+|  Basic Flow | 1. System provides space for the patient to fill in a title and comment. <br /> 2. Patient enters a title in the “title” input box, then enters a comment in the “comment” input box <br /> 3. Patient clicks “ save” button <br /> 4. System notifies the patient that the newly added title and comment is saved  |
+|  Alternative Flow  | |
+| Exception | |
+ 
+ 
+ 
+<h4 id="use-case-12">
+ 
+|   Type    |  Description   |
+| -------- | -------- |
+|  ID  |  US 02.06.01 |
+|  Name  | Add a photo to a record |
+|  Participation Actors |  Patient  |
+|  Goal  | Patient can add a photo |
+|  Trigger  | When adding or editing a record, the patient selects “add a photo” option  |
+|  Precondition  | At least one problem exists. Patient is adding or editing a specific record. |
+|  Postcondition  |  The newly added or selected record has a new title and comment |	
+|  Basic Flow | 1. System gives user the option to choose a photo <br /> 2. User has two options, one for taking a photo, the other for choosing a photo from the local file/photo album. <br /> 3. If user chose the first option, system would open the camera. If user chose the second option, system would direct user to the album. <br /> 4.User either takes a photo or selects a photo, and then clicks “upload” button <br /> 5. System saves the picture and brings user back to the record screen. <br /> |
+|  Alternative Flow  | |
+| Exception | Photo Too Big Exception:<br /> 4. User either takes a photo or selects a photo, and then clicks “upload” button <br /> 4.1 System informs the user that the picture uploaded is too big and is not under 65536 bytes <br /> 4.2 User is allowed to select another picture and goes back to step 1 of the basic flow |
+ 
+<h4 id="use-case-13">
+ 
+|  ID  |  US 02.07.01 |
+|  Name  | Add comment records to a problem  |
+|  Participation Actors | Care Provider |
+|  Goal  | Comment records are added to a problem|
+|  Trigger  | User selects “add comment” to a problem |
+|  Precondition  | At least a problem exists|
+|  Postcondition  | Comment records are saved and displayed on the problem screen |	
+|  Basic Flow |1. System provides space for care provider to enter to a title and comment <br /> 2. Care provider fills in - title and comment <br /> 3. Care provider clicks “Save” button <br /> 4. System brings care provider back to the problem screen and displayed the newly added comment record|
+|  Alternative Flow  | |
+| Exception |Invalid Input Exception: <br /> 3. Care provider clicks “Save” button <br /> 3.1 System highlights any essential field that is in wrong format <br /> 3.2 User goes back to step 2  |
+ 
+ 
+<h4 id="use-case-14">
+ 
+|  ID  |  US 02.08.01 |
+|  Name  | Record and edit a timestamp |
+|  Participation Actors | Patient  |
+|  Goal | A timestamp is added or edited for a record |
+|  Trigger  | When adding or editing a record, user enters time in “timestamp” input box|
+|  Precondition | At least a problem exists. Patient is adding or editing a specific record.|
+|  Postcondition  | The timestamp is saved for the record. |	
+|  Basic Flow |1. System pops up a calendar <br /> 2. User selects a date from the calendar and clicks “save” button <br /> 3. System pops up a clock <br /> 4. User selects a time from the clock and clicks “save” button <br /> 5. The timestamp is saved and displayed on the record screen. |
+|  Alternative Flow  | |
+| Exception | |
+ 
+ 
+ 
+<h4 id="use-case-15">
+ 
+|  ID  |  US 02.09.01 |
+|  Name  | Notify user to take consistent photos |
+|  Participation Actors | Patient |
+|  Goal | User is notified to take photos consistently at time specified by themselves |
+|  Trigger | User turn notifications on |
+|  Precondition  | At least a problem exists.|
+|  Postcondition  | Notifications are all set for the problem |	
+|  Basic Flow |1. User turn notifications on for a specific problem <br /> 2. System displays a “add notification” button and all other previously added notification time <br /> 3. User clicks “add notification” button <br /> 4. System brings user to a new screen and provides space for user to fill in - start date, time, repeat <br /> 5.User clicks “save” button <br /> 6. System saves the notification preference and displays the timestamp of the next notification <br /> 
+|  Alternative Flow  | User deletes a specific notification time: <br /> 2. System displays a “add notification” button and all other previously added notification time <br />  2.1 User taps a specific notification time <br /> 2.2 System brings user to notification edit screen <br /> 2.3 User clicks the “ Delete” button <br /> 2.4 System brings user back to problem screen and displays the updated notifications
+User turns off notification: <br /> 1. User turn notifications off for a specific problem <br /> 2. System hides the “add notification” button and all other previously added notification time <br />
+| Exception | CANCEL WHEN ADDING A NOTIFICATION TIME |
+ 
+ 
+ 
+ 
+<h4 id="use-case-16">
+ 
+ 
+|  ID  |  US 02.10.01 |
+|  Name  | Slide show the photo records of a problem |
+|  Participation Actors | Patient |
+|  Goal  | A full-size, high-resolution photo is displayed on the screen  |
+|  Trigger  | Click the “photos” button on the top right corner of the edit problem screen |
+|  Precondition  | At least a problem and a photo record exist |
+|  Postcondition  | Photo record is displayed explicitly on the screen |	
+|  Basic Flow |1. System displays a full-size, high-resolution photo on the screen, shadowing all other information <br /> 2. User can swipe from left to right to view all photo records of the problem <br /> |
+|  Alternative Flow  | |
+| Exception | |
+ 
+ 
+
+
+<h4 id="use-case-17">
+ 
+|   Type    |  Description   |
+| -------- | -------- |
+|  ID  |  US 03.01.01 & 03.01.02 & 03.01.03  |
+|  Name  |  Create a profile  |
+|  Participation Actors |  User  |
+|  Goal  |  Profile created for the user with a unique id and contact information (phone and email) |
+|  Trigger  |  User selects “Create Account”  |
+|  Precondition  |  User has a user ID and contact information (phone and email) |
+|  Postcondition  |  An account/profile is created for the user |	
+|  Basic Flow |  1. System prompts the user to choose an identity (Patient or Care Taker)  <br /> 2.
+User selects an identity <br /> 3. System provides space for user to fill in - user ID, phone and email <br / > 4. User fills in - user ID, phone and email, and selects the button “ Save” <br /> 5. System notifies the user that the account/profile is created successfully <br /> 6. System directs user to the main menu with the user account already logged in |
+|  Alternative Flow  | User cancels <br / > 1. System prompts the user to choose an identity (Patient or Care Taker)  <br /> 2. User selects an identity <br /> 3. System provides space for user to fill in - username, phone and email <br / > 4. User press “ Back” button <br /> 5. System brings the user back to main login page |
+|  Exception Flow  | Invalid Input Exception: <br /> 4. User fills in - username, phone and email and selects the button “ Sign Up” <br /> 4.1 System highlights any essential fields that is blank or in wrong format <br /> 4.2 User goes back to step 4 <br />  |
+
+
+
 
 <h4 id="use-case-21">
  
