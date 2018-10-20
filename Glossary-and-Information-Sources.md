@@ -91,7 +91,8 @@
     * User Search List View: The listview of search results from keywords specified in the Patient Search View
     * User Geo Location View: A map view where the user can either see a single geo-location of a record or view a map
                               with all of the patient's record's documented geo-locations
-    * User Profile Info View: A view showing a patient's contact information.
+    * User Settings View: A view showing a patient's own editable contact information and a logout button.
+    * Medical Resources View: A view showing likes to external medical resources.
 
    **Patient Actions**
     * Create Account: The button click in the "Patient Login View" to bring the patient to a "Patient Account View" where they can create a new account. 
@@ -105,6 +106,9 @@
     * Add Notification: Button click in "Patient Problem View" that brings patients to the "Patient Notification View" so they can set notification alerts to a problem.
     * View Geo Location: Action item in the "Patient Problem View" that shows the patient the "User Geo Location View"
     * Search: Button click in the "Patient Home view" that brings user to "User Search View" where they can enter keywords to search and choose the search category. Upon completing their query users are shown the "User Search List View".
+    * View Medical Resources: Button click in the "Patient Home view" that brings the patient to "Medical Resources View" where they are provided with clickable links to external resources.
+    * Edit Contact Info: Button click in "Patient Home view" that brings the patient to the "User Settings view" where they can logout and edit their contact information.
+    * Logout: Button click in the "User Settings view" which will log the user out of their account and bring them to the "Login view"
 
   * **Care Provider View**: The app actions and UI associated with the Care Provider user state.
 
@@ -122,7 +126,7 @@
     * User Search View: The UI and fields shown when adding keywords to search
     * User Search List View: The listview of search results from keywords specified in the Patient Search View
     * User Geo Location View: A map view where the user can either see a single geo-location of a record or 
-    * User Profile Info View: A view showing a patient's contact information.
+    * User Settings View: A view showing a patient's own editable contact information and a logout button.
 
  
     **Care Provider Actions**
@@ -133,12 +137,16 @@
     * Add Patient: Button click in the "Care Provider Home view" that adds a patient to the Care giver's assigned patients.
     * View Patients Problems: Button click in the "Care Provider Home view" that shows the "Care Provider Problem List View" containing the all the patient's, assigned to the Care Provider, documented problems in a list view format.
     * View Geo Location: User clicks on item in the "Care Provider Problem View" that shows the patient the "User Geo Location View"
+    * Edit Contact Info: Button click in "Patient Home view" that brings the patient to the "User Settings view" where they can logout and edit their contact information.
+    * Logout: Button click in the "User Settings view" which will log the user out of their account and bring them to the "Login view"
 
 ### **System Admin Actions**
 * Restricts Photo Size to less than 65536 bytes
 
 ### **Wow Factor**
  * Password Protection: Patients and caregivers will have a password associated with their user ID that must be entered to log in. This is necessary to protect patients' confidential medical information.
+ * User's are able to logout of their account from the user settings screen.
+ * Patients can click on links to external resources within the medical resources screen that will bring them to trusted websites where they can search for medical issues associated with their symptoms.
 
 
 
