@@ -67,8 +67,8 @@
   * Care Provider - A state where the user can view, comment on, and search their patient's problems. In this state
   the user can also manage their current patients.
 
- The user must either be in a Patient or Care Provider view when using the app. -------------. The actions and UI for each 
- user type is listed below.
+ The user must either be in a Patient or Care Provider view when using the app. The different types of user views will be distinguishable by the red cross at the top left of the screen when in the care provider view. The actions and UI for each 
+ user type is listed below. The user can switch views by logging into the appropriate type of account in the login screen.
 
  * **Patient View**: The app actions and UI associated with the Patient user state.
 
@@ -94,17 +94,17 @@
     * User Profile Info View: A view showing a patient's contact information.
 
    **Patient Actions**
-    * Create Account: The action item(button click) in the "Patient Login View" to bring the patient to a "Patient Account View" where they can create a new account. 
-    * Login: The action item in the "Patient Login View" to bring the patient to the "Patient Home View".
-    * Add Problem: The action item in the "Patient Home view" to bring the patient to the "Patient Add Problem View" where they can add a new problem.
-    * View Problems: The action item in the "Patient Home view" to bring the patient to the "Patient Problem List View" containing the patients documented problems in a list view format.
-    * Edit Problem Details: The action item in the alert dialog that appears on click of any problem in the "Patient Problem List View"
-    * Delete Problem: The action item in the alert dialog that appears on click of any problem in the "Patient Problem List View"
-    * Add Record to Problem: The action item in the "Patient Problem View" to add a record to a problem.
-    * View Problem Records: Action item in the "Patient Problem View" to view a problems records in "Patient Record View".
-    * Add Notification: Action item in "Patient Problem View" that brings patients to the "Patient Notification View" so they can set notification alerts to a problem.
+    * Create Account: The button click in the "Patient Login View" to bring the patient to a "Patient Account View" where they can create a new account. 
+    * Login: The button click in the "Patient Login View" to bring the patient to the "Patient Home View".
+    * Add Problem: The button click in the "Patient Home view" to bring the patient to the "Patient Add Problem View" where they can add a new problem.
+    * View Problems: The button click in the "Patient Home view" to bring the patient to the "Patient Problem List View" containing the patients documented problems in a list view format.
+    * Edit Problem Details: The neutral button click in the alert dialog that appears on click of any problem in the "Patient Problem List View"
+    * Delete Problem: The negative button click in the alert dialog that appears on click of any problem in the "Patient Problem List View"
+    * Add Record to Problem: The button click in the "Patient Problem View" to add a record to a problem.
+    * View Problem Records: Patient clicks on record in the "Patient Problem View" to view a problems records in "Patient Record View".
+    * Add Notification: Button click in "Patient Problem View" that brings patients to the "Patient Notification View" so they can set notification alerts to a problem.
     * View Geo Location: Action item in the "Patient Problem View" that shows the patient the "User Geo Location View"
-    * Search: Action item in the "Patient Home view" that brings user to "User Search View" where they can enter keywords to search and choose the search category. Upon completing their query users are shown the "User Search List View".
+    * Search: Button click in the "Patient Home view" that brings user to "User Search View" where they can enter keywords to search and choose the search category. Upon completing their query users are shown the "User Search List View".
 
   * **Care Provider View**: The app actions and UI associated with the Care Provider user state.
 
@@ -126,13 +126,13 @@
 
  
     **Care Provider Actions**
-    * View Problem Records: Action item in the "Care Provider Problem View" that shows a problems records in the "Care Provider Record View".
-    * Add New Comment: Action item in the "Care Provider Problem View" that allows a care provider to add a comment record to a patient's problem.
-    * Search: Action item in the "Care Provider Home view" that brings user to "User Search View" where they can enter keywords to search and choose the search category. Upon completing their query users are shown the "User Search List View".
-    * View Patients: Action item in the "Care Provider Home view" that shows the Care giver a list view of their assigned patients in "Care Provider Patients View".
-    * Add Patient: Action item in the "Care Provider Home view" that adds a patient to the Care giver's assigned patients.
-    * View Patients Problems: Action item in the "Care Provider Home view" that shows the "Care Provider Problem List View" containing the all the patient's, assigned to the Care Provider, documented problems in a list view format.
-    * View Geo Location: Action item in the "Care Provider Problem View" that shows the patient the "User Geo Location View"
+    * View Problem Records: Care provider clicks on item in the "Care Provider Problem View" that shows a problems records in the "Care Provider Record View".
+    * Add New Comment: Button click in the "Care Provider Problem View" that allows a care provider to add a comment record to a patient's problem.
+    * Search: Button click in the "Care Provider Home view" that brings user to "User Search View" where they can enter keywords to search and choose the search category. Upon completing their query users are shown the "User Search List View".
+    * View Patients: Button click in the "Care Provider Home view" that shows the Care giver a list view of their assigned patients in "Care Provider Patients View".
+    * Add Patient: Button click in the "Care Provider Home view" that adds a patient to the Care giver's assigned patients.
+    * View Patients Problems: Button click in the "Care Provider Home view" that shows the "Care Provider Problem List View" containing the all the patient's, assigned to the Care Provider, documented problems in a list view format.
+    * View Geo Location: User clicks on item in the "Care Provider Problem View" that shows the patient the "User Geo Location View"
 
 ### **System Admin Actions**
 * Restricts Photo Size to less than 65536 bytes
