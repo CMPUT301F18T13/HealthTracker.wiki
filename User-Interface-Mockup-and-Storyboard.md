@@ -1,5 +1,4 @@
 User Interface Mockup and Storyboard  
 
 ***
-   
-![](HealthTracker/images/Mock_Interface.jpg)
+![](https://github.com/CMPUT301F18T13/HealthTracker/blob/master/images/Mock_Interface.jpg   )
