@@ -245,6 +245,8 @@
  
 <h4 id="use-case-13">
  
+|   Type    |  Description   |
+| -------- | -------- |
 |  ID  |  US 02.07.01 |
 |  Name  | Add comment records to a problem  |
 |  Participation Actors | Care Provider |
@@ -259,6 +261,8 @@
  
 <h4 id="use-case-14">
  
+|   Type    |  Description   |
+| -------- | -------- |
 |  ID  |  US 02.08.01 |
 |  Name  | Record and edit a timestamp |
 |  Participation Actors | Patient  |
@@ -273,6 +277,8 @@
  
 <h4 id="use-case-15">
  
+|   Type    |  Description   |
+| -------- | -------- |
 |  ID  |  US 02.09.01 |
 |  Name  | Notify user to take consistent photos |
 |  Participation Actors | Patient |
@@ -281,8 +287,7 @@
 |  Precondition  | At least a problem exists.|
 |  Postcondition  | Notifications are all set for the problem |	
 |  Basic Flow |1. User turn notifications on for a specific problem <br /> 2. System displays a “add notification” button and all other previously added notification time <br /> 3. User clicks “add notification” button <br /> 4. System brings user to a new screen and provides space for user to fill in - start date, time, repeat <br /> 5.User clicks “save” button <br /> 6. System saves the notification preference and displays the timestamp of the next notification <br /> |
-|  Alternative Flow  | User deletes a specific notification time: <br /> 2. System displays a “add notification” button and all other previously added notification time <br />  2.1 User taps a specific notification time <br /> 2.2 System brings user to notification edit screen <br /> 2.3 User clicks the “ Delete” button <br /> 2.4 System brings user back to problem screen and displays the updated notifications
-User turns off notification: <br /> 1. User turn notifications off for a specific problem <br /> 2. System hides the “add notification” button and all other previously added notification time|
+|  Alternative Flow  | User deletes a specific notification time: <br /> 2. System displays a “add notification” button and all other previously added notification time <br />  2.1 User taps a specific notification time <br /> 2.2 System brings user to notification edit screen <br /> 2.3 User clicks the “ Delete” button <br /> 2.4 System brings user back to problem screen and displays the updated notifications <br /> User turns off notification: <br /> 1. User turn notifications off for a specific problem <br /> 2. System hides the “add notification” button and all other previously added notification time|
 | Exception | CANCEL WHEN ADDING A NOTIFICATION TIME |
  
  
@@ -290,6 +295,8 @@ User turns off notification: <br /> 1. User turn notifications off for a specifi
  
 <h4 id="use-case-16">
  
+|   Type    |  Description   |
+| -------- | -------- |
 |  ID  |  US 02.10.01 |
 |  Name  | Slide show the photo records of a problem |
 |  Participation Actors | Patient |
@@ -315,9 +322,8 @@ User turns off notification: <br /> 1. User turn notifications off for a specifi
 |  Trigger  |  User selects “Create Account”  |
 |  Precondition  |  User has a user ID and contact information (phone and email) |
 |  Postcondition  |  An account/profile is created for the user |	
-|  Basic Flow |  1. System prompts the user to choose an identity (Patient or Care Taker)  <br /> 2.
-User selects an identity <br /> 3. System provides space for user to fill in - user ID, phone and email <br / > 4. User fills in - user ID, phone and email, and selects the button “ Save” <br /> 5. System notifies the user that the account/profile is created successfully <br /> 6. System directs user to the main menu with the user account already logged in |
-|  Alternative Flow  | User cancels <br / > 1. System prompts the user to choose an identity (Patient or Care Taker) <br /> 2. User selects an identity <br /> 3. System provides space for user to fill in - username, phone and email <br / > 4. User press “ Back” button <br /> 5. System brings the user back to main login page |
+|  Basic Flow |  1. System prompts the user to choose an identity (Patient or Care Taker)  <br /> 2. User selects an identity <br /> 3. System provides space for user to fill in - user ID, phone and email <br /> 4. User fills in - user ID, phone and email, and selects the button “ Save” <br /> 5. System notifies the user that the account/profile is created successfully <br /> 6. System directs user to the main menu with the user account already logged in |
+|  Alternative Flow  | User cancels <br /> 1. System prompts the user to choose an identity (Patient or Care Taker) <br /> 2. User selects an identity <br /> 3. System provides space for user to fill in - username, phone and email <br /> 4. User press “ Back” button <br /> 5. System brings the user back to main login page |
 |  Exception Flow  | Invalid Input Exception: <br /> 4. User fills in - username, phone and email and selects the button “ Sign Up” <br /> 4.1 System highlights any essential fields that is blank or in wrong format <br /> 4.2 User goes back to step 4 <br />  |
 
 
