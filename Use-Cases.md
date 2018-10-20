@@ -245,7 +245,7 @@
 |  Trigger  | User selects “add comment” to a problem |
 |  Precondition  | At least a problem exists|
 |  Postcondition  | Comment records are saved and displayed on the problem screen |	
-|  Basic Flow |1. System provides space for care provider to enter to a title and comment <br /> 2. Care provider fills in - title and comment <br /> 3. Care provider clicks “Save” button <br /> 4. System brings care provider back to the problem screen and displayed the newly added comment record|
+|  Basic Flow |1. System provides space for care provider to enter to a title and comment <br /> 2. Care provider fills in title and comment <br /> 3. Care provider clicks “Save” button <br /> 4. System brings care provider back to the problem screen and displayed the newly added comment record|
 |  Alternative Flow  | |
 | Exception |Invalid Input Exception: <br /> 3. Care provider clicks “Save” button <br /> 3.1 System highlights any essential field that is in wrong format <br /> 3.2 User goes back to step 2  |
  
