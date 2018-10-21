@@ -224,7 +224,7 @@
 |  Basic Flow | 1. System provides space for the patient to fill in a title and comment. <br /> 2. Patient enters a title in the “title” input box, then enters a comment in the “comment” input box <br /> 3. Patient clicks “ save” button <br /> 4. System notifies the patient that the newly added title and comment is saved  |
 |  Alternative Flow  | |
 | Exception | |
-| Related | |
+| Related | [Use Case 7](#use-case-7),  [Use Case 8](#use-case-8)|
  
  
 <h4 id="use-case-12">
@@ -241,44 +241,28 @@
 |  Basic Flow | 1. System gives user the option to choose a photo <br /> 2. User has two options, one for taking a photo, the other for choosing a photo from the local file/photo album. <br /> 3. If user chose the first option, system would open the camera. If user chose the second option, system would direct user to the album. <br /> 4.User either takes a photo or selects a photo, and then clicks “Upload” button <br /> 5. System saves the picture and brings user back to the record screen. <br /> |
 |  Alternative Flow  | |
 | Exception | Photo Too Big Exception:<br /> 4. User either takes a photo or selects a photo, and then clicks “upload” button <br /> 4.1 System informs the user that the picture uploaded is too big and is not under 65536 bytes <br /> 4.2 User is allowed to select another picture and goes back to step 1 of the basic flow <br /> Too Many Photos Exception:<br /> 4.1 System informs user the number of photo that can be added to a problem has reached maximum <br /> 4.2 System brings user back to the record screen <br />|
-| Related | |
+| Related | [Use Case 7](#use-case-7),  [Use Case 8](#use-case-8)|
 
+ 
  
 <h4 id="use-case-13">
  
 |   Type    |  Description   |
 | -------- | -------- |
-|  ID  |  US 02.07.01 |
-|  Name  | Add comment records to a problem  |
-|  Participation Actors | Care Provider |
-|  Goal  | Comment records are added to a problem|
-|  Trigger  | User selects “add comment” to a problem |
-|  Precondition  | At least a problem exists|
-|  Postcondition  | Comment records are saved and displayed on the problem screen |	
-|  Basic Flow |1. System provides space for care provider to enter to a title and comment <br /> 2. Care provider fills in title and comment <br /> 3. Care provider clicks “Save” button <br /> 4. System brings care provider back to the problem screen and displayed the newly added comment record|
-|  Alternative Flow  | |
-| Exception |Invalid Input Exception: <br /> 3. Care provider clicks “Save” button <br /> 3.1 System highlights any essential field that is in wrong format <br /> 3.2 User goes back to step 2  |
-| Related | |
- 
- 
-<h4 id="use-case-14">
- 
-|   Type    |  Description   |
-| -------- | -------- |
 |  ID  |  US 02.08.01 |
-|  Name  | Record and edit a timestamp |
+|  Name  | Record a timestamp |
 |  Participation Actors | Patient  |
-|  Goal | A timestamp is added or edited for a record |
-|  Trigger  | When adding or editing a record, user enters time in “timestamp” input box|
+|  Goal | A timestamp is added for a record |
+|  Trigger  | When adding or editing a record, user presses "Save" button|
 |  Precondition | At least a problem exists. Patient is adding or editing a specific record.|
 |  Postcondition  | The timestamp is saved for the record. |	
-|  Basic Flow |1. System pops up a calendar <br /> 2. User selects a date from the calendar and clicks “save” button <br /> 3. System pops up a clock <br /> 4. User selects a time from the clock and clicks “save” button <br /> 5. The timestamp is saved and displayed on the record screen. |
+|  Basic Flow |1. User presses "Save" <br /> 2. System gets current time <br /> 3. System saves the timestamp associated with the record.|
 |  Alternative Flow  | |
 | Exception | |
 | Related | |
  
  
-<h4 id="use-case-15">
+<h4 id="use-case-14">
  
 |   Type    |  Description   |
 | -------- | -------- |
@@ -290,14 +274,14 @@
 |  Precondition  | At least a problem exists.|
 |  Postcondition  | Notifications are all set for the problem |	
 |  Basic Flow |1. User turn notifications on for a specific problem <br /> 2. System displays a “add notification” button and all other previously added notification time <br /> 3. User clicks “add notification” button <br /> 4. System brings user to a new screen and provides space for user to fill in - start date, time, repeat <br /> 5.User clicks “save” button <br /> 6. System saves the notification preference and displays the timestamp of the next notification <br /> |
-|  Alternative Flow  | User deletes a specific notification time: <br /> 2. System displays a “add notification” button and all other previously added notification time <br />  2.1 User taps a specific notification time <br /> 2.2 System brings user to notification edit screen <br /> 2.3 User clicks the “ Delete” button <br /> 2.4 System brings user back to problem screen and displays the updated notifications <br /> User turns off notification: <br /> 1. User turn notifications off for a specific problem <br /> 2. System hides the “add notification” button and all other previously added notification time|
-| Exception | CANCEL WHEN ADDING A NOTIFICATION TIME |
+|  Alternative Flow  |User cancels notification: <br />4.1 User selects “home” button or android back button without selecting “save”  <br /> 4.2 System prompts user with a dialog box which asks patient “Save changes to this problem?” and gives the options “Yes” and “No” <br /> 4.3 User selects "Yes" or "No" 4.4 System returns to problem screen, without saving the notification if the patient selected “No” or saves the notification then returns to problem screen if the patient selected “Yes" <br /> User deletes a specific notification time: <br /> 2. System displays a “add notification” button and all other previously added notification time <br />  2.1 User taps a specific notification time <br /> 2.2 System brings user to notification edit screen <br /> 2.3 User clicks the “ Delete” button <br /> 2.4 System brings user back to problem screen and displays the updated notifications <br /> User turns off notification: <br /> 1. User turn notifications off for a specific problem <br /> 2. System hides the “add notification” button and all other previously added notification time|
+| Exception |  |
 | Related | |
  
  
  
  
-<h4 id="use-case-16">
+<h4 id="use-case-15">
  
 |   Type    |  Description   |
 | -------- | -------- |
@@ -308,15 +292,15 @@
 |  Trigger  | Click the “photos” button on the top right corner of the edit problem screen |
 |  Precondition  | At least a problem and a photo record exist |
 |  Postcondition  | Photo record is displayed explicitly on the screen |	
-|  Basic Flow |1. System displays a full-size, high-resolution photo on the screen, shadowing all other information <br /> 2. User can swipe from left to right to view all photo records of the problem <br /> |
+|  Basic Flow |1. System displays a full-size, high-resolution photo on the screen, shadowing all other information <br /> 2. System displays all of the photos in chronological order. <br /> |
 |  Alternative Flow  | |
 | Exception | |
-| Related | |
+| Related | [Use Case 11](#use-case-11)|
  
  
 
 
-<h4 id="use-case-17">
+<h4 id="use-case-16">
  
 |   Type    |  Description   |
 | -------- | -------- |
@@ -327,15 +311,15 @@
 |  Trigger  |  User selects “Create Account”  |
 |  Precondition  |  User has a user ID and contact information (phone and email) |
 |  Postcondition  |  An account/profile is created for the user |	
-|  Basic Flow |  1. System prompts the user to choose an identity (Patient or Care Taker)  <br /> 2. User selects an identity <br /> 3. System provides space for user to fill in - user ID, phone and email <br /> 4. User fills in - user ID, phone and email, and selects the button “ Save” <br /> 5. System notifies the user that the account/profile is created successfully <br /> 6. System directs user to the main menu with the user account already logged in |
-|  Alternative Flow  | User cancels <br /> 1. System prompts the user to choose an identity (Patient or Care Taker) <br /> 2. User selects an identity <br /> 3. System provides space for user to fill in - username, phone and email <br /> 4. User press “ Back” button <br /> 5. System brings the user back to main login page |
-|  Exception Flow  | Invalid Input Exception: <br /> 4. User fills in - username, phone and email and selects the button “ Sign Up” <br /> 4.1 System highlights any essential fields that is blank or in wrong format <br /> 4.2 User goes back to step 4 <br />  |
-| Related | |
+|  Basic Flow |  1. System prompts the user to choose an identity (Patient or Care Taker)  <br /> 2. User selects an identity <br /> 3. System provides space for user to fill in - password, phone and email <br /> 4. User fills in  password, phone and email, and selects the button “ Save” <br /> 5. System assigns a unique user ID and notifies the user that the account/profile is created successfully and their assigned user ID <br /> 6. System directs user to the main menu with the user account already logged in |
+|  Alternative Flow  ||
+|  Exception Flow  | Invalid Input Exception: <br /> 4. User fills in - password, phone and email and selects the button “ Sign Up” <br /> 4.1 System highlights any essential fields that is blank or in wrong format <br /> 4.2 User goes back to step 4 <br />  |
+| Related | [Use Case 17](#use-case-17) |
 
 
 
 
-<h4 id="use-case-18">
+<h4 id="use-case-17">
  
 |   Type    |  Description   |
 | -------- | -------- |
@@ -353,7 +337,7 @@
  
  
  
-<h4 id="use-case-19">
+<h4 id="use-case-18">
  
 |   Type   |   Description   |
 | -------- | -------- |
@@ -367,11 +351,11 @@
 |  Basic Flow |  1. User clicks view users button in home screen <br /> 2. User is shown a list of users in the system <br /> 3. User selects any username displayed <br /> 4. Dialog box opens showing users contact information  |
 |  Alternative Flow  |  |
 |  Exception Flow  |  |
-|  Includes  | TODO |
+|  Includes  |  |
  
  
  
-<h4 id="use-case-20">
+<h4 id="use-case-19">
  
 |   Type    |  Description   |
 | -------- | -------- |
@@ -385,7 +369,7 @@
 |  Basic Flow |  1. User presses the “Search” button in the Home page<br /> 2. System prompts user for keywords and search type. <br />3. User input a set of keywords in the search box and search type is selected “Keyword”, “Geo-Loc”, or “Body-Loc”. <br /> 4. User presses the “Search” button in the search page <br /> 5. System filtrates all problems or records that contain the keywords and show results to the user in a list.<br />6. User presses “Back” button and starts a new search. |
 |  Alternative Flow  |    |
 |  Exception Flow  |  5.1 No match results are found.<br /> 5.2 System displays "no matches found" message. <br /> 5.3 System returns to Step 2.  |
-|  Includes  |  TODO  |
+|  Includes  |  |
  
  
  
@@ -403,7 +387,7 @@
 |  Basic Flow |  1. User presses the “View Patients” button in Home page. <br /> 2. System shows a list of patients.  |
 |  Alternative Flow  |    |
 |  Exception Flow  |  2.1 No patient assigned to user. 2.2 System displays "no patients found" message. <br /> 2.3 System returns to Home page.   |
-|  Includes  |  Use Case 26  |
+|  Includes  |  [Use Case 23](#use-case-23) |
  
  
  
@@ -417,10 +401,10 @@
 |  Goal  |  User can add more patients. |
 |  Trigger  |  User presses the “Add Patients” button.  |
 |  Precondition  |  User logged in as a care provider.  |
-|  Postcondition  |  A new patient is added every time |	
-|  Basic Flow |  1. User presses the “Add Patients” button in the Home page<br /> 2. System prompts user for a patientID. <br /> 3. User inputs the new patient’s patientID<br /> 3. User presses the “Add” button in Add page and system back to the Home page.  |
+|  Postcondition  |  A new patient is added every time. |	
+|  Basic Flow |  1. User presses the “Add Patients” button in the Home page. <br /> 2. System prompts user for a patientID. <br /> 3. User inputs the new patient’s patientID. <br /> 3. User presses the “Add” button in Add page and system back to the Home page.  |
 |  Alternative Flow  |    |
-|  Exception Flow  |  3.1 The entered patientID does not exist <br /> 3.2 System displays "Patient not exist" message. <br /> 3.3 System returns to Step 2.  |
+|  Exception Flow  |  3.1 The entered invalid patientID. <br /> 3.2 System displays "The Id is invalid" message. <br /> 3.3 System returns to Step 2.  |
 |  Includes  |   |
  
  
@@ -429,17 +413,17 @@
  
 |   Type    |  Description   |
 | -------- | -------- |
-|  ID  |  US 07.01.01  |
+|  ID  |  US 07.01.02  |
 |  Name  |  Browse patients problems  |
 |  Participation Actors| Care provider  |
 |  Goal  |  User can browse patients problems. |
 |  Trigger  |  User selects a certain patient from patients list |
 |  Precondition  |  User is viewing the list of patients.  |
 |  Postcondition  |  The details of the selected patient’s problems will be shown.  |	
-|  Basic Flow |  1. User selects a certain patient in patients list page. <br /> 2. System shows the details of the selected patient’s problems.  |
-|  Alternative Flow  |    |
+|  Basic Flow |  1. User selects a certain patient in patients list page. <br /> 2. System shows the title, date, and number of records of the selected patient’s problems.  |
+|  Alternative Flow  |   |
 |  Exception Flow  |  2.1 The selected patient has no problem uploaded. <br /> 2.2 System displays "No problems and records found" message. <br /> 2.3 System returns to patients list page.  |
-|  Includes  |  Use Case 24  |
+|  Includes  |  [Use Case 21](#use-case-21)  |
  
  
  
@@ -447,8 +431,8 @@
  
 |   Type    |  Description   |
 | -------- | -------- |
-|  ID  |  US 07.01.01  |
-| Name |  Add Comment  |
+|  ID  |  US 07.01.03 and US 02.07.01  |
+| Name |  Add Comment to problems |
 | Participating Actors |  Care Provider  |
 | Goal |  User can add comment records to patients' problems.  |
 | Trigger |  User presses “Add comment” button.  |
@@ -456,8 +440,8 @@
 | Postcondition |  New comment is added by User.  |
 | Basic flow |  1. User presses “Add comment” button. <br /> 2. System prompts user for title and comment. <br /> 3. User enters a title of max 30 characters and a comment. <br /> 4. User presses “Save” button and system back to the problem details page.  |
 |  Alternative Flow  |     |
-|  Exception Flow  | 4.1 Any of the email or phone number fields are empty. <br /> 4.2 System prompts user to fill request field. <br /> 4.3 System returns to Step 2.  |
-|  Includes  |  Use case 2, Use case 3  |
+|  Exception Flow  | 4.1 Any of the fields are empty. <br /> 4.2 System prompts user to fill request field. <br /> 4.3 System returns to Step 2.  |
+|  Includes  |  [Use Case 8](#use-case-8) |
  
  
  
@@ -469,12 +453,12 @@
 |  Name  |  Offline work  |
 |  Participation Actors|  Patient  |
 |  Goal  | User can add or edit problems and records while off the network, and have these changes synchronized once I regain connectivity.  |
-|  Trigger  |  TODO  |
+|  Trigger  |  Internet connection lost  |
 |  Precondition  |  1. User already logged in as a patient. <br /> 2. The network is offline state.  |
 |  Postcondition  |  All edition on problems and records which are saved locally will be upload to the database once the network is online state.  |	
 |  Basic Flow |  1. System prompts user that the network is offline. <br /> 2. User adds or edits problems and records offline. 3. System saves new data locally. <br /> 4. Once connected to the Internet, system updates database.  |
-|  Alternative Flow  |  TODO  |
-|  Exception Flow  |  2.1 User logged out as a patient when offline. <br /> 2.2 System closes and nothing saved.   |
+|  Alternative Flow  |  |
+|  Exception Flow  |  2.1 User logged out as a patient when offline. <br /> 2.2 System saves changes locally. <br /> 2.3 User logs in with same user ID that they were logged in with previously. <br /> 2.4 Systen uploads local changes to database. <br /> 2.2.1. User logs in with a different user ID than they previously used. <br /> 2.2.2 System warns user that their local changes will be overwritten. <br /> 2.2.3 User confirms "okay". <br /> 2.2.4 System overwrites local changes with the data for the new user ID|
 |  Includes  |  Use Case 1, Use Case 5, Use Case 7, Use Case 9, Use Case 10, US 02.05.01, US 02.06.01, US 02.07.01, US 02.08.01  |
 
 
@@ -489,10 +473,10 @@
 | Goal | A record can be no longer attach more than 10 photographs|
 | Trigger | When editing or adding a record the patient selects the “plus photograph” button. |
 | Precondition | At least one problem exists. Patient is adding or editing a particular record. Patient is available to take a picture.|
-| Postcondition | One photographs attach to a record. |
-| Basic flow | 1. Patient selects “plus photograph” button from record screen <br /> 2. Patient selects circle in the center of the screen to take a photograph, then save button appear <br /> 3. Patient selects “save” button <br /> 4. The new photograph is added to the record.|
-| Alternative flow | 2.1. Patient selects “back to record” button or android back button without selecting “save” <br /> 2.2 Dialog box asks patient “Save this picture?” and gives the options “Yes” and “No” <br /> 2.3 App returns to the related record, with no changes present if the patient selected “No” or add a new photo attach to the related record if the patient selected “Yes” <br />|
-| Exception Flow |1.1 Patient select “back button” or android back button without taking a picture <br /> |
+| Postcondition | One photograph attach to a record. |
+| Basic flow | 1. Patient selects “plus photograph” button from record screen <br /> 2. The system goes to a photo taking screen. <br /> 3. Patient selects circle in the center of the screen to take a photograph. <br /> 4. System opens a dialog box with the options "save photo" and "take photo again". <br /> 5. Patient selects “save” button <br /> 6. System saves the new photograph to the record.|
+| Alternative flow | |
+| Exception Flow | |
 | Related | [Use Case 7](#use-case-7)|
 
 
@@ -508,7 +492,7 @@
 | Trigger | Patient tries to attach one more photograph to the record by selecting the “plus photograph” button. |
 | Precondition | At least one record exists. Patient is adding one more photograph to the record.There are 10 photographes attached already |
 | Postcondition | Number of photograph attached no more than 10  |
-| Basic flow | 1. Patient selects “plus photograph” button from record screen <br /> 2. Toast message will inform the patient that the maximum number of photographs is 10|
+| Basic flow | 1. Patient selects “plus photograph” button from record screen <br /> 2. System opens a toast message that will inform the patient that the maximum number of photographs is 10|
 | Alternative flow | |
 | Exception Flow | |
 | Related | [Use Case 7](#use-case-7), [Use Case 30](#use-case-30)|
@@ -523,10 +507,10 @@
 | Name | View attached photograph for a record|
 | Participating Actors | Patient or care provider|
 | Goal | Patient or care provider can view photograph for a record|
-| Trigger | When editing or adding a record the patient selects the “view photograph” button. |
-| Precondition | At least one problem exists. Patient is adding or editing a particular record. There is at least one photograph attached|
+| Trigger | When viewing a record the user selects the “view photograph” button. |
+| Precondition | User is viewing a record. There is at least one photograph attached|
 | Postcondition | Every photograph attached to the record can be viewed |
-| Basic flow | 1. Patient or care provider selects “view photograph” button from record screen <br /> 2. photographs attached to the record shown <br /> 3. Patient or care provider can scroll to see previous and following photograph |
+| Basic flow | 1. Patient or care provider selects “view photograph” button from record screen <br /> 2. System shows the photographs attached to the record. <br /> 3. Patient or care provider can scroll to see previous and following photograph |
 | Alternative flow | |
 | Exception Flow | |
 | Related | [Use Case 7](#use-case-7)|
@@ -541,10 +525,10 @@
 | Name | Maximum size of photograph|
 | Participating Actors | Sys admin |
 | Goal | A photograph can be no longer bigger than 65536 bytes in size|
-| Trigger | After a patient taking a photograph and select save button. |
+| Trigger | After a patient uploads a photo. |
 | Precondition | At least one problem exists. Patient is adding or editing a particular record. Patient is already took a picture.|
 | Postcondition | Oversized new photograph is not attached to the record |
-| Basic flow | 1. Patient selects “plus photograph” button from record screen <br /> 2. Patient selects circle in the center of the screen to take a photograph, then save button appear <br /> 3. Patient selects “save” button <br /> 4. A toast shown, tell the patient that the photograph is oversized and let patient retake the photo.|
+| Basic flow | 1. Patient selects “plus photograph” button from record screen <br /> 2. Patient selects "upload" button <br /> 3. System shows photographs that are available to upload <br /> 4. Patient selects a photo to upload that is larger than 65536 bytes. <br /> System opens a toast, telling the patient that the photograph is oversized and returns to step 2.|
 | Alternative flow | |
 | Exception Flow | |
 | Related | [Use Case 7](#use-case-7), [Use Case 30](#use-case-30)|
@@ -562,10 +546,10 @@
 | Trigger | When editing or adding a record the patient select the “geolocation” button. |
 | Precondition | At least one problem exists. Patient is adding or editing a particular record.|
 | Postcondition | A geolocation has been specified. |
-| Basic flow | 1. Patient selects “geolocation” button from record screen <br /> 2. Patient selects a geolocation from the map <br /> 3. Patient selects “save” button <br /> 4. The new geolocation is added to the record.|
+| Basic flow | 1. Patient selects “geolocation” button from record screen <br /> 2. System shows the user a gps map to select a geo-location. <br /> 3. Patient selects a geolocation from the map <br /> 4. System shows the gps map with the chosen location. <br /> 5. Patient selects “save” button <br /> 6. System adds the new geolocation to the record.|
 | Alternative flow | |
 | Exception Flow |2.1 Patient select “back button” or android back button without selecting a location <br /> 3.1 Patient select “save” button without selecting a location, then the default location has been saved|
-| Related | |
+| Related | [Use Case 7](#use-case-7), [Use Case 8](#use-case-8)|
 
 
 
@@ -577,12 +561,12 @@
 | Name | View geolocation |
 | Participating Actors | Patient or care provider |
 | Goal | Patient and care provider can view a geo location on a map of a record|
-| Trigger | When editing a record the patient select the “geolocation” button. When care provider view a record from a patient select the “view geolocation” button. |
-| Precondition | At least one problem exists. Patient is adding or editing a particular record. Care provider is viewing a record from a patient. |
+| Trigger | When viewing the record patient selects the “geolocation” button. When care provider view a record from a patient select the “view geolocation” button. |
+| Precondition | At least one problem exists. Patient is viewing a particular record. Care provider is viewing a record from a patient. |
 | Postcondition | A geolocation has been showed. |
-| Basic flow | 1.1 Patient selects “geolocation” button from record screen <br /> 1.2 System shows a geo location saved before for the record and allow patient to edit it. <br /> 1.3 Patient selects “back” button <br /> 2.1 The care provider selects “view geolocation” button from record screen.<br /> 2.2 System shows a geo location saved before for the record. |
+| Basic flow | 1.1 Patient selects “geolocation” button from record screen <br /> 1.2 System shows a geo location saved before for the record. <br /> 2.1 The care provider selects “view geolocation” button from record screen.<br /> 2.2 System shows a geo location saved before for the record. |
 | Alternative flow | |
-| Exception Flow | |
+| Exception Flow | 1.1.2 System opens a toast message which tells user that no geolocation is saved.|
 | Related | [Use Case 34](#use-case-34) |
  
  
@@ -598,9 +582,9 @@
 | Trigger | When patient editing a problem select “show map” button. When care provider viewing a patient’s problem select “show map” button. |
 | Precondition | At least one problem exists. The problem has at least one record with a geolocation specified.  Patient is editing a particular problem. Care provider is viewing a problem from a patient. |
 | Postcondition | A map has all geolocation of all records has been showed. |
-| Basic flow | 1.1 Patient selects “show map” button from problem screen <br /> 1.2 System shows a map has all geolocation saved of all records. <br /> 1.3 Patient selects “back” button <br /> 2.1 The care provider selects “view map” button from problem screen.<br /> 2.2 System shows a a map has all geolocation saved of all records of the patient. |
+| Basic flow | 1.1 Patient selects “show map” button from menu screen <br /> 1.2 System shows a map has all geolocation saved of all records. <br /> 1.3 Patient selects “back” button <br /> 2.1 The care provider selects “view map” button from menu screen.<br /> 2.2 System shows a list of the care provider's patients. <br /> 2.3 Care provider selects a patient from the list. <br /> 2.4 System shows a map that has all geolocation saved of all records of the patient. |
 | Alternative flow | |
-| Exception Flow | 1.1.1 There is no record bounds to the problem. <br />1.1.2 There is no geolocation specified of any records. <br /> 2.1.1 There is no record bounds to the problem. <br /> 2.1.2 There is no geolocation specified of any records. |
+| Exception Flow | 1.1.1 There is no record bounds to the problem. <br />1.1.2 There is no geolocation specified of any records. <br /> 1.1.3 System opens a toast message which tells the user that there is no geolocation available <br /> 2.1.1 There is no record bounds to the problem. <br /> 2.1.2 There is no geolocation specified of any records. 2.1.3 System opens a toast message which tells the user that there is no geolocation available |
 | Related | [Use Case 34](#use-case-34), [Use Case 1](#use-case-1) |
 
 
@@ -611,16 +595,16 @@
 | Type          | Description   | 
 | ------------- |-------------|
 | ID | 11.01.01 |
-| Name | Upload front and back body location photos |
+| Name | Upload a body location photo |
 | Participating Actors | Patient |
-| Goal | Patient can upload front and back body location photos. |
-| Trigger | When patient adding or editing  a record select “body part” in body location. |
+| Goal | Patient can upload front and back or additional body location photos. |
+| Trigger | When patient adding or editing a record they select "body location". |
 | Precondition | At least one problem exists. Patient is editing or adding a record. |
-| Postcondition | A photo of front or back body location photo has been added to the record. |
-| Basic flow | 1. Patient selects “add record” button from problem screen <br /> 2. Patient select “body part” in body location.  <br /> 3. The system shows patient a front and back body picture. <br /> 4. Patient choose a body location in the picture. <br /> 5.System asks for a photo or patient can take a photo to upload. <br /> 6. After uploading or photo taking patient selects “upload” button <br /> 7. A body location photo has been uploaded to the record.|
-| Alternative flow | 1.1 Patient select “record” button from problem screen <br /> 1.2 Patient can upload another body location photo by editing a record.|
-| Exception Flow | 4.1 Patient select “back” button after taking a photo. |
-| Related | [Use Case 1](#use-case-1) |
+| Postcondition | A body location photo has been added to the record. |
+| Basic flow | 1. Patient selects “body location” button from edit record screen <br /> 2. System opens a screen with a drop down list of body parts. <br /> 3. Patient select “add body photo” button. <br /> 4. The system prompts the patient to enter the name of the body part they are photographing <br /> 5. Patient enters a body part <br /> 6. System asks user to take photo or upload exisiting photo <br /> 7. Patient selects take photo. <br /> 8. System goes to photo taking screen <br /> 9. Patient takes a photo. <br /> 10. System propmts patient to save photo or take another photo. <br /> 11. Patient saves the photo. <br /> 12. System saves photo. |
+| Alternative flow | 6.1 Patient selects upload photo. <br /> 6.2 System shows user a list of photos that are available to be uploaded. <br /> 6.3 User selects a photo to upload. <br /> 6.4 System saves this photo as a body location photo.|
+| Exception Flow |  |
+| Related | [Use Case 1](#use-case-1), [Use Case 34](#use-case-34) |
  
  
  
@@ -631,15 +615,15 @@
 | Type          | Description   | 
 | ------------- |-------------|
 | ID | 11.02.01 |
-| Name | TODO |
+| Name | Add point location to body photo and save as body location |
 | Participating Actors | Patient |
-| Goal | |
-| Trigger | |
-| Precondition | |
-| Postcondition | |
-| Basic flow | |
+| Goal | Save a body location which will be a reference to a body photo and point location on that photo. |
+| Trigger | Patient selects "add body location" button from edit or add record screen.|
+| Precondition | At least one problem exists. Patient is adding or edditing a record.|
+| Postcondition | A new body location is saved to a record. |
+| Basic flow | 1. User selects "add body location" in edit/add record screen. <br /> 2. System goes to choose body part screen. A drop down list of body parts and an add body photo button will appear here. <br /> 3. User selects a body part from drop down list. <br /> 4. System shows the chosen body part in the add point location screen. <br /> 5. User selects "add pin" button. <br /> 6. System prompts user to select a point on the picture to mark. <br /> 7. User seelcts a point on the photo. <br /> 8. System shows point location on photo. <br /> 9. User selects save button <br /> 10. System saves body location to record.|
 | Exception Flow | |
-| Related | |
+| Related | [Use Case 33](#use-case-33)|
  
  
  
@@ -653,12 +637,12 @@
 | Participating Actors | Patient |
 | Goal | Patient can upload more than one body location photos. |
 | Trigger | When patient adding or editing  a record select “body part” in body location. |
-| Precondition | At least one problem exists. Patient is editing or adding a record. |
+| Precondition | At least one problem exists. Patient is adding a body location. |
 | Postcondition | More than one photo of body location photo has been added to the record. |
-| Basic flow | 1. Patient selects “add record” button from problem screen <br /> 2. Patient select “body part” in body location.  <br /> 3. The system shows patient a front and back body picture. <br /> 4. Patient choose a body location in the picture. <br /> 5.System asks for a photo or patient can take a photo to upload. <br /> 6. After uploading or photo taking patient selects “upload” button <br /> 7. A body location photo has been uploaded to the record. <br /> 8. Patient selects “add more photo” button from record screen. <br /> 9. The system shows patient a front and back body picture.  <br /> 10.  Patient choose a body location in the picture. <br /> 11.System asks for a photo or patient can take a photo to upload.  <br /> 12. Patient selects “upload” button <br /> 13. Another photo has been added to the body location.|
-| Alternative flow | 1.1 Patient select “record” button from problem screen <br /> 1.2 Patient can upload another front or back body location photo record by editing a photo record.|
-| Exception Flow | 4.1 Patient select “back” button after taking a photo. |
-| Related | [Use Case 1](#use-case-1), [Use Case 37](#use-case-37) |
+| Basic flow | 1. Patient saves a body location photo <br /> 2. System saves the body location to the record alongside the previously added body location. |
+| Alternative flow ||
+| Exception Flow | |
+| Related | [Use Case 34](#use-case-34), [Use Case 33](#use-case-33) |
  
  
  
@@ -673,13 +657,13 @@
 | Name | Body location indicator points |
 | Participating Actors | Patient |
 | Goal | When patient choose a body part in body location, patient can see one or more clear indicator of a point on a body location picture. |
-| Trigger | When patient selecting a “body part” in body location. |
-| Precondition | At least one problem exists. Patient is editing or adding a body part of a record. |
+| Trigger | When patient selects a body part in view record screen. |
+| Precondition | At least one problem exists. Patient is viewing a record. |
 | Postcondition | One or more point indicator of body part has shown |
-| Basic flow | 1. Patient choose a body part in body location from record screen <br /> 2. The system shows patient a body location picture with a point indicator of chosen body part.|
+| Basic flow | 1. Patient choose a body part from record screen <br /> 2. The system shows patient a body location picture with a point indicator of chosen body part.|
 | Alternative flow | |
 | Exception Flow | |
-| Related | [Use Case 1](#use-case-1), [Use Case 37](#use-case-37) |
+| Related | [Use Case 1](#use-case-1), [Use Case 34](#use-case-34) |
  
  
 
