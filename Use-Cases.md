@@ -9,31 +9,30 @@
 [Use Case 9: US 02.03.01](#use-case-9) Add a Geo-location to a Record  
 [Use Case 10: US 02.04.01](#use-case-10) Add a title and comment to a record  
 [Use Case 11: US 02.05.01](#use-case-11) Add a photo to a record  
-[Use Case 12: US 02.06.01](#use-case-12) Add comment records to a problem  
-[Use Case 13: US 02.07.01](#use-case-13) Record and edit a timestamp  
-[Use Case 14: US 02.08.01](#use-case-14) Notify user to take consistent photos  
-[Use Case 15: US 02.09.01](#use-case-15) Slide show the photo records of a problem  
-[Use Case 16: US 02.010.01](#use-case-16) Create a profile  
-[Use Case 17: US 03.01.01 & 03.01.02 & 03.01.03](#use-case-17) Add a Body Location to a Record  
-[Use Case 18: US 03.02.01](#use-case-18) Edit the contact information  
-[Use Case 19: US 03.03.01](#use-case-19) Retrieve and view contact information  
-[Use Case 20: US 04.01.01 and US 04.02.01 and US 04.02.01](#use-case-20) Search by Keywords and Show Results  
-[Use Case 21: US 06.01.01](#use-case-21) View the list of patients  
-[Use Case 22: US 07.01.01](#use-case-22) Add  patients  
-[Use Case 23: US 07.01.01](#use-case-23) Browse patients problems  
-[Use Case 24: US 07.01.01](#use-case-24) Add Comment  
-[Use Case 25: US 08.01.01](#use-case-25) Offline working  
-[Use Case 26: US 09.01.01](#use-case-26) Optionally attach photographs to a record  
-[Use Case 27: US 09.01.02](#use-case-27) Maximum number of photographs attached to a record  
-[Use Case 28: US 09.02.01](#use-case-28) View attached photograph for a record  
-[Use Case 29: US 09.03.01](#use-case-29) Maximum size of photograph  
-[Use Case 30: US 10.01.01](#use-case-30) Specify a geolocation  
-[Use Case 31: US 10.02.01](#use-case-31) View geolocation  
-[Use Case 32: US 10.03.01](#use-case-32) Geolocations map  
-[Use Case 33: US 11.01.01](#use-case-33) Upload front and back body location photos  
-[Use Case 34: US 11.02.01](#use-case-34) TODO   
-[Use Case 35: US 11.03.01](#use-case-35) More body location pictures   
-[Use Case 36: US 11.04.01](#use-case-36) Body location indicator points   
+[Use Case 12: US 02.06.01](#use-case-12) Add comment records to a problem   
+[Use Case 13: US 02.08.01](#use-case-13) Notify user to take consistent photos  
+[Use Case 14: US 02.09.01](#use-case-14) Slide show the photo records of a problem  
+[Use Case 15: US 02.010.01](#use-case-15) Create a profile  
+[Use Case 16: US 03.01.01 & 03.01.02 & 03.01.03](#use-case-16) Add a Body Location to a Record  
+[Use Case 17: US 03.02.01](#use-case-17) Edit the contact information  
+[Use Case 18: US 03.03.01](#use-case-18) Retrieve and view contact information  
+[Use Case 19: US 04.01.01 and US 04.02.01 and US 04.02.01](#use-case-19) Search by Keywords and Show Results  
+[Use Case 20: US 06.01.01](#use-case-20) View the list of patients  
+[Use Case 21: US 07.01.01](#use-case-21) Add  patients  
+[Use Case 22: US 07.01.01](#use-case-22) Browse patients problems  
+[Use Case 23: US 07.01.03 and US 02.07.01](#use-case-23) Add Comment to problems  
+[Use Case 24: US 08.01.01](#use-case-24) Offline working  
+[Use Case 25: US 09.01.01](#use-case-25) Optionally attach photographs to a record  
+[Use Case 26: US 09.01.02](#use-case-26) Maximum number of photographs attached to a record  
+[Use Case 27: US 09.02.01](#use-case-27) View attached photograph for a record  
+[Use Case 28: US 09.03.01](#use-case-28) Maximum size of photograph  
+[Use Case 29: US 10.01.01](#use-case-29) Specify a geolocation  
+[Use Case 30: US 10.02.01](#use-case-30) View geolocation  
+[Use Case 31: US 10.03.01](#use-case-31) Geolocations map  
+[Use Case 32: US 11.01.01](#use-case-32) Upload front and back body location photos  
+[Use Case 33: US 11.02.01](#use-case-33) TODO   
+[Use Case 34: US 11.03.01](#use-case-34) More body location pictures   
+[Use Case 35: US 11.04.01](#use-case-35) Body location indicator points   
 
  
  
@@ -54,6 +53,7 @@
 | Exception Flow | 2.3.1 User selects “Yes” when any of the title, date, or description fields are empty or invalid <br /> 2.3.2 System displays error  message <br /> 2.3.3 Return to step 2 <br /> 3.1 Any of the title, date, or description fields are empty or invalid <br /> 3.2 System displays error message <br /> 3.3 Return to step 2|
 | Related | [Use Case 2](#use-case-2), [Use Case 3](#use-case-3) |
  
+
  
 <h4 id="use-case-2">
  
@@ -71,6 +71,7 @@
 | Exception Flow | |
 | Related | [Use Case 1](#use-case-1)|
  
+
  
 <h4 id="use-case-3">
  
@@ -88,6 +89,7 @@
 | Exception Flow | |
 | Related | [Use Case 1](#use-case-1)|
  
+
  
 <h4 id="use-case-4">
  
@@ -106,6 +108,7 @@
 | Related | [Use Case 1](#use-case-1)|
  
  
+
 <h4 id="use-case-5">
  
 | Type          | Description   | 
@@ -333,7 +336,7 @@
 |  Basic Flow |  1. User presses “User Setting” button. <br /> 2. System takes user to user settings screen <br /> 3. System prompts User for email and phone number. <br /> 4. User enters new email, and new phone number<br /> 5. User presses  “Save” button. <br /> 6.System updates database and returns to the patient’s Home page. |
 |  Alternative Flow  |    |
 |  Exception Flow  |  3.1 User input is illegal. <br /> 3.2 System prompts user for input email and phone number again. <br />  3.3 System returns to Step 2. <br /> 4.1 Any of the email or phone number fields are empty. <br /> 4.2 System prompts user to fill request field. <br /> 4.3 System returns to Step 2. |
-|  Includes  |    |
+|  Related  |    |
  
  
  
@@ -351,7 +354,7 @@
 |  Basic Flow |  1. User clicks view users button in home screen <br /> 2. User is shown a list of users in the system <br /> 3. User selects any username displayed <br /> 4. Dialog box opens showing users contact information  |
 |  Alternative Flow  |  |
 |  Exception Flow  |  |
-|  Includes  |  |
+|  Related  |  |
  
  
  
@@ -369,11 +372,11 @@
 |  Basic Flow |  1. User presses the “Search” button in the Home page<br /> 2. System prompts user for keywords and search type. <br />3. User input a set of keywords in the search box and search type is selected “Keyword”, “Geo-Loc”, or “Body-Loc”. <br /> 4. User presses the “Search” button in the search page <br /> 5. System filtrates all problems or records that contain the keywords and show results to the user in a list.<br />6. User presses “Back” button and starts a new search. |
 |  Alternative Flow  |    |
 |  Exception Flow  |  5.1 No match results are found.<br /> 5.2 System displays "no matches found" message. <br /> 5.3 System returns to Step 2.  |
-|  Includes  |  |
+|  Related  |  |
  
  
  
-<h4 id="use-case-21">
+<h4 id="use-case-20">
  
 |   Type    |  Description   |
 | -------- | -------- |
@@ -387,11 +390,11 @@
 |  Basic Flow |  1. User presses the “View Patients” button in Home page. <br /> 2. System shows a list of patients.  |
 |  Alternative Flow  |    |
 |  Exception Flow  |  2.1 No patient assigned to user. 2.2 System displays "no patients found" message. <br /> 2.3 System returns to Home page.   |
-|  Includes  |  [Use Case 23](#use-case-23) |
+|  Related  |  [Use Case 22](#use-case-22) |
  
  
  
-<h4 id="use-case-22">
+<h4 id="use-case-21">
  
 |   Type    |  Description   |
 | -------- | -------- |
@@ -405,11 +408,11 @@
 |  Basic Flow |  1. User presses the “Add Patients” button in the Home page. <br /> 2. System prompts user for a patientID. <br /> 3. User inputs the new patient’s patientID. <br /> 3. User presses the “Add” button in Add page and system back to the Home page.  |
 |  Alternative Flow  |    |
 |  Exception Flow  |  3.1 The entered invalid patientID. <br /> 3.2 System displays "The Id is invalid" message. <br /> 3.3 System returns to Step 2.  |
-|  Includes  |   |
+|  Related  |   |
  
  
  
-<h4 id="use-case-23">
+<h4 id="use-case-22">
  
 |   Type    |  Description   |
 | -------- | -------- |
@@ -423,11 +426,11 @@
 |  Basic Flow |  1. User selects a certain patient in patients list page. <br /> 2. System shows the title, date, and number of records of the selected patient’s problems.  |
 |  Alternative Flow  |   |
 |  Exception Flow  |  2.1 The selected patient has no problem uploaded. <br /> 2.2 System displays "No problems and records found" message. <br /> 2.3 System returns to patients list page.  |
-|  Includes  |  [Use Case 21](#use-case-21)  |
+|  Related  |  [Use Case 20](#use-case-20)  |
  
  
  
-<h4 id="use-case-24">
+<h4 id="use-case-23">
  
 |   Type    |  Description   |
 | -------- | -------- |
@@ -441,11 +444,11 @@
 | Basic flow |  1. User presses “Add comment” button. <br /> 2. System prompts user for title and comment. <br /> 3. User enters a title of max 30 characters and a comment. <br /> 4. User presses “Save” button and system back to the problem details page.  |
 |  Alternative Flow  |     |
 |  Exception Flow  | 4.1 Any of the fields are empty. <br /> 4.2 System prompts user to fill request field. <br /> 4.3 System returns to Step 2.  |
-|  Includes  |  [Use Case 8](#use-case-8) |
+|  Related  |  [Use Case 8](#use-case-8) |
  
  
  
-<h4 id="use-case-25">
+<h4 id="use-case-24">
  
 |   Type    |  Description   |
 | -------- | -------- |
@@ -459,11 +462,11 @@
 |  Basic Flow |  1. System prompts user that the network is offline. <br /> 2. User adds or edits problems and records offline. 3. System saves new data locally. <br /> 4. Once connected to the Internet, system updates database.  |
 |  Alternative Flow  |  |
 |  Exception Flow  |  2.1 User logged out as a patient when offline. <br /> 2.2 System saves changes locally. <br /> 2.3 User logs in with same user ID that they were logged in with previously. <br /> 2.4 Systen uploads local changes to database. <br /> 2.2.1. User logs in with a different user ID than they previously used. <br /> 2.2.2 System warns user that their local changes will be overwritten. <br /> 2.2.3 User confirms "okay". <br /> 2.2.4 System overwrites local changes with the data for the new user ID|
-|  Includes  |  Use Case 1, Use Case 5, Use Case 7, Use Case 9, Use Case 10, US 02.05.01, US 02.06.01, US 02.07.01, US 02.08.01  |
+|  Related  |  [Use Case 1](#use-case-1),  [Use Case 5](#use-case-5), [Use Case 7](#use-case-7),  [Use Case 9](#use-case-9), [Use Case 10](#use-case-10),  [Use Case 11](#use-case-11), [Use Case 12](#use-case-12),  [Use Case 13](#use-case-13), [Use Case 14](#use-case-14) |
 
 
 
-<h4 id="use-case-26">
+<h4 id="use-case-25">
  
 | Type          | Description   | 
 | ------------- |-------------|
@@ -481,7 +484,7 @@
 
 
 
-<h4 id="use-case-27">
+<h4 id="use-case-26">
  
 | Type          | Description   | 
 | ------------- |-------------|
@@ -495,11 +498,11 @@
 | Basic flow | 1. Patient selects “plus photograph” button from record screen <br /> 2. System opens a toast message that will inform the patient that the maximum number of photographs is 10|
 | Alternative flow | |
 | Exception Flow | |
-| Related | [Use Case 7](#use-case-7), [Use Case 30](#use-case-30)|
+| Related | [Use Case 7](#use-case-7), [Use Case 25](#use-case-25)|
 
 
 
-<h4 id="use-case-28">
+<h4 id="use-case-27">
  
 | Type          | Description  | 
 | ------------- |-------------|
@@ -517,7 +520,7 @@
 
 
 
-<h4 id="use-case-29">
+<h4 id="use-case-28">
 
 | Type          | Description   | 
 | ------------- |-------------|
@@ -531,11 +534,11 @@
 | Basic flow | 1. Patient selects “plus photograph” button from record screen <br /> 2. Patient selects "upload" button <br /> 3. System shows photographs that are available to upload <br /> 4. Patient selects a photo to upload that is larger than 65536 bytes. <br /> System opens a toast, telling the patient that the photograph is oversized and returns to step 2.|
 | Alternative flow | |
 | Exception Flow | |
-| Related | [Use Case 7](#use-case-7), [Use Case 30](#use-case-30)|
+| Related | [Use Case 7](#use-case-7), [Use Case 25](#use-case-25)|
 
 
 
-<h4 id="use-case-30">
+<h4 id="use-case-29">
  
 | Type          | Description   | 
 | ------------- |-------------|
@@ -553,7 +556,7 @@
 
 
 
-<h4 id="use-case-31">
+<h4 id="use-case-30">
  
 | Type          | Description   | 
 | ------------- |-------------|
@@ -567,11 +570,11 @@
 | Basic flow | 1.1 Patient selects “geolocation” button from record screen <br /> 1.2 System shows a geo location saved before for the record. <br /> 2.1 The care provider selects “view geolocation” button from record screen.<br /> 2.2 System shows a geo location saved before for the record. |
 | Alternative flow | |
 | Exception Flow | 1.1.2 System opens a toast message which tells user that no geolocation is saved.|
-| Related | [Use Case 34](#use-case-34) |
+| Related |  |
  
  
 
-<h4 id="use-case-32">
+<h4 id="use-case-31">
  
 | Type          | Description   | 
 | ------------- |-------------|
@@ -585,12 +588,12 @@
 | Basic flow | 1.1 Patient selects “show map” button from menu screen <br /> 1.2 System shows a map has all geolocation saved of all records. <br /> 1.3 Patient selects “back” button <br /> 2.1 The care provider selects “view map” button from menu screen.<br /> 2.2 System shows a list of the care provider's patients. <br /> 2.3 Care provider selects a patient from the list. <br /> 2.4 System shows a map that has all geolocation saved of all records of the patient. |
 | Alternative flow | |
 | Exception Flow | 1.1.1 There is no record bounds to the problem. <br />1.1.2 There is no geolocation specified of any records. <br /> 1.1.3 System opens a toast message which tells the user that there is no geolocation available <br /> 2.1.1 There is no record bounds to the problem. <br /> 2.1.2 There is no geolocation specified of any records. 2.1.3 System opens a toast message which tells the user that there is no geolocation available |
-| Related | [Use Case 34](#use-case-34), [Use Case 1](#use-case-1) |
+| Related |  [Use Case 1](#use-case-1) |
 
 
 
 
-<h4 id="use-case-33">
+<h4 id="use-case-32">
  
 | Type          | Description   | 
 | ------------- |-------------|
@@ -604,13 +607,13 @@
 | Basic flow | 1. Patient selects “body location” button from edit record screen <br /> 2. System opens a screen with a drop down list of body parts. <br /> 3. Patient select “add body photo” button. <br /> 4. The system prompts the patient to enter the name of the body part they are photographing <br /> 5. Patient enters a body part <br /> 6. System asks user to take photo or upload exisiting photo <br /> 7. Patient selects take photo. <br /> 8. System goes to photo taking screen <br /> 9. Patient takes a photo. <br /> 10. System propmts patient to save photo or take another photo. <br /> 11. Patient saves the photo. <br /> 12. System saves photo. |
 | Alternative flow | 6.1 Patient selects upload photo. <br /> 6.2 System shows user a list of photos that are available to be uploaded. <br /> 6.3 User selects a photo to upload. <br /> 6.4 System saves this photo as a body location photo.|
 | Exception Flow |  |
-| Related | [Use Case 1](#use-case-1), [Use Case 34](#use-case-34) |
+| Related | [Use Case 1](#use-case-1), [Use Case 33](#use-case-33) |
  
  
  
  
  
-<h4 id="use-case-34">
+<h4 id="use-case-33">
  
 | Type          | Description   | 
 | ------------- |-------------|
@@ -623,12 +626,12 @@
 | Postcondition | A new body location is saved to a record. |
 | Basic flow | 1. User selects "add body location" in edit/add record screen. <br /> 2. System goes to choose body part screen. A drop down list of body parts and an add body photo button will appear here. <br /> 3. User selects a body part from drop down list. <br /> 4. System shows the chosen body part in the add point location screen. <br /> 5. User selects "add pin" button. <br /> 6. System prompts user to select a point on the picture to mark. <br /> 7. User seelcts a point on the photo. <br /> 8. System shows point location on photo. <br /> 9. User selects save button <br /> 10. System saves body location to record.|
 | Exception Flow | |
-| Related | [Use Case 33](#use-case-33)|
+| Related | [Use Case 32](#use-case-32)|
  
  
  
  
-<h4 id="use-case-35">
+<h4 id="use-case-34">
  
 | Type          | Description   | 
 | ------------- |-------------|
@@ -642,14 +645,14 @@
 | Basic flow | 1. Patient saves a body location photo <br /> 2. System saves the body location to the record alongside the previously added body location. |
 | Alternative flow ||
 | Exception Flow | |
-| Related | [Use Case 34](#use-case-34), [Use Case 33](#use-case-33) |
+| Related | [Use Case 33](#use-case-33), [Use Case 32](#use-case-32) |
  
  
  
  
 
  
-<h4 id="use-case-36">
+<h4 id="use-case-35">
  
 | Type          | Description   | 
 | ------------- |-------------|
@@ -660,11 +663,8 @@
 | Trigger | When patient selects a body part in view record screen. |
 | Precondition | At least one problem exists. Patient is viewing a record. |
 | Postcondition | One or more point indicator of body part has shown |
-| Basic flow | 1. Patient choose a body part from record screen <br /> 2. The system shows patient a body location picture with a point indicator of chosen body part.|
+| Basic flow | 1. Patient choose a body part from record screen <br /> 2. The system shows patient a body location picture with a point indicator of the chosen body part.|
 | Alternative flow | |
 | Exception Flow | |
 | Related | [Use Case 1](#use-case-1), [Use Case 34](#use-case-34) |
  
- 
-
-
