@@ -30,7 +30,7 @@
 [Use Case 30: US 10.02.01](#use-case-30) View geolocation  
 [Use Case 31: US 10.03.01](#use-case-31) Geolocations map  
 [Use Case 32: US 11.01.01](#use-case-32) Upload front and back body location photos  
-[Use Case 33: US 11.02.01](#use-case-33) Add point location to body photo and save as body location 
+[Use Case 33: US 11.02.01](#use-case-33) Add point location to body photo and save as body location   
 [Use Case 34: US 11.03.01](#use-case-34) More body location pictures   
 [Use Case 35: US 11.04.01](#use-case-35) Body location indicator points   
 
