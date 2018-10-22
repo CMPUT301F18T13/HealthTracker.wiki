@@ -24,8 +24,8 @@ Testing
   A patient may add a record, consisting of several pieces of information, to a documented problem. A patient record 
   can consist of a:
    * Photo - Taken by the patient, an image of a skin issue. Records are limited to having a max of 10 photos and each photo must be under 65536 bytes in size.
-   * Geographic Location - Entered by the patient as a geographic location denoted in address form.
-   * Body Location - Selected by the patient from a drop down list of possible body locations.
+   * Geographic Location - Created by the patient by dragging a pin onto a GPS map.
+   * Body Location - A reference to a body photo (uploaded by the patient) and a point location on that photo.
    * Comment - A description for the record entered by the patient.
    * Title - Entered by the user to provide record with a title.
    * Timestamp - Entered by the user denoting the time the record may have been recorded or issue first noticed.
@@ -49,9 +49,9 @@ Testing
 
 **Body Map:**
 
- A visual display of a simple human body diagram with Patient health entries mapped to specific bodily locations. 
- Patient's can view the map of their body as well as click on certain body sections to record that body locations. Care 
- providers may only view a patients body map.
+ A photograph of a Patient's body part with health records mapped to specific point locations on the photograph. 
+ Patient's can upload photogtaphs of different parts of their body then click on a point on the photograph to record that body location as a part of a record. Care 
+ providers may only view a patient's saved body locations in the patient's records.
 
 **Geographic Map:**
 
