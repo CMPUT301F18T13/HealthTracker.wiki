@@ -30,7 +30,7 @@
 [Use Case 30: US 10.02.01](#use-case-30) View geolocation  
 [Use Case 31: US 10.03.01](#use-case-31) Geolocations map  
 [Use Case 32: US 11.01.01](#use-case-32) Upload front and back body location photos  
-[Use Case 33: US 11.02.01](#use-case-33) Add point location to body photo and save as body location 
+[Use Case 33: US 11.02.01](#use-case-33) Add point location to body photo and save as body location   
 [Use Case 34: US 11.03.01](#use-case-34) More body location pictures   
 [Use Case 35: US 11.04.01](#use-case-35) Body location indicator points   
 
@@ -117,12 +117,12 @@
 | Name |Edit Problem |
 | Participating Actors | Patient |
 | Goal | Patient can edit the details of any of their problems. |
-| Trigger |Patient selects a problem in the problem listview then selects the “edit” option. |
+| Trigger |Patient selects "edit" button from problem view screen. |
 | Precondition | Logged in as a patient. At least one problem is stored. |
 | Postcondition | Any number of details (i.e. title, date or records) of a problem have been changed. |
-| Basic flow |  1. Patient adds any number of problems <br /> 2. Patient selects “View Problems” button <br /> 3. System shows the user a list of their problems <br /> 4. Patient selects any problem from the problem list <br /> 5. System shows a dialog box which asks the patient “What would you like to do?”. Patient is given the options “edit”, “delete”, and “cancel” <br /> 5. Patient selects “edit” option <br /> 6. System takes patient to edit problem screen <br /> 7. Patient makes changes to details in new activity <br /> 8. Patient selects “save” button <br /> 9. System saves the problem with the new changes and the app returns to problem list screen  |
-| Alternative flow | 4.1 Patient selects “cancel” option <br /> 4.2 System closes the dialog box <br /> 6.1. Patient selects “Problem List” button or android back button without selecting “save” <br /> 6.2 System opens a dialog box which asks the patient “Save changes to this problem?” and gives the options “Yes” and “No” <br /> 6.3 Patient selects "Yes" or "No" <br /> 6.4 System returns to problem list, with the problem unchanged if the patient selected “No” or with the updated problem if the patient selected “Yes”|
-| Exception Flow |6.3.1 Patient selects “Yes” when any of the title, date, or description fields are empty or invalid <br /> 6.3.2 System displays error  message <br /> 6.3.3 Return to step 6 <br /> 7.1 Any of the title, date, or description fields are empty or invalid <br /> 7.2 System displays error  message <br /> 7.3 Return to step 6|
+| Basic flow |  1. Patient adds any number of problems <br /> 2. Patient selects “View Problems” button <br /> 3. System shows the user a list of their problems <br /> 4. Patient selects any problem from the problem list <br /> 5. System goes to view problem screen where all of the details of this particular problem are shown. An "edit" button will appear on this screen <br /> 5. Patient selects “edit” button <br /> 6. System takes patient to edit problem screen <br /> 7. Patient makes changes to details in new activity <br /> 8. Patient selects “save” button <br /> 9. System saves the problem with the new changes and the app returns to problem list screen  |
+| Alternative flow | 6.1. Patient selects “Problem View” button or android back button without selecting “save” <br /> 6.2 System opens a dialog box which asks the patient “Save changes to this problem?” and gives the options “Yes” and “No” <br /> 6.3 Patient selects "Yes" or "No" <br /> 6.4 System returns to problem view screen, with the problem unchanged if the patient selected “No” or with the updated problem if the patient selected “Yes”|
+| Exception Flow |6.3.1 Patient selects “Yes” when any of the title, date, or description fields are empty or invalid <br /> 6.3.2 System displays error  message <br /> 6.3.3 Return to step 6|
 | Related | [Use Case 1](#use-case-1),  [Use Case 4](#use-case-4)|
  
  
@@ -134,11 +134,11 @@
 | Name |Delete Problem |
 | Participating Actors | Patient |
 | Goal | Patient can delete any of their problems. |
-| Trigger |Patient selects a problem in the problem listview then selects the “delete” option. |
+| Trigger |Patient navigates to the edit screen for a particular problem, then selects the “delete” option. |
 | Precondition | Logged in as a patient. At least one problem is stored. |
-| Postcondition | A selected problem has been permanently deleted. The problem no longer appears in the problem listview. |
-| Basic flow |  1. Patient adds any number of problems <br /> 2. Patient selects “View Problems” button <br /> 3. System shows list of patient's problems <br /> 4. Patient selects any problem from the problem list <br /> 5. System opens a dialog box which asks the patient “What would you like to do?”. Patient is given the options “edit”, “delete”, and “cancel” <br /> 5. Patient selects “delete” option <br /> 6. System deletes problem from database|
-| Alternative flow | 4.1 Patient selects “cancel” option <br /> 4.2 System closes dialog box <br />|
+| Postcondition | A selected problem has been permanently deleted. The problem no longer appears in the problem list. |
+| Basic flow |  1. Patient adds any number of problems <br />2. System adds the problems to the problem list <br /> 3. Patient selects “View Problems” button <br /> 4. System shows list of patient's problems <br /> 5. Patient selects any problem from the problem list <br /> 6. System opens view individual problem screen <br /> 7. Patient selects “edit” button <br /> 8. System opens edit problem screen <br /> 9. Patient selects "delete" button <br /> 10. System permanently deletes the problem|
+| Alternative flow ||
 | Exception Flow ||
 | Related | [Use Case 1](#use-case-1),  [Use Case 4](#use-case-4)|
  
@@ -154,7 +154,7 @@
 | Trigger | When editing or adding a problem the patient selects the “add record” button. |
 | Precondition | Logged in as a patient. At least one problem is stored. Patient is editing or adding a problem.|
 | Postcondition | The selected or newly added problem has a new record. |
-| Basic flow | 1. Patient selects “add record” button <br /> 2. System goes to add/edit record screen <br /> 3. Patient adds 1 or more details to the record <br /> 4. Patient selects “save” button <br /> 5. System saves the record in a database. The new record is associated to the problem. The number of records shown for the problem in the problem listview will update. The new record will appear in the edit problem screen for the problem that is being added or edited.|
+| Basic flow | 1. Patient selects “add record” button <br /> 2. System goes to add/edit record screen <br /> 3. Patient adds 1 or more details to the record <br /> 4. Patient selects “save” button <br /> 5. System saves the record in a database. The new record is associated to the problem. The number of records shown for the problem in the problem list will update. The new record will appear in the edit problem screen for the problem that is being added or edited.|
 | Alternative flow | 2.1. Patient selects “back to problem” button or android back button without selecting “save” <br /> 2.2 System opens a dialog box which asks the patient “Save this record?” and gives the options “Yes” and “No” <br /> 2.3 System returns to the related problem, with no changes present if the patient selected “No” or with the the updated record present if the patient selected “Yes” <br />|
 | Exception Flow |3.1 Patient selects “save” without adding at least 1 detail to the record <br /> 3.2 System opens a toast message which will inform the patient that they must add at least 1 detail before saving the record. No change appears on screen <br /> 2.3.1 Patient selects “Yes” without having added at least 1 detail to the record <br /> 2.3.2 System opens a toast message which will inform the patient that they must add at least 1 detail before saving the record. Dialog box disappears. No further change appears on screen|
 | Related | [Use Case 1](#use-case-1),  [Use Case 5](#use-case-5)|
@@ -168,10 +168,10 @@
 | Name | View Records |
 | Participating Actors | Patient, Care provider |
 | Goal | Patient and care provider can view all of the details of every record associated with a particular problem. |
-| Trigger | Patient or care provider navigates selects a problem from the problems list then when prompted selects “edit”. |
+| Trigger | Patient selects a record from the record list in the view problem screen. |
 | Precondition |The patient or care provider is viewing an individual problem.|
 | Postcondition |The patient or care provider can view all of the record details associated with a particular problem. |
-| Basic flow | 1. System shows a scroll-able list of records on the problem screen <br /> 2. User selects any record from the list <br /> 3. System goes to a record screen which will show the details for that problem|
+| Basic flow | 1. System shows a scroll-able list of records on the problem screen <br /> 2. User selects any record from the list <br /> 3. System goes to a record screen which will show the details for that record|
 | Alternative flow | |
 | Exception Flow ||
 | Related | [Use Case 4](#use-case-4),  [Use Case 5](#use-case-5)|
@@ -668,3 +668,4 @@
 | Exception Flow | |
 | Related | [Use Case 1](#use-case-1), [Use Case 34](#use-case-34) |
  
+
