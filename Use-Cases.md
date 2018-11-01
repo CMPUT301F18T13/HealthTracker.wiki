@@ -224,7 +224,7 @@
 |  Trigger  | When adding or editing a record, the patient selects the “title” and “comment” input box  |
 |  Precondition  | At least one problem exists. Patient is adding or editing a specific record. |
 |  Postcondition  |  The newly added or selected record has a new title and comment |	
-|  Basic Flow | 1. System provides space for the patient to fill in a title and comment. <br /> 2. Patient enters a title in the “title” input box, then enters a comment in the “comment” input box <br /> 3. Patient clicks “ save” button <br /> 4. System notifies the patient that the newly added title and comment is saved  |
+|  Basic Flow | 1. System provides space for the patient to fill in a title and comment. <br /> 2. Patient enters a title in the “title” input box, then enters a comment in the “comment” input box <br /> 3. Patient selects “ save” button <br /> 4. System notifies the patient that the newly added title and comment is saved  |
 |  Alternative Flow  | |
 | Exception | |
 | Related | [Use Case 7](#use-case-7),  [Use Case 8](#use-case-8)|
@@ -241,9 +241,9 @@
 |  Trigger  | When adding or editing a record, the patient selects “add a photo” option  |
 |  Precondition  | At least one problem exists. Patient is adding or editing a specific record. |
 |  Postcondition  |  The newly added or selected record has a new title and comment |	
-|  Basic Flow | 1. System gives user the option to choose a photo <br /> 2. User has two options, one for taking a photo, the other for choosing a photo from the local file/photo album. <br /> 3. If user chose the first option, system would open the camera. If user chose the second option, system would direct user to the album. <br /> 4.User either takes a photo or selects a photo, and then clicks “Upload” button <br /> 5. System saves the picture and brings user back to the record screen. <br /> |
+|  Basic Flow | 1. System gives user the option to choose a photo <br /> 2. User has two options, one for taking a photo, the other for choosing a photo from the local file/photo album. <br /> 3. If user chose the first option, system would open the camera. If user chose the second option, system would direct user to the album. <br /> 4.User either takes a photo or selects a photo, and then selects “Upload” button <br /> 5. System saves the picture and brings user back to the record screen. <br /> |
 |  Alternative Flow  | |
-| Exception | Photo Too Big Exception:<br /> 4. User either takes a photo or selects a photo, and then clicks “upload” button <br /> 4.1 System informs the user that the picture uploaded is too big and is not under 65536 bytes <br /> 4.2 User is allowed to select another picture and goes back to step 1 of the basic flow <br /> Too Many Photos Exception:<br /> 4.1 System informs user the number of photo that can be added to a problem has reached maximum <br /> 4.2 System brings user back to the record screen <br />|
+| Exception | Photo Too Big Exception:<br /> 4. User either takes a photo or selects a photo, and then selects “upload” button <br /> 4.1 System informs the user that the picture uploaded is too big and is not under 65536 bytes <br /> 4.2 User is allowed to select another picture and goes back to step 1 of the basic flow <br /> Too Many Photos Exception:<br /> 4.1 System informs user the number of photo that can be added to a problem has reached maximum <br /> 4.2 System brings user back to the record screen <br />|
 | Related | [Use Case 7](#use-case-7),  [Use Case 8](#use-case-8)|
 
  
@@ -276,8 +276,8 @@
 |  Trigger | User turn notifications on |
 |  Precondition  | At least a problem exists.|
 |  Postcondition  | Notifications are all set for the problem |	
-|  Basic Flow |1. User turn notifications on for a specific problem <br /> 2. System displays a “add notification” button and all other previously added notification time <br /> 3. User clicks “add notification” button <br /> 4. System brings user to a new screen and provides space for user to fill in - start date, time, repeat <br /> 5.User clicks “save” button <br /> 6. System saves the notification preference and displays the timestamp of the next notification <br /> |
-|  Alternative Flow  |User cancels notification: <br />4.1 User selects “home” button or android back button without selecting “save”  <br /> 4.2 System prompts user with a dialog box which asks patient “Save changes to this problem?” and gives the options “Yes” and “No” <br /> 4.3 User selects "Yes" or "No" 4.4 System returns to problem screen, without saving the notification if the patient selected “No” or saves the notification then returns to problem screen if the patient selected “Yes" <br /> User deletes a specific notification time: <br /> 2. System displays a “add notification” button and all other previously added notification time <br />  2.1 User taps a specific notification time <br /> 2.2 System brings user to notification edit screen <br /> 2.3 User clicks the “ Delete” button <br /> 2.4 System brings user back to problem screen and displays the updated notifications <br /> User turns off notification: <br /> 1. User turn notifications off for a specific problem <br /> 2. System hides the “add notification” button and all other previously added notification time|
+|  Basic Flow |1. User turn notifications on for a specific problem <br /> 2. System displays a “add notification” button and all other previously added notification time <br /> 3. User selects “add notification” button <br /> 4. System brings user to a new screen and provides space for user to fill in - start date, time, repeat <br /> 5.User selects “save” button <br /> 6. System saves the notification preference and displays the timestamp of the next notification <br /> |
+|  Alternative Flow  |User cancels notification: <br />4.1 User selects “home” button or android back button without selecting “save”  <br /> 4.2 System prompts user with a dialog box which asks patient “Save changes to this problem?” and gives the options “Yes” and “No” <br /> 4.3 User selects "Yes" or "No" 4.4 System returns to problem screen, without saving the notification if the patient selected “No” or saves the notification then returns to problem screen if the patient selected “Yes" <br /> User deletes a specific notification time: <br /> 2. System displays a “add notification” button and all other previously added notification time <br />  2.1 User taps a specific notification time <br /> 2.2 System brings user to notification edit screen <br /> 2.3 User selects the “ Delete” button <br /> 2.4 System brings user back to problem screen and displays the updated notifications <br /> User turns off notification: <br /> 1. User turn notifications off for a specific problem <br /> 2. System hides the “add notification” button and all other previously added notification time|
 | Exception |  |
 | Related | |
  
@@ -292,7 +292,7 @@
 |  Name  | Slide show the photo records of a problem |
 |  Participation Actors | Patient |
 |  Goal  | A full-size, high-resolution photo is displayed on the screen  |
-|  Trigger  | Click the “photos” button on the top right corner of the edit problem screen |
+|  Trigger  | Select the “photos” button on the top right corner of the edit problem screen |
 |  Precondition  | At least a problem and a photo record exist |
 |  Postcondition  | Photo record is displayed explicitly on the screen |	
 |  Basic Flow |1. System displays a full-size, high-resolution photo on the screen, shadowing all other information <br /> 2. System displays all of the photos in chronological order. <br /> |
@@ -351,7 +351,7 @@
 |  Trigger  |  User presses view users button.  |
 |  Precondition  |  User is logged in and on the home screen.  |
 |  Postcondition  |  User is shown a list of users in a list view and can select any user to view their contact information.  |	
-|  Basic Flow |  1. User clicks view users button in home screen <br /> 2. User is shown a list of users in the system <br /> 3. User selects any username displayed <br /> 4. Dialog box opens showing users contact information  |
+|  Basic Flow |  1. User selects view users button in home screen <br /> 2. User is shown a list of users in the system <br /> 3. User selects any username displayed <br /> 4. Dialog box opens showing users contact information  |
 |  Alternative Flow  |  |
 |  Exception Flow  |  |
 |  Related  |  |
