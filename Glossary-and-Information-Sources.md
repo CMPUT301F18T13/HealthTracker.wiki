@@ -38,9 +38,9 @@ Testing
 
 **Slide Show:**
 
- A slide show displays the users photographic records for a problem in chronological order via the user clicking
- on the screen. This will allow the user to view progressive changes to their medical issues. Patient's can access the
- slide show by clicking a button in the p.
+ A slide show displays the users photographic records for a problem in chronological order via the user interacting with 
+ the screen. This will allow the user to view progressive changes to their medical issues. Patient's can access the
+ slide show by selecting a button in the problem view.
 
 **Notification:**
 
@@ -50,7 +50,7 @@ Testing
 **Body Map:**
 
  A photograph of a Patient's body part with health records mapped to specific point locations on the photograph. 
- Patient's can upload photogtaphs of different parts of their body then click on a point on the photograph to record that body location as a part of a record. Care 
+ Patient's can upload photogtaphs of different parts of their body then select a point on the photograph to record that body location as a part of a record. Care 
  providers may only view a patient's saved body locations in the patient's records.
 
 **Geographic Map:**
@@ -77,15 +77,15 @@ Testing
    **UI Views**
     * Patient Login View: The UI and fields visible to the patient when in the app's login screen
     * Patient Account View: The UI and fields visible when creating a new account or editing the accounts contact info.
-    * Patient Home View: The UI shown in the home screen with several clickable buttons visible which launch activities.
+    * Patient Home View: The UI shown in the home screen with several selectable buttons visible which launch activities.
     * Patient Add Problem View: The UI and fields shown the patient upon creating a new problem.
     * Patient Problem List View: A listview of the patient's documented problems.
     * Patient Edit Problem View: The UI and fields visible to the patient when editing a problems details.
     * Patient Problem View: The view showing a problems details.
     * Patient Add Record View: The UI and fields shown the patient upon creating a new record.
     * Patient Record View: The UI and fields shown to the patient when viewing a problem's records.
-    * Patient Slideshow View: A view showing a record's photos in a clickable slideshow format.
-    * Patient Body Map View: A view of a clickable body diagram for adding body location records.
+    * Patient Slideshow View: A view showing a record's photos in a selectable slideshow format.
+    * Patient Body Map View: A view of a selectable body diagram for adding body location records.
     * Patient Notification View: The UI shown when adding or editing a problem's notification settings.
     * User Contact Info List View: A listview showing user ID's and their contact info.
     * User Photo View: A view showing a user choosen photo attached to a record.
@@ -115,7 +115,7 @@ Testing
   * **Care Provider View**: The app actions and UI associated with the Care Provider user state.
 
     **UI Views**
-    * Care Provider Home View: The UI shown in the home screen with several clickable buttons visible which launch 
+    * Care Provider Home View: The UI shown in the home screen with several selectable buttons visible which launch 
                                activities.
     * Care Provider Problem List View: A listview of the Care Provider's patient's documented problems to browse.
     * Care Provider Problem View: The view showing a patient's problem's details.
@@ -132,13 +132,13 @@ Testing
 
  
     **Care Provider Actions**
-    * View Problem Records: Care provider clicks on item in the "Care Provider Problem View" that shows a problems records in the "Care Provider Record View".
+    * View Problem Records: Care provider selects item in the "Care Provider Problem View" that shows a problems records in the "Care Provider Record View".
     * Add New Comment: Button click in the "Care Provider Problem View" that allows a care provider to add a comment record to a patient's problem.
     * Search: Button click in the "Care Provider Home view" that brings user to "User Search View" where they can enter keywords to search and choose the search category. Upon completing their query users are shown the "User Search List View".
     * View Patients: Button click in the "Care Provider Home view" that shows the Care giver a list view of their assigned patients in "Care Provider Patients View".
     * Add Patient: Button click in the "Care Provider Home view" that adds a patient to the Care giver's assigned patients.
     * View Patients Problems: Button click in the "Care Provider Home view" that shows the "Care Provider Problem List View" containing the all the patient's, assigned to the Care Provider, documented problems in a list view format.
-    * View Geo Location: User clicks on item in the "Care Provider Problem View" that shows the patient the "User Geo Location View"
+    * View Geo Location: User selects item in the "Care Provider Problem View" that shows the patient the "User Geo Location View"
     * Edit Contact Info: Button click in "Patient Home view" that brings the patient to the "User Settings view" where they can logout and edit their contact information.
     * Logout: Button click in the "User Settings view" which will log the user out of their account and bring them to the "Login view"
 
@@ -148,7 +148,7 @@ Testing
 ### **Wow Factor**
  * Password Protection: Patients and caregivers will have a password associated with their user ID that must be entered to log in. This is necessary to protect patients' confidential medical information.
  * User's are able to logout of their account from the user settings screen.
- * Patients can click on links to external resources within the medical resources screen that will bring them to trusted websites where they can search for medical issues associated with their symptoms.
+ * Patients can select links to external resources within the medical resources screen that will bring them to trusted websites where they can search for medical issues associated with their symptoms.
 
 
 
