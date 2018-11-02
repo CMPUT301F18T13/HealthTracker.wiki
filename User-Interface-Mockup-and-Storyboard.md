@@ -12,7 +12,7 @@ Due to the size of the storyboard it is difficult to view the entire png without
 
 [View Fine Pictures of separate story board parts](https://github.com/CMPUT301F18T13/HealthTracker/tree/master/images/StoryBoard%20Fine%20Images)
 
-[Storyboard in PDF form](https://github.com/CMPUT301F18T13/HealthTracker/blob/master/images/Storyboard%20Final.pdf)
+[Storyboard in PDF form](https://github.com/CMPUT301F18T13/HealthTracker/blob/master/images/updated%20storyboard.pdf)
 
 The PDF link works very well in displaying a clear image when downloaded
 
