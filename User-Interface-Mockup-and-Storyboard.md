@@ -15,3 +15,5 @@ Due to the size of the storyboard it is difficult to view the entire png without
 [Storyboard in PDF form](https://github.com/CMPUT301F18T13/HealthTracker/blob/master/images/Storyboard%20Final.pdf)
 
 The PDF link works very well in displaying a clear image when downloaded
+
+![](https://github.com/CMPUT301F18T13/HealthTracker/blob/master/images/updated%20storyboard.png)
