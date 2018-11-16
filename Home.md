@@ -29,7 +29,9 @@ Project Part 3
 
 Project Part 4
 
-* 
+* [Reuse Statement](https://github.com/CMPUT301F18T13/HealthTracker/wiki/Reuse-Statement)
+* Addressed feedback on testing a false geo-location and re-working test cases to fit user stories flow
+
 
 
 
