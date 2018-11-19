@@ -19,7 +19,7 @@
 [Use Case 19: US 04.01.01 and US 04.02.01 and US 04.02.01](#use-case-19) Search by Keywords and Show Results  
 [Use Case 20: US 06.01.01](#use-case-20) View the list of patients  
 [Use Case 21: US 07.01.01](#use-case-21) Add  patients  
-[Use Case 22: US 07.01.01](#use-case-22) Browse patients problems  
+[Use Case 22: US 07.01.02](#use-case-22) Browse patients problems  
 [Use Case 23: US 07.01.03 and US 02.07.01](#use-case-23) Add Comment to problems  
 [Use Case 24: US 08.01.01](#use-case-24) Offline working  
 [Use Case 25: US 09.01.01](#use-case-25) Optionally attach photographs to a record  
