@@ -30,7 +30,7 @@ Project Part 3
 Project Part 4
 
 * [Reuse Statement](https://github.com/CMPUT301F18T13/HealthTracker/wiki/Reuse-Statement)
-* Addressed feedback on testing a false geo-location and re-working test cases to fit user stories flow
+* Feedback regarding the incorrect geo location test will be addressed when geo location features are implemented
 * [Updated Release Planning](https://github.com/CMPUT301F18T13/HealthTracker/blob/master/images/updated%20release%20planP4.png)
 * [Java Docs](www.google.com)
 
