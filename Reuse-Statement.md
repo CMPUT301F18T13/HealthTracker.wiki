@@ -9,7 +9,8 @@ Referencing Utilized Code From Other Authors/Sources
 | 3. Slide Show Knowledge <br/> url: https://www.youtube.com/watch?v=SX8l9vv-N_4 <br/> Author: EDMT Dev <br/> posted: Jul 13, 2016 <br/> viewed: Oct 20, 2018 |
 | 4. Testing Internet Connection <br/> url: https://stackoverflow.com/questions/5474089/how-to-check-currently-internet-connection-is-available-or-not-in-android <br/> Author: binnyb, user:416412 <br/> posted: Mar 29, 2011 <br/> viewed: Nov 16,2018 |
 | 5. Text Linakage <br/> url: https://stackoverflow.com/questions/2734270/how-do-i-make-links-in-a-textview-clickable <br/> Author: Bebin T.N, user:1485235 <br/> posted: Jun 18, 2013 <br/> viewed: Nov 03, 2018 |
-| 6. General Project Ideas  <br/> url: https://github.com/CMPUT301W18T17/TheProfessionals <br/> Author: CMPUT301W18T17 <br/> posted: Apr 9, 2018 <br/> viewed: Oct 13, 2018 |
+| 6. General Project Ideas  <br/> url: https://github.com/CMPUT301W18T17/TheProfessionals <br/> 
+Apache: https://github.com/CMPUT301W18T17/TheProfessionals/blob/master/LICENSE <br/> Author: CMPUT301W18T17 <br/> posted: Apr 9, 2018 <br/> viewed: Oct 13, 2018 |
 | 7. Google Geo-Maps Test Implementation 1 <br/> url: https://www.viralandroid.com/2016/04/google-maps-android-api-getting-started-tutorial.html <br/> posted: Apr 24, 2016 <br/> viewed: Oct 23, 2018 |
 | 8. Google Geo-Maps Test Implementation 2 <br/> url: https://www.viralandroid.com/2016/04/get-current-location-google-maps-android-api-tutorial.html <br/> posted: Apr 24, 2016 <br/> viewed: Oct 23, 2018 |
 | 9. Google Geo-Maps Test Implementation 3 <br/> url: https://www.viralandroid.com/2016/04/google-maps-android-api-adding-search-bar-part-3.html <br/> posted: Apr 25, 2016 <br/> viewed: Oct 23, 2018 |
