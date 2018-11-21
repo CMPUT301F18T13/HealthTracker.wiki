@@ -749,5 +749,113 @@
 | Alternative flow | |
 | Exception Flow | |
 | Related | [Use Case 1](#use-case-1), [Use Case 38](#use-case-38) |
+
+
+
+<h4 id="use-case-40">
+ 
+|   Type   |   Description   |
+| -------- | -------- |
+|  ID  |  US 11.05.01  |
+|  Name  |  Choose available body location for photo  |
+|  Participation Actors|  Patient  |
+|  Goal  |     |
+|  Trigger  |    |
+|  Precondition  |    |
+|  Postcondition  |   |	
+|  Basic Flow |   |
+|  Alternative Flow  |  |
+|  Exception Flow  |  |
+|  Related  |  |
+
+
+
+<h4 id="use-case-41">
+ 
+|   Type   |   Description   |
+| -------- | -------- |
+|  ID  |  US 11.06.01  |
+|  Name  |  Add body location photo  |
+|  Participation Actors|  Patient  |
+|  Goal  |     |
+|  Trigger  |    |
+|  Precondition  |    |
+|  Postcondition  |   |	
+|  Basic Flow |   |
+|  Alternative Flow  |  |
+|  Exception Flow  |  |
+|  Related  |  |
+
+
+
+<h4 id="use-case-42">
+ 
+|   Type   |   Description   |
+| -------- | -------- |
+|  ID  |  US 11.07.01  |
+|  Name  |  Remove body location photo  |
+|  Participation Actors|  Patient  |
+|  Goal  |     |
+|  Trigger  |    |
+|  Precondition  |    |
+|  Postcondition  |   |	
+|  Basic Flow |   |
+|  Alternative Flow  |  |
+|  Exception Flow  |  |
+|  Related  |  |
+
+
+
+<h4 id="use-case-43">
+ 
+|   Type   |   Description   |
+| -------- | -------- |
+|  ID  |  US 11.08.01  |
+|  Name  |  Label body location photo  |
+|  Participation Actors|  Patient  |
+|  Goal  |     |
+|  Trigger  |    |
+|  Precondition  |    |
+|  Postcondition  |   |	
+|  Basic Flow |   |
+|  Alternative Flow  |  |
+|  Exception Flow  |  |
+|  Related  |  |
+
+
+
+<h4 id="use-case-44">
+ 
+|   Type   |   Description   |
+| -------- | -------- |
+|  ID  |  US 11.09.01  |
+|  Name  |  Store body-location photos locally  |
+|  Participation Actors|  Patient  |
+|  Goal  |     |
+|  Trigger  |    |
+|  Precondition  |    |
+|  Postcondition  |   |	
+|  Basic Flow |   |
+|  Alternative Flow  |  |
+|  Exception Flow  |  |
+|  Related  |  |
+
+
+
+<h4 id="use-case-45">
+ 
+|   Type   |   Description   |
+| -------- | -------- |
+|  ID  |  US 12.01.01  |
+|  Name  |  Restrict app online usage to Free/Libre Open Source Software  |
+|  Participation Actors|  Patient or care provider  |
+|  Goal  |     |
+|  Trigger  |    |
+|  Precondition  |    |
+|  Postcondition  |   |	
+|  Basic Flow |   |
+|  Alternative Flow  |  |
+|  Exception Flow  |  |
+|  Related  |  |
  
 
