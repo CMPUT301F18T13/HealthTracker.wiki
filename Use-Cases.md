@@ -16,23 +16,27 @@
 [Use Case 16: US 03.01.01 & 03.01.02 & 03.01.03](#use-case-16) Add a Body Location to a Record  
 [Use Case 17: US 03.02.01](#use-case-17) Edit the contact information  
 [Use Case 18: US 03.03.01](#use-case-18) Retrieve and view contact information  
-[Use Case 19: US 04.01.01 and US 04.02.01 and US 04.02.01](#use-case-19) Search by Keywords and Show Results  
-[Use Case 20: US 06.01.01](#use-case-20) View the list of patients  
-[Use Case 21: US 07.01.01](#use-case-21) Add  patients  
-[Use Case 22: US 07.01.02](#use-case-22) Browse patients problems  
-[Use Case 23: US 07.01.03 and US 02.07.01](#use-case-23) Add Comment to problems  
-[Use Case 24: US 08.01.01](#use-case-24) Offline working  
-[Use Case 25: US 09.01.01](#use-case-25) Optionally attach photographs to a record  
-[Use Case 26: US 09.01.02](#use-case-26) Maximum number of photographs attached to a record  
-[Use Case 27: US 09.02.01](#use-case-27) View attached photograph for a record  
-[Use Case 28: US 09.03.01](#use-case-28) Maximum size of photograph  
-[Use Case 29: US 10.01.01](#use-case-29) Specify a geolocation  
-[Use Case 30: US 10.02.01](#use-case-30) View geolocation  
-[Use Case 31: US 10.03.01](#use-case-31) Geolocations map  
-[Use Case 32: US 11.01.01](#use-case-32) Upload front and back body location photos  
-[Use Case 33: US 11.02.01](#use-case-33) Add point location to body photo and save as body location   
-[Use Case 34: US 11.03.01](#use-case-34) More body location pictures   
-[Use Case 35: US 11.04.01](#use-case-35) Body location indicator points   
+[Use Case 19: US 03.04.01](#use-case-19) Deny password usage
+[Use Case 20: US 03.05.01](#use-case-20) Multi-device profile usage
+[Use Case 21: US 03.06.01](#use-case-21) Share profile code with CareProvider
+[Use Case 22: US 03.07.01](#use-case-22) Share profile code with myself
+[Use Case 23: US 04.01.01 and US 04.02.01 and US 04.02.01](#use-case-23) Search by Keywords and Show Results  
+[Use Case 24: US 06.01.01](#use-case-24) View the list of patients  
+[Use Case 25: US 07.01.01](#use-case-25) Add  patients  
+[Use Case 26: US 07.01.02](#use-case-26) Browse patients problems  
+[Use Case 27: US 07.01.03 and US 02.07.01](#use-case-27) Add Comment to problems  
+[Use Case 28: US 08.01.01](#use-case-28) Offline working  
+[Use Case 29: US 09.01.01](#use-case-29) Optionally attach photographs to a record  
+[Use Case 30: US 09.01.02](#use-case-30) Maximum number of photographs attached to a record  
+[Use Case 31: US 09.02.01](#use-case-31) View attached photograph for a record  
+[Use Case 32: US 09.03.01](#use-case-32) Maximum size of photograph  
+[Use Case 33: US 10.01.01](#use-case-33) Specify a geolocation  
+[Use Case 34: US 10.02.01](#use-case-34) View geolocation  
+[Use Case 35: US 10.03.01](#use-case-35) Geolocations map  
+[Use Case 36: US 11.01.01](#use-case-36) Upload front and back body location photos  
+[Use Case 37: US 11.02.01](#use-case-37) Add point location to body photo and save as body location   
+[Use Case 38: US 11.03.01](#use-case-38) More body location pictures   
+[Use Case 39: US 11.04.01](#use-case-39) Body location indicator points   
 
  
  
