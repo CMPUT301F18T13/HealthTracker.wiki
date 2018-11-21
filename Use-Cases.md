@@ -366,6 +366,77 @@
 |  Alternative Flow  |  |
 |  Exception Flow  |  |
 |  Related  |  |
+
+
+
+<h4 id="use-case-19">
+ 
+|   Type   |   Description   |
+| -------- | -------- |
+|  ID  |  US 03.04.01  |
+|  Name  |  Deny password usage  |
+|  Participation Actors|  Patient or care provider  |
+|  Goal  |     |
+|  Trigger  |    |
+|  Precondition  |    |
+|  Postcondition  |   |	
+|  Basic Flow |   |
+|  Alternative Flow  |  |
+|  Exception Flow  |  |
+|  Related  |  |
+
+
+
+<h4 id="use-case-20">
+ 
+|   Type   |   Description   |
+| -------- | -------- |
+|  ID  |  US 03.05.01  |
+|  Name  |  Multi-device profile usage  |
+|  Participation Actors|  Patient or care provider  |
+|  Goal  |     |
+|  Trigger  |    |
+|  Precondition  |    |
+|  Postcondition  |   |	
+|  Basic Flow |   |
+|  Alternative Flow  |  |
+|  Exception Flow  |  |
+|  Related  |  |
+
+
+
+<h4 id="use-case-21">
+ 
+|   Type   |   Description   |
+| -------- | -------- |
+|  ID  |  US 03.06.01  |
+|  Name  |  Share profile code with CareProvider  |
+|  Participation Actors|  Patient  |
+|  Goal  |     |
+|  Trigger  |    |
+|  Precondition  |    |
+|  Postcondition  |   |	
+|  Basic Flow |   |
+|  Alternative Flow  |  |
+|  Exception Flow  |  |
+|  Related  |  |
+
+
+<h4 id="use-case-22">
+ 
+|   Type   |   Description   |
+| -------- | -------- |
+|  ID  |  US 03.07.01  |
+|  Name  |  Share profile code with myself  |
+|  Participation Actors|  Patient  |
+|  Goal  |     |
+|  Trigger  |    |
+|  Precondition  |    |
+|  Postcondition  |   |	
+|  Basic Flow |   |
+|  Alternative Flow  |  |
+|  Exception Flow  |  |
+|  Related  |  |
  
  
  
