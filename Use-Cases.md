@@ -36,7 +36,14 @@
 [Use Case 36: US 11.01.01](#use-case-36) Upload front and back body location photos  
 [Use Case 37: US 11.02.01](#use-case-37) Add point location to body photo and save as body location   
 [Use Case 38: US 11.03.01](#use-case-38) More body location pictures   
-[Use Case 39: US 11.04.01](#use-case-39) Body location indicator points   
+[Use Case 39: US 11.04.01](#use-case-39) Body location indicator points  
+[Use Case 40: US 11.05.01](#use-case-40) Choose available body location for photo
+[Use Case 41: US 11.06.01](#use-case-41) Add body location photo
+[Use Case 42: US 11.07.01](#use-case-42) Remove body location photo
+[Use Case 43: US 11.08.01](#use-case-43) Label body location photo
+[Use Case 44: US 11.09.01](#use-case-44) Store body-location photos locally
+[Use Case 45: US 12.01.01](#use-case-45) Restrict app online usage to Free/Libre Open Source Software
+ 
 
  
  
