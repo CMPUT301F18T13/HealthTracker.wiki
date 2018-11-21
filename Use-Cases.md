@@ -16,10 +16,10 @@
 [Use Case 16: US 03.01.01 & 03.01.02 & 03.01.03](#use-case-16) Add a Body Location to a Record  
 [Use Case 17: US 03.02.01](#use-case-17) Edit the contact information  
 [Use Case 18: US 03.03.01](#use-case-18) Retrieve and view contact information   
-[Use Case 19: US 03.04.01](#use-case-19) Deny password usage 
-[Use Case 20: US 03.05.01](#use-case-20) Multi-device profile usage 
-[Use Case 21: US 03.06.01](#use-case-21) Share profile code with CareProvider 
-[Use Case 22: US 03.07.01](#use-case-22) Share profile code with myself 
+[Use Case 19: US 03.04.01](#use-case-19) Deny password usage  
+[Use Case 20: US 03.05.01](#use-case-20) Multi-device profile usage  
+[Use Case 21: US 03.06.01](#use-case-21) Share profile code with CareProvider  
+[Use Case 22: US 03.07.01](#use-case-22) Share profile code with myself  
 [Use Case 23: US 04.01.01 and US 04.02.01 and US 04.02.01](#use-case-23) Search by Keywords and Show Results  
 [Use Case 24: US 06.01.01](#use-case-24) View the list of patients  
 [Use Case 25: US 07.01.01](#use-case-25) Add  patients  
@@ -37,12 +37,12 @@
 [Use Case 37: US 11.02.01](#use-case-37) Add point location to body photo and save as body location   
 [Use Case 38: US 11.03.01](#use-case-38) More body location pictures   
 [Use Case 39: US 11.04.01](#use-case-39) Body location indicator points  
-[Use Case 40: US 11.05.01](#use-case-40) Choose available body location for photo
-[Use Case 41: US 11.06.01](#use-case-41) Add body location photo
-[Use Case 42: US 11.07.01](#use-case-42) Remove body location photo
-[Use Case 43: US 11.08.01](#use-case-43) Label body location photo
-[Use Case 44: US 11.09.01](#use-case-44) Store body-location photos locally
-[Use Case 45: US 12.01.01](#use-case-45) Restrict app online usage to Free/Libre Open Source Software
+[Use Case 40: US 11.05.01](#use-case-40) Choose available body location for photo  
+[Use Case 41: US 11.06.01](#use-case-41) Add body location photo  
+[Use Case 42: US 11.07.01](#use-case-42) Remove body location photo  
+[Use Case 43: US 11.08.01](#use-case-43) Label body location photo  
+[Use Case 44: US 11.09.01](#use-case-44) Store body-location photos locally  
+[Use Case 45: US 12.01.01](#use-case-45) Restrict app online usage to Free/Libre Open Source Software  
  
 
  
