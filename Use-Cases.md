@@ -376,10 +376,10 @@
 |  ID  |  US 03.04.01  |
 |  Name  |  Deny password usage  |
 |  Participation Actors|  Patient or care provider  |
-|  Goal  |     |
-|  Trigger  |    |
-|  Precondition  |    |
-|  Postcondition  |   |	
+|  Goal  |  Users cannot use a password for their account   |
+|  Trigger  |  NA  |
+|  Precondition  |  NA  |
+|  Postcondition  |  User's cannot use a password |	
 |  Basic Flow |   |
 |  Alternative Flow  |  |
 |  Exception Flow  |  |
@@ -394,11 +394,14 @@
 |  ID  |  US 03.05.01  |
 |  Name  |  Multi-device profile usage  |
 |  Participation Actors|  Patient or care provider  |
-|  Goal  |     |
-|  Trigger  |    |
-|  Precondition  |    |
-|  Postcondition  |   |	
-|  Basic Flow |   |
+|  Goal  |   Allow users to access their app data for their HealthTracker profile on multiple or new devices.  |
+|  Trigger  |  User logs into their account on a new device.  |
+|  Precondition  |  User has an account with the HealthTracker app and they are logging into that account on a new device.  |
+|  Postcondition  |  User gains access to all of their profile data on the new device.  |	
+|  Basic Flow | 1. User opens app on a new device <br/>
+2. User enters login information into text fields <br/> 
+3. User selects “Login” button <br/>
+4. System loads user's data from the ElasticSearch database and user is brought to appropriate user home screen  |
 |  Alternative Flow  |  |
 |  Exception Flow  |  |
 |  Related  |  |
