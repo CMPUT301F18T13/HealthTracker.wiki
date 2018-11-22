@@ -398,9 +398,7 @@
 |  Trigger  |  User logs into their account on a new device.  |
 |  Precondition  |  User has an account with the HealthTracker app and they are logging into that account on a new device.  |
 |  Postcondition  |  User gains access to all of their profile data on the new device.  |	
-|  Basic Flow | 1. User opens app on a new device <br/>
-2. User enters login information into text fields <br/> 
-3. User selects “Login” button <br/>
+|  Basic Flow | 1. User opens app on a new device<br/ > 2. User enters login information into text fields<br/ > 3. User selects “Login” button |
 4. System loads user's data from the ElasticSearch database and user is brought to appropriate user home screen  |
 |  Alternative Flow  |  |
 |  Exception Flow  |  |
