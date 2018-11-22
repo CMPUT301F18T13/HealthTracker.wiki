@@ -777,14 +777,14 @@
 |  ID  |  US 11.06.01  |
 |  Name  |  Add body location photo  |
 |  Participation Actors|  Patient  |
-|  Goal  |     |
+|  Goal  |  Add a patient's taken or chosen body-location photo to both local and remote storage.   |
 |  Trigger  |    |
-|  Precondition  |    |
-|  Postcondition  |   |	
+|  Precondition  | Patient wants to add a body-location photo to a problem.   |
+|  Postcondition  | The selected body-location photo is added to both the local and remote storage sites.  |	
 |  Basic Flow |   |
 |  Alternative Flow  |  |
 |  Exception Flow  |  |
-|  Related  |  |
+|  Related  | [Use Case 44](#use-case-44) |
 
 
 
@@ -795,14 +795,14 @@
 |  ID  |  US 11.07.01  |
 |  Name  |  Remove body location photo  |
 |  Participation Actors|  Patient  |
-|  Goal  |     |
+|  Goal  |  Delete a patient's stored body-location photo from both local and remote storage.   |
 |  Trigger  |    |
-|  Precondition  |    |
-|  Postcondition  |   |	
+|  Precondition  |  Patient has a body-location photo documented that they want to delete.  |
+|  Postcondition  |  The selected body-location photo is deleted from both the local and remote storage sites. |	
 |  Basic Flow |   |
 |  Alternative Flow  |  |
 |  Exception Flow  |  |
-|  Related  |  |
+|  Related  | [Use Case 44](#use-case-44) |
 
 
 
@@ -811,12 +811,12 @@
 |   Type   |   Description   |
 | -------- | -------- |
 |  ID  |  US 11.08.01  |
-|  Name  |  Label body location photo  |
+|  Name  |  Label body-location photo  |
 |  Participation Actors|  Patient  |
-|  Goal  |     |
+|  Goal  |  Attach a label to a body-location photo.  |
 |  Trigger  |    |
-|  Precondition  |    |
-|  Postcondition  |   |	
+|  Precondition  |  Patient has a body-location photo that they want to add a label to.  |
+|  Postcondition  |  A body-location photo is labelled with the text input provided by the patient. |	
 |  Basic Flow |   |
 |  Alternative Flow  |  |
 |  Exception Flow  |  |
@@ -829,16 +829,16 @@
 |   Type   |   Description   |
 | -------- | -------- |
 |  ID  |  US 11.09.01  |
-|  Name  |  Store body-location photos locally  |
+|  Name  |  Store body-location photos   |
 |  Participation Actors|  Patient  |
-|  Goal  |     |
+|  Goal  |  Store a patients's body-location photos both online and offline to provide fast universal access.   |
 |  Trigger  |    |
-|  Precondition  |    |
-|  Postcondition  |   |	
+|  Precondition  |  Patient has a body-location photo that they wish to store.  |
+|  Postcondition  | System saves patient's body-location both locally and remotely.  |	
 |  Basic Flow |   |
 |  Alternative Flow  |  |
 |  Exception Flow  |  |
-|  Related  |  |
+|  Related  | [Use Case 30](#use-case-30), [Use Case 32](#use-case-32), [Use Case 36](#use-case-36), [Use Case 41](#use-case-41),[Use Case 42](#use-case-42) |
 
 
 
@@ -848,11 +848,11 @@
 | -------- | -------- |
 |  ID  |  US 12.01.01  |
 |  Name  |  Restrict app online usage to Free/Libre Open Source Software  |
-|  Participation Actors|  Patient or care provider  |
-|  Goal  |     |
-|  Trigger  |    |
-|  Precondition  |    |
-|  Postcondition  |   |	
+|  Participation Actors|  Sys Admin  |
+|  Goal  |  Restrict the app's online usage to Free/Libre Open Source Software.   |
+|  Trigger  | System online activity is implemented.  |
+|  Precondition  |  System is running.  |
+|  Postcondition  | System is restricted to using the implemented Free/Libre Open Source Software.  |	
 |  Basic Flow |   |
 |  Alternative Flow  |  |
 |  Exception Flow  |  |
