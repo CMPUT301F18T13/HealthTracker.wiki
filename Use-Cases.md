@@ -399,9 +399,9 @@
 |  Precondition  |  User has an account with the HealthTracker app and they are logging into that account on a new device.  |
 |  Postcondition  |  User gains access to all of their profile data on the new device.  |	
 |  Basic Flow | 1. User opens app on a new device<br /> 2. System brings user to the login screen<br /> 3. User enters login information into text fields<br /> 4. User selects “Login” button <br /> 5. System loads user's data from the ElasticSearch database and user is brought to appropriate user home screen  |
-|  Alternative Flow  | 2.1 User selects "Create Account" button <br /> 2.2 System brings user to the create account screen |
+|  Alternative Flow  | 2.1 User selects "Create Account" button <br /> 2.2 System brings user to the create account screen <br /> 4.1 User without an account attempts to login <br /> 4.2 System displays a "Invalid Account Credentials" message <br /> 4.3 User has the option to create a new account |
 |  Exception Flow  | 4.1.1 User attempts to login while not connected to internet <br /> 4.1.2 System displays "No Internet Connection" message <br /> 4.1.3 User returns to step 3 <br /> 4.2.1 User doesn't fill in a login field and tries to login <br /> 4.2.2 System displays a "Field left blank" message <br /> 4.2.3 User returns to step 3 <br /> 4.3.1 User enters incorrect login info and tries to login <br /> 4.3.2 System displays a "Invalid Account Credentials" message <br /> 4.3.3 User returns to step 3  |
-|  Related  |  |
+|  Related  | [Use Case 15](#use-case-15), [Use Case 21](#use-case-21), [Use Case 22](#use-case-22) |
 
 
 
@@ -412,14 +412,14 @@
 |  ID  |  US 03.06.01  |
 |  Name  |  Share profile code with CareProvider  |
 |  Participation Actors|  Patient  |
-|  Goal  |     |
+|  Goal  |  Share a code with a Care Provider that they can use to add my account.   |
 |  Trigger  |    |
-|  Precondition  |    |
-|  Postcondition  |   |	
+|  Precondition  |  Logged in as a patient. Patient desires to share their account code with a Care Provider.  |
+|  Postcondition  |  Care Provider add's the patient's account using the shared code. |	
 |  Basic Flow |   |
 |  Alternative Flow  |  |
 |  Exception Flow  |  |
-|  Related  |  |
+|  Related  | [Use Case 15](#use-case-15) |
 
 
 <h4 id="use-case-22">
@@ -429,14 +429,14 @@
 |  ID  |  US 03.07.01  |
 |  Name  |  Share profile code with myself  |
 |  Participation Actors|  Patient  |
-|  Goal  |     |
+|  Goal  |  Share a code with themselves so the patient can add their account on a new device and browse within it.   |
 |  Trigger  |    |
-|  Precondition  |    |
-|  Postcondition  |   |	
+|  Precondition  |  Logged in as a patient. Patient desires to share their account code themselves on a new device.  |
+|  Postcondition  |  Patient adds their account onto the new device allowing them access to browse their account information. |	
 |  Basic Flow |   |
 |  Alternative Flow  |  |
 |  Exception Flow  |  |
-|  Related  |  |
+|  Related  | [Use Case 15](#use-case-15) |
  
  
  
