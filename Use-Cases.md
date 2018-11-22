@@ -398,10 +398,9 @@
 |  Trigger  |  User logs into their account on a new device.  |
 |  Precondition  |  User has an account with the HealthTracker app and they are logging into that account on a new device.  |
 |  Postcondition  |  User gains access to all of their profile data on the new device.  |	
-|  Basic Flow | 1. User opens app on a new device<br/ > 2. User enters login information into text fields<br/ > 3. User selects “Login” button |
-4. System loads user's data from the ElasticSearch database and user is brought to appropriate user home screen  |
-|  Alternative Flow  |  |
-|  Exception Flow  |  |
+|  Basic Flow | 1. User opens app on a new device<br /> 2. System brings user to the login screen<br /> 3. User enters login information into text fields<br /> 4. User selects “Login” button <br /> 5. System loads user's data from the ElasticSearch database and user is brought to appropriate user home screen  |
+|  Alternative Flow  | 2.1 User selects "Create Account" button <br /> 2.2 System brings user to the create account screen |
+|  Exception Flow  | 4.1.1 User attempts to login while not connected to internet <br /> 4.1.2 System displays "No Internet Connection" message <br /> 4.1.3 User returns to step 3 <br /> 4.2.1 User doesn't fill in a login field and tries to login <br /> 4.2.2 System displays a "Field left blank" message <br /> 4.2.3 User returns to step 3 <br /> 4.3.1 User enters incorrect login info and tries to login <br /> 4.3.2 System displays a "Invalid Account Credentials" message <br /> 4.3.3 User returns to step 3  |
 |  Related  |  |
 
 
