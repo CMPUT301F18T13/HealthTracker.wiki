@@ -377,13 +377,8 @@
 |  Name  |  Deny password usage  |
 |  Participation Actors|  Patient or care provider  |
 |  Goal  |  Users cannot use a password for their account   |
-|  Trigger  |  NA  |
-|  Precondition  |  NA  |
+|  Precondition  |  User is at the login screen  |
 |  Postcondition  |  User's cannot use a password |	
-|  Basic Flow |   |
-|  Alternative Flow  |  |
-|  Exception Flow  |  |
-|  Related  |  |
 
 
 
@@ -412,13 +407,13 @@
 |  ID  |  US 03.06.01  |
 |  Name  |  Share profile code with CareProvider  |
 |  Participation Actors|  Patient  |
-|  Goal  |  Share a code with a Care Provider that they can use to add my account.   |
+|  Goal  |  Share a code with a Care Provider that they can use to add a Patient's account.   |
 |  Trigger  |    |
-|  Precondition  |  Logged in as a patient. Patient desires to share their account code with a Care Provider.  |
+|  Precondition  |  Logged in as a CareProvider. Patient desires to share their account code with a Care Provider.  |
 |  Postcondition  |  Care Provider add's the patient's account using the shared code. |	
-|  Basic Flow |   |
-|  Alternative Flow  |  |
-|  Exception Flow  |  |
+|  Basic Flow | 1. CareProvider selects the "Add Patient" button in the CareProvider home screen<br /> 2. System brings brings CareProvider to the AddPatientView <br /> 3. CareProvider enters Patient's account code into text field<br /> 4. User selects “Add Patient” button <br /> 5. System loads the Patient's data connected to the entered account code from the ElasticSearch database and brings to CareProvider back to the CareProvider home screen  |
+|  Alternative Flow  | 2.1 User selects the android back button <br /> 2.2 System brings CareProvider to the CareProvider screen <br /> 4.1 CareProvider entered incorrect or non-existing account code into the text field <br /> 4.2 System displays a "Invalid Account Code" alert dialogue <br /> 4.3 User selects "Ok" in the alert dialogue. <br /> 4.4 CareProvider returns to step 3. |
+|  Exception Flow  | 4.1 CareProvider attempts to add account while not connected to internet <br /> 4.1.2 System displays "No Internet Connection" message <br /> 4.1.3 CareProvider returns to step 3 <br /> 4.2.1 CareProvider doesn't fill in the account code field and tries to login <br /> 4.2.2 System displays a "Invalid Account Code" alert dialogue <br /> 4.2.3 User returns to step 3 <br /> 4.3.1 User enters incorrect login info and tries to login <br /> 4.3.2 System displays a "Invalid Account Credentials" message <br /> 4.3.3 User selects "Ok" in the alert dialogue. 4.4.4 CareProvider returns to step 3.  |
 |  Related  | [Use Case 15](#use-case-15) |
 
 
