@@ -414,7 +414,7 @@
 |  Basic Flow | 1. CareProvider selects the "Add Patient" button in the CareProvider home screen<br /> 2. System brings brings CareProvider to the AddPatientView <br /> 3. CareProvider enters Patient's account code into text field<br /> 4. User selects “Add Patient” button <br /> 5. System loads the Patient's data connected to the entered account code from the ElasticSearch database and brings to CareProvider back to the CareProvider home screen  |
 |  Alternative Flow  | 2.1 User selects the android back button <br /> 2.2 System brings CareProvider to the CareProvider screen <br /> 4.1 CareProvider entered incorrect or non-existing account code into the text field <br /> 4.2 System displays a "Invalid Account Code" alert dialogue <br /> 4.3 User selects "Ok" in the alert dialogue. <br /> 4.4 CareProvider returns to step 3. |
 |  Exception Flow  | 4.1 CareProvider attempts to add account while not connected to internet <br /> 4.1.2 System displays "No Internet Connection" message <br /> 4.1.3 CareProvider returns to step 3 <br /> 4.2.1 CareProvider doesn't fill in the account code field and tries to login <br /> 4.2.2 System displays a "Invalid Account Code" alert dialogue <br /> 4.2.3 User returns to step 3 <br /> 4.3.1 User enters incorrect login info and tries to login <br /> 4.3.2 System displays a "Invalid Account Credentials" message <br /> 4.3.3 User selects "Ok" in the alert dialogue. 4.4.4 CareProvider returns to step 3.  |
-|  Related  | [Use Case 15](#use-case-15) |
+|  Related  | |
 
 
 <h4 id="use-case-22">
@@ -426,12 +426,12 @@
 |  Participation Actors|  Patient  |
 |  Goal  |  Share a code with themselves so the patient can add their account on a new device and browse within it.   |
 |  Trigger  |    |
-|  Precondition  |  Logged in as a patient. Patient desires to share their account code themselves on a new device.  |
+|  Precondition  |  Patient desires to share their account code with themselves on a new device and is the login screen.  |
 |  Postcondition  |  Patient adds their account onto the new device allowing them access to browse their account information. |	
-|  Basic Flow |   |
-|  Alternative Flow  |  |
-|  Exception Flow  |  |
-|  Related  | [Use Case 15](#use-case-15) |
+|  Basic Flow | 1. Patient fills in the " " text field at the login screen <br /> 2. Patient selects the "Login" button. <br /> 3. System loads the Patient's data connected to the entered account code from the ElasticSearch database <br /> 4. System brings brings Patient to the Patient home screen   |
+|  Alternative Flow  | 1.1 Patient fills in the "UserID" text field instead <br /> 1.2 If the user ID is correct the system will log the patient in, bringing the Patient to their home screen. |
+|  Exception Flow  | 4.1 Patient attempts to login to their old account while not connected to internet <br /> 4.1.2 System displays "No Internet Connection" toast message <br /> 4.1.3 Patient returns to step 3 <br /> 4.2.1 Patient doesn't fill in the account code field and tries to login <br /> 4.2.2 System displays a "Invalid Account Code" toast message <br /> 4.2.3 Patient returns to step 3 <br /> 
+|  Related  | [Use Case 20](#use-case-20) |
  
  
  
