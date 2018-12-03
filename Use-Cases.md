@@ -809,11 +809,11 @@
 |  Participation Actors|  Patient  |
 |  Goal  |  Attach a label to a body-location photo.  |
 |  Trigger  |    |
-|  Precondition  |  Patient has a body-location photo that they want to add a label to.  |
+|  Precondition  |  Patient is adding or editing a body location.  |
 |  Postcondition  |  A body-location photo is labelled with the text input provided by the patient. |	
-|  Basic Flow |   |
+|  Basic Flow | 1. Patient adds a body part using the drop down spinner. <br /> 2. Patient selects "save". <br /> 3. System saves the photo and label.  |
 |  Alternative Flow  |  |
-|  Exception Flow  |  |
+|  Exception Flow  | 2.1 Patient selects save without setting a pin on the body location photo. <br /> 2.2 System prompts patient to select a body location. |
 |  Related  |  |
 
 
@@ -829,9 +829,9 @@
 |  Trigger  |    |
 |  Precondition  |  Patient has a body-location photo that they wish to store.  |
 |  Postcondition  | System saves patient's body-location both locally and remotely.  |	
-|  Basic Flow |   |
+|  Basic Flow | 1. Patient selects "save" from add body location activity. <br /> 2. System saves body location remotely and locally. |
 |  Alternative Flow  |  |
-|  Exception Flow  |  |
+|  Exception Flow  | 1.1 Patient selects save without setting a pin on the body location photo or selecting a body part label. <br /> 1.2 System prompts patient to select a body location. |
 |  Related  | [Use Case 30](#use-case-30), [Use Case 32](#use-case-32), [Use Case 36](#use-case-36), [Use Case 41](#use-case-41),[Use Case 42](#use-case-42) |
 
 
@@ -847,8 +847,8 @@
 |  Trigger  | System online activity is implemented.  |
 |  Precondition  |  System is running.  |
 |  Postcondition  | System is restricted to using the implemented Free/Libre Open Source Software.  |	
-|  Basic Flow |   |
-|  Alternative Flow  |  |
+|  Basic Flow | 1. User creates a new problem, record, or account. <br /> 2. The new data is saved remotely using ElasticSearch.  |
+|  Alternative Flow  | 1. User edits an existing problem, record, or account. <br /> 2. The new data is saved remotely using ElasticSearch and the old data is overwritten. |
 |  Exception Flow  |  |
 |  Related  |  |
  
