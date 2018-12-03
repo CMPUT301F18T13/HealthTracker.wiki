@@ -1,1 +1,5 @@
-![](https://drive.google.com/open?id=1GxG7VW9YjCgStjEi7m687pr33PCk_2Z1)
+# UML Diagram of Main Classes  
+
+Open in new tab and zoom in to read clearly.
+
+![](https://github.com/CMPUT301F18T13/HealthTracker/blob/master/images/UML4.png)
