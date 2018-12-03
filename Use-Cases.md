@@ -754,15 +754,14 @@
 |  ID  |  US 11.05.01  |
 |  Name  |  Choose available body location for photo  |
 |  Participation Actors|  Patient  |
-|  Goal  |     |
-|  Trigger  |    |
-|  Precondition  |    |
-|  Postcondition  |   |	
-|  Basic Flow |   |
-|  Alternative Flow  |  |
+|  Goal  |  Choose an available    |
+|  Trigger  |  Patient selects the spinner and enters a body location.  |
+|  Precondition  |  Patient is at the choose body location screen and desires to choose a location.  |
+|  Postcondition  | The choosen body location is documented to the record  |	
+|  Basic Flow | 1. Patient selects the spinner and enters a body part <br /> 2. Patient selects the "Choose a bodylocation option" and selects their added location. <br /> 3. Patients selects the "save" button to save their choosen body location.  |
+|  Alternative Flow  | 1. Patient selects the android back button at any time before saving. <br /> 2. System displays a warning dialogue informing patient their changes will be lost if the exit <br /> 3.1 Patient choose exit and system returns the patient to the add record activity view without saving changes <br /> 3.2.1 Patient chooses return 3.2.1 Alert dialogue closes, return to basic flow step patient was on.  |
 |  Exception Flow  |  |
-|  Related  |  |
-
+|  Related  | [Use Case 7](#use-case-7) |
 
 
 <h4 id="use-case-41">
@@ -774,12 +773,12 @@
 |  Participation Actors|  Patient  |
 |  Goal  |  Add a patient's taken or chosen body-location photo to both local and remote storage.   |
 |  Trigger  |    |
-|  Precondition  | Patient wants to add a body-location photo to a problem.   |
+|  Precondition  | Patient wants to add a body-location photo to a problem and they are in add body location screen.   |
 |  Postcondition  | The selected body-location photo is added to both the local and remote storage sites.  |	
-|  Basic Flow |   |
+|  Basic Flow | 1. Patient selects the "Change body graphic" button <br /> 2. Patient selects the "Choose a bodylocation option" and selects their added location. <br /> 3. Patients selects the "save" button to save their choosen body location.   |
 |  Alternative Flow  |  |
 |  Exception Flow  |  |
-|  Related  | [Use Case 44](#use-case-44) |
+|  Related  | [Use Case 40](#use-case-40), [Use Case 44](#use-case-44) |
 
 
 
