@@ -16,10 +16,8 @@ Referencing Utilized Code From Other Authors/Sources
 | 10. Student Picker For Android - Video Tutorial Series By Abram Hindle <br/> url: https://www.youtube.com/watch?v=5PPD0ncJU1g&list=PL240uJOh_Vb4PtMZ0f7N8ACYkCLv0673O <br/> posted: 2014/09/11 <br/> viewed: Oct 25, 2018 |
 | 11. ElasticSearch code from lab 5 <br/> viewed: Oct 04, 2018 |
 | 12. Random string generation <br /> url: https://stackoverflow.com/questions/20536566/creating-a-random-string-with-a-z-and-0-9-in-java <br /> Author: SURESH ATTA(user:1927832) <br /> posted: 2013/12/12 <br /> viewed: 2018/11/23 |
-| 13. Date picker tutorial <br /> url: https://www.youtube.com/watch?v=-mJmScTAWyQ <br /> Author: 
-Atif Pervaiz <br /> posted: 2018/01/05 <br /> viewed: 2018/11/29 |
-| 14. CareProvider Health Logo <br /> url: http://www.pngall.com/doctor-symbol-caduceus-png/download/10025 <br /> Author: 
-PNG ALL <br /> posted: 2016/06/11 <br /> viewed: 2018/11/29 |
+| 13. Date picker tutorial <br /> url: https://www.youtube.com/watch?v=-mJmScTAWyQ <br /> Author: Atif Pervaiz <br /> posted: 2018/01/05 <br /> viewed: 2018/11/29 |
+| 14. CareProvider Health Logo <br /> url: http://www.pngall.com/doctor-symbol-caduceus-png/download/10025 <br /> Author: PNG ALL <br /> posted: 2016/06/11 <br /> viewed: 2018/11/29 |
 | 15. Test Internet Condition <br /> url: https://stackoverflow.com/questions/5474089/how-to-check-currently-internet-connection-is-available-or-not-in-android <br /> Author: Sandeep Reddy M(user:2720929) <br /> posted: 2013/10/17 <br /> viewed: 2018/11/23 |
 | 15. User info validation <br /> url: https://developer.android.com/reference/android/util/Patterns <br /> Author: Android Developers <br /> posted: 2018/06/16 <br /> viewed: 2018/11/29 |
 
