@@ -20,4 +20,7 @@ Referencing Utilized Code From Other Authors/Sources
 | 14. CareProvider Health Logo <br /> url: http://www.pngall.com/doctor-symbol-caduceus-png/download/10025 <br /> Author: PNG ALL <br /> posted: 2016/06/11 <br /> viewed: 2018/11/29 |
 | 15. Test Internet Condition <br /> url: https://stackoverflow.com/questions/5474089/how-to-check-currently-internet-connection-is-available-or-not-in-android <br /> Author: Sandeep Reddy M(user:2720929) <br /> posted: 2013/10/17 <br /> viewed: 2018/11/23 |
 | 16. User info validation <br /> url: https://developer.android.com/reference/android/util/Patterns <br /> Author: Android Developers <br /> posted: 2018/06/16 <br /> viewed: 2018/11/29 |
-
+| 17. Saving/reading photo bitmaps <br /> url: https://stackoverflow.com/questions/17674634/saving-and-reading-bitmaps-images-from-internal-memory-in-android <br /> Author: Brijesh Thakur(user:898459) <br /> posted: 2013/07/16 <br /> viewed: 2018/11/24 |
+| 18. BitMap to string <br /> url: https://stackoverflow.com/questions/8710515/reading-an-image-file-into-bitmap-from-sdcard-why-am-i-getting-a-nullpointerexc <br /> Author: Priyank Desai(user:2445777) <br /> posted: 2013/07/14 <br /> viewed: 2018/11/24 |
+| 19. BitMap from string <br /> url: https://stackoverflow.com/questions/4837110/how-to-convert-a-base64-string-into-a-bitmap-image-to-show-it-in-a-imageview <br /> Author: user432209(user:432209) <br /> posted: 2011/01/29 <br /> viewed: 2018/11/24 |
+| 20. Rotate bitmap <br /> url: https://stackoverflow.com/questions/9015372/how-to-rotate-a-bitmap-90-degrees <br /> Author: Aryan(user:2032325) <br /> posted: 2013/02/01 <br /> viewed: 2018/11/24 |
