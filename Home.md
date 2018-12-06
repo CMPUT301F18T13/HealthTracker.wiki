@@ -40,7 +40,7 @@ Project Part 5
 * [Updated Use Cases](https://github.com/CMPUT301F18T13/HealthTracker/wiki/Use-Cases)
 * [Updated Release Planning](https://github.com/CMPUT301F18T13/HealthTracker/blob/master/images/Final%20release%20planning3.png)
 * [Updated Reuse Statment](https://github.com/CMPUT301F18T13/HealthTracker/wiki/Reuse-Statement)
-* [Updated JavaDoc](https://github.com/CMPUT301F18T13/HealthTracker/tree/tyler/JavaDoc/com/example/healthtracker)
+* [Updated JavaDoc](https://github.com/CMPUT301F18T13/HealthTracker/tree/master/doc/com/example/healthtracker)
 * [Video](https://youtu.be/DWoN3hpBztY)
 
 
