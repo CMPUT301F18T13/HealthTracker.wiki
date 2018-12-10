@@ -26,3 +26,4 @@ Referencing Utilized Code From Other Authors/Sources
 | 20. Rotate bitmap <br /> url: https://stackoverflow.com/questions/9015372/how-to-rotate-a-bitmap-90-degrees <br /> Author: Aryan(user:2032325) <br /> posted: 2013/02/01 <br /> viewed: 2018/11/24 |
 | 21. Take Photo <br /> url: https://github.com/vingk/cameratest2 <br /> Author: Vinaykumar Kulkarni <br /> posted: 2018/11/21 <br /> viewed: 2018/11/24 |
 | 22. Load Photo From Gallery <br /> url: https://stackoverflow.com/questions/11144783/how-to-access-an-image-from-the-phones-photo-gallery <br /> Author: K_Anas(user:1327899) <br /> posted: 2012/06/21 <br /> viewed: 2018/11/24 |
+| 23. Search Latitude and Longitude By Address <br /> url: https://stackoverflow.com/questions/3574644/how-can-i-find-the-latitude-and-longitude-from-address <br /> Author: ud_an (user:430556) <br /> posted: 2010/08/26 <br /> viewed: 2018/11/24
